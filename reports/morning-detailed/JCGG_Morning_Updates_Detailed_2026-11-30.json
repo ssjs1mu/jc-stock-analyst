@@ -1,0 +1,284 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "30 Nov 2026",
+ "report_time": "08:11 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 25,789 - 25,866"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Gap-up opening likely: Wall Street firm, Asia positive, crude easing. Expected Nifty opening zone: 25,789 - 25,866 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 25,827.5 (+220 pts, +0.86% vs Nifty's last close).",
+      "US: S&P 500 +1.60%, Nasdaq +2.31%, Dow +1.18%.",
+      "Asia this morning: Nikkei +1.15%, Hang Seng +0.13%, Kospi +3.39%.",
+      "Currency, crude and volatility: Brent 91.17 (-4.47%); USD/INR 92.980 (+0.57%); India VIX 16.55 (-1.72%)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Carry-over from yesterday: Nifty's -1.07% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour."
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Next Nifty weekly expiry: Tue 01 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026.",
+      "No major quarterly results flagged for today."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "ITC",
+       "In the news",
+       "ITC Hotels block deal: BAT may sell 6.3% stake at 5% discount; floor price & more"
+      ],
+      [
+       "DRREDDY",
+       "In the news",
+       "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin,"
+      ],
+      [
+       "KOTAKBANK",
+       "In the news",
+       "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices"
+      ],
+      [
+       "360ONE",
+       "Setup: BUY (A+)",
+       "Entry 1,235.5, stop 1,221.1, target 1,264.0"
+      ],
+      [
+       "ACE",
+       "Setup: BUY (A+)",
+       "Entry 1,330.7, stop 1,312.1, target 1,382.0"
+      ],
+      [
+       "TORNTPHARM",
+       "Setup: BUY (A+)",
+       "Entry 5,058.0, stop 5,017.6, target 5,133.9"
+      ],
+      [
+       "AETHER",
+       "Setup: BUY (A+)",
+       "Entry 1,772.2, stop 1,742.0, target 1,826.9"
+      ],
+      [
+       "SHRIRAMFIN",
+       "Volume surge (last session)",
+       "3.3x average volume, -3.99%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "ITC Hotels block deal: BAT may sell 6.3% stake at 5% discount; floor price & more",
+      "Asia-Pacific Stocks Track Gains on Wall Street as Tech Rebound Lifts Sentiment",
+      "Indian shares may open higher as markets head for best month in six years",
+      "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin, Groww, and 14 others in focus"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "50,774.94",
+        "+1.18%"
+       ],
+       [
+        "S&P 500",
+        "7,297.49",
+        "+1.60%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,129.50",
+        "+2.31%"
+       ],
+       [
+        "FTSE 100",
+        "10,698.80",
+        "+0.84%"
+       ],
+       [
+        "DAX",
+        "25,441.24",
+        "+0.90%"
+       ],
+       [
+        "Nikkei 225",
+        "59,385.29",
+        "+1.15%"
+       ],
+       [
+        "Hang Seng",
+        "22,725.30",
+        "+0.13%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,609.35",
+        "+0.08%"
+       ],
+       [
+        "Kospi",
+        "5,082.28",
+        "+3.39%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "91.17",
+        "-4.47%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "83.50",
+        "+0.51%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,692.60",
+        "+1.46%"
+       ],
+       [
+        "USD/INR",
+        "92.98",
+        "+0.57%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.15",
+        "+0.14%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "4.94",
+        "+1.82%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50 (1st)",
+       "25,694",
+       "25,909"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,566",
+       "26,037"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation. Because GIFT Nifty points to an open (25,789 - 25,866) outside yesterday's pivot band, support and resistance are the nearest levels below and above that zone."
+    }
+   ]
+  }
+ ]
+}
