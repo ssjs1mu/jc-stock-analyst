@@ -189,6 +189,10 @@ function tgClientSend_(s, c, txt, thumb, url) {
 }
 /* EVENING: Closing Bell - sent once per trading day 16:30-18:30 IST, only after today's Evening Breeze is published (its cover = thumbnail).
    The dashboard link opens in closing mode: how the client's stocks did against this morning's plan, and today's call results (settled by the server at ~16:10). */
+function cliMornReady_(today) {   // today's Morning Sunrise (morning-pulse) published - the client dashboard then opens with today's outlook
+  try { var ix = JSON.parse(UrlFetchApp.fetch(TG_SITE + 'reports/morning-pulse/index.json?t=' + Date.now(), { muteHttpExceptions: true }).getContentText() || '{}'), r = (ix.runs || [])[0];
+    return !!(r && r.status === 'ok' && r.date === today); } catch (e) { return false; }
+}
 function cliEveReady_(today) {
   try { var ix = JSON.parse(UrlFetchApp.fetch(TG_SITE + 'reports/evening-breeze/index.json?t=' + Date.now(), { muteHttpExceptions: true }).getContentText() || '{}'), r = (ix.runs || [])[0];
     return !!(r && r.status === 'ok' && r.date === today); } catch (e) { return false; }

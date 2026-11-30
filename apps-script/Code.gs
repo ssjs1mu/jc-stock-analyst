@@ -1027,7 +1027,7 @@ function tgLive_(s) {
     if (Date.now() - lt >= 179 * 60000) { s.p.setProperty('TG_LN', String(Date.now())); tgNews_(s); }
   }
   if (wk) { try { tgAccum_(s, m, today); } catch (e) { Logger.log('accum ' + e); } }
-  if (wk && m >= 495 && m <= 600) { try { tgClients_(s, today); } catch (e) { Logger.log('clients ' + e); } }
+  if (wk && m >= 495 && m <= 600 && (m >= 555 || cliMornReady_(today))) { try { tgClients_(s, today); } catch (e) { Logger.log('clients ' + e); } } // morning dashboards go out once today's Morning Sunrise is published (09:15 IST at the latest)
   if (wk && m >= 990 && m <= 1110) { try { tgClientsEve_(s, today); } catch (e) { Logger.log('clients eve ' + e); } } // 16:30-18:30 IST Closing Bell
 }
 /* ---------- pre-market accumulation list (08:45-09:30) and 10 AM live confirmation (10:00-11:00) from data/accum.json ---------- */
@@ -1312,6 +1312,10 @@ function tgClientSend_(s, c, txt, thumb, url) {
 }
 /* EVENING: Closing Bell - sent once per trading day 16:30-18:30 IST, only after today's Evening Breeze is published (its cover = thumbnail).
    The dashboard link opens in closing mode: how the client's stocks did against this morning's plan, and today's call results (settled by the server at ~16:10). */
+function cliMornReady_(today) {   // today's Morning Sunrise (morning-pulse) published - the client dashboard then opens with today's outlook
+  try { var ix = JSON.parse(UrlFetchApp.fetch(TG_SITE + 'reports/morning-pulse/index.json?t=' + Date.now(), { muteHttpExceptions: true }).getContentText() || '{}'), r = (ix.runs || [])[0];
+    return !!(r && r.status === 'ok' && r.date === today); } catch (e) { return false; }
+}
 function cliEveReady_(today) {
   try { var ix = JSON.parse(UrlFetchApp.fetch(TG_SITE + 'reports/evening-breeze/index.json?t=' + Date.now(), { muteHttpExceptions: true }).getContentText() || '{}'), r = (ix.runs || [])[0];
     return !!(r && r.status === 'ok' && r.date === today); } catch (e) { return false; }
