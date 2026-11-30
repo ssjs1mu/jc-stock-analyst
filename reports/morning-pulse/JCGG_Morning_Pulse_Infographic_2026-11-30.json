@@ -1,0 +1,1594 @@
+{
+ "book": {
+  "flows": {
+   "date": "27 Nov",
+   "fii": 1634.33,
+   "dii": -556.42
+  },
+  "pcr": {
+   "pcr": 0.5874187832250437,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "30 Nov 2026",
+  "date_iso": "2026-11-30",
+  "mood": {
+   "key": "bull",
+   "label": "Gap-up opening likely",
+   "sub": "Indicative Nifty opening zone 25,789 - 25,866"
+  },
+  "label": "Gap-up opening likely",
+  "zone": "25,789 - 25,866",
+  "headline": "Gap-up opening likely - Nifty zone 25,789 - 25,866",
+  "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's -1.07% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's -1.07% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   23440.80078125,
+   23810.849609375,
+   23960.599609375,
+   24536.599609375,
+   25030.349609375,
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875
+  ],
+  "proj": 25827.4,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,607.20",
+    "pct": "-1.07%",
+    "pts": "-277.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,339.26",
+    "pct": "-1.17%",
+    "pts": "-989.34"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,040.90",
+    "pct": "-0.78%",
+    "pts": "-494.40"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "23,949.35",
+    "pct": "-0.57%",
+    "pts": "-137.15"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,566 - 25,694",
+    "r": "25,909 - 26,037",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 25,909 / R2 26,037; a slide below 25,694 exposes 25,566. (R1 inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,958 - 63,310",
+    "r": "63,932 - 64,284",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 63,932 / R2 64,284; a slide below 63,310 exposes 62,958. (R1 inside the open zone.) Estimated from the Nifty gap.",
+    "flag": "Re-anchored to GIFT open zone"
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,774.94",
+    "pct": "+1.18%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,297.49",
+    "pct": "+1.60%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,129.50",
+    "pct": "+2.31%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,698.80",
+    "pct": "+0.84%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,441.24",
+    "pct": "+0.90%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "59,389.26",
+    "pct": "+1.16%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,729.12",
+    "pct": "+0.15%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,609.35",
+    "pct": "+0.08%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,082.28",
+    "pct": "+3.39%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "91.17",
+    "pct": "-4.47%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "83.49",
+    "pct": "+0.49%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,691.70",
+    "pct": "+1.43%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.980",
+    "pct": "+0.57%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.15",
+    "pct": "+0.14%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.94",
+    "pct": "+1.82%"
+   }
+  ],
+  "vix": {
+   "level": "16.55",
+   "pct": "-1.72%",
+   "gauge": 0.6725000381469727,
+   "text": "India VIX 16.55 (-1.72%); USD/INR 92.98 (+0.57%); US 10-yr yield 4.94 (+1.82%). India VIX eased 1.7% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 01 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026.",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "ITC",
+    "In the news",
+    "ITC Hotels block deal: BAT may sell 6.3% stake at 5% discount; floor price & more"
+   ],
+   [
+    "DRREDDY",
+    "In the news",
+    "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin,"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices"
+   ],
+   [
+    "360ONE",
+    "Setup: BUY (A+)",
+    "Entry 1,235.5, stop 1,221.1, target 1,264.0"
+   ],
+   [
+    "ACE",
+    "Setup: BUY (A+)",
+    "Entry 1,330.7, stop 1,312.1, target 1,382.0"
+   ],
+   [
+    "TORNTPHARM",
+    "Setup: BUY (A+)",
+    "Entry 5,058.0, stop 5,017.6, target 5,133.9"
+   ],
+   [
+    "AETHER",
+    "Setup: BUY (A+)",
+    "Entry 1,772.2, stop 1,742.0, target 1,826.9"
+   ],
+   [
+    "SHRIRAMFIN",
+    "Volume surge (last session)",
+    "3.3x average volume, -3.99%"
+   ]
+  ],
+  "headlines": [
+   "ITC Hotels block deal: BAT may sell 6.3% stake at 5% discount; floor price & more",
+   "Asia-Pacific Stocks Track Gains on Wall Street as Tech Rebound Lifts Sentiment",
+   "Indian shares may open higher as markets head for best month in six years",
+   "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin, Groww, and 14 others in focus",
+   "Risk Appetite Revives, Gold Extends Gains in Asian Trading, Up 0.67%; Market Focuses on US Jobs Data",
+   "Angel One sees Nifty hurdle at 26,000; bullish on 360 ONE, Affle, Zen Tech",
+   "South Korea considers 20 trillion won stock market fund",
+   "Sensex set for best November-month rally since 1993; will the gains last?"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "360ONE",
+     "side": "BUY",
+     "entry": "1,235.48",
+     "sl": "1,221.07",
+     "t1": "1,264.00",
+     "t2": "1,285.62",
+     "rr": "2.0",
+     "risk": "14.41",
+     "riskpct": "1.17%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 40: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "ACE",
+     "side": "BUY",
+     "entry": "1,330.69",
+     "sl": "1,312.10",
+     "t1": "1,381.97",
+     "t2": "1,409.85",
+     "rr": "2.8",
+     "risk": "18.59",
+     "riskpct": "1.40%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "side": "BUY",
+     "entry": "5,058.04",
+     "sl": "5,017.56",
+     "t1": "5,133.93",
+     "t2": "5,194.65",
+     "rr": "1.9",
+     "risk": "40.48",
+     "riskpct": "0.80%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "Market: Nifty bullish \u00b7 VIX 16.5"
+     ]
+    },
+    {
+     "sym": "AETHER",
+     "side": "BUY",
+     "entry": "1,772.21",
+     "sl": "1,741.95",
+     "t1": "1,826.93",
+     "t2": "1,883.87",
+     "rr": "1.8",
+     "risk": "30.26",
+     "riskpct": "1.71%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "Market: Nifty bullish \u00b7 VIX 16.5"
+     ]
+    },
+    {
+     "sym": "AEGISVOPAK",
+     "side": "BUY",
+     "entry": "286.09",
+     "sl": "281.44",
+     "t1": "295.29",
+     "t2": "302.26",
+     "rr": "2.0",
+     "risk": "4.65",
+     "riskpct": "1.63%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 27: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [
+    {
+     "sym": "CCL",
+     "side": "SELL",
+     "entry": "914.55",
+     "sl": "926.55",
+     "t1": "888.53",
+     "t2": "871.48",
+     "rr": "2.2",
+     "risk": "12.00",
+     "riskpct": "1.31%",
+     "conv": 83,
+     "convl": "High",
+     "grade": "A",
+     "S": 7.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 20: developing trend"
+     ]
+    },
+    {
+     "sym": "CONCOR",
+     "side": "SELL",
+     "entry": "418.66",
+     "sl": "423.15",
+     "t1": "410.47",
+     "t2": "403.73",
+     "rr": "1.8",
+     "risk": "4.49",
+     "riskpct": "1.07%",
+     "conv": 83,
+     "convl": "High",
+     "grade": "A",
+     "S": 7.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 21: developing trend"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "BEML",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.23 < 1.5)"
+    },
+    {
+     "sym": "CUPID",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.26 < 1.5)"
+    },
+    {
+     "sym": "J&KBANK",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.44 < 1.5)"
+    },
+    {
+     "sym": "PTCIL",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.41 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,827.5",
+   "pct": "+0.19%",
+   "premium": "+220 pts",
+   "vs": "+0.86%",
+   "asof": "30 Nov 08:00"
+  },
+  "gainers": [
+   [
+    "JSWSTEEL",
+    "1,321.20",
+    "+1.40%"
+   ],
+   [
+    "TITAN",
+    "4,675.30",
+    "+0.95%"
+   ],
+   [
+    "HINDALCO",
+    "923.00",
+    "+0.82%"
+   ],
+   [
+    "SBILIFE",
+    "1,856.00",
+    "+0.74%"
+   ],
+   [
+    "ONGC",
+    "224.31",
+    "+0.64%"
+   ]
+  ],
+  "losers": [
+   [
+    "SHRIRAMFIN",
+    "923.50",
+    "-3.99%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,485.00",
+    "-3.36%"
+   ],
+   [
+    "HCLTECH",
+    "1,424.10",
+    "-3.03%"
+   ],
+   [
+    "INFY",
+    "1,151.30",
+    "-2.68%"
+   ],
+   [
+    "TCS",
+    "2,572.50",
+    "-2.57%"
+   ]
+  ],
+  "shock": [
+   [
+    "SHRIRAMFIN",
+    "923.50",
+    "3.3x avg vol",
+    "-3.99%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,880.00",
+    "2.3x avg vol",
+    "-1.64%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,351",
+     "25,479",
+     "25,694",
+     "25,822",
+     "26,037"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,336",
+     "62,689",
+     "63,310",
+     "63,662",
+     "64,284"
+    ]
+   }
+  ],
+  "est": 0.86,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "TATASTEEL",
+     "name": "Tata Steel Limited",
+     "headline": "Tata Steel board to weigh changes to APL Apollo deal; open offer extended",
+     "brief": "The move comes amid shareholder backlash, proxy firm objections and Sebi scrutiny over the \u20b928,000-crore asset sale and takeover structure.",
+     "source": "Mint",
+     "time": "29 Nov 22:04",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 156.2,
+     "also": [
+      "Business Standard",
+      "BusinessLine",
+      "Economic Times"
+     ],
+     "n": 9,
+     "link": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.1,
+      "ctx": 0.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.03,
+      "n": 2263,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 5776,
+      "t_avg": 0.07,
+      "edge": 0.1,
+      "rsi": 37,
+      "rsi_up": true,
+      "vm": 1.1467576225847989,
+      "dp": 44.36328992171233,
+      "pct": 0.24458847988260102,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.54,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "ITC",
+     "name": "ITC Limited",
+     "headline": "BAT to sell remaining 6.28% stake in ITC Hotels through block deal",
+     "brief": "For the proposed block deal, the floor price is set at \u20b9175 per share, which is a 5.2 per cent discount to ITC Hotels\u2019 closing price of \u20b9184.60 on NSE on Friday",
+     "source": "BusinessLine",
+     "time": "29 Nov 22:31",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 146.5,
+     "also": [
+      "Business Standard",
+      "Mint"
+     ],
+     "n": 4,
+     "link": "https://www.thehindubusinessline.com/companies/bat-to-sell-remaining-628-stake-in-itc-hotels-through-block-deal/article71758296.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 53,
+      "p_dn": 46,
+      "avg": 0.5,
+      "n": 1058,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 70,
+      "rsi_up": false,
+      "vm": 0.5435596610382661,
+      "dp": 48.24566679738842,
+      "pct": -0.7491856677524467,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.56,
+      "flow": "OUT",
+      "sec": "FMCG",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "SBIN",
+     "name": "State Bank of India",
+     "headline": "A 25 Bps Hike Now An Outlier: Why SBI Research Sees RBI MPC Lifting Repo Rate To 6%",
+     "brief": "SBI Research sees a 50 bps rate hike in December taking the repo rate to 6%, followed by an extended pause as inflation gradually eases towards the RBI's 4% target.",
+     "source": "NDTV Profit",
+     "time": "30 Nov 02:03",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 141.9,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 3,
+     "link": "https://www.ndtvprofit.com/economy/a-25-bps-hike-now-an-outlier-why-sbi-research-sees-rbi-mpc-lifting-repo-rate-to-6-12393678#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.46,
+      "n": 1134,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 66,
+      "rsi_up": false,
+      "vm": 0.45655488881113354,
+      "dp": 51.497812672741325,
+      "pct": -1.121717327233537,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.72,
+      "flow": "OUT",
+      "sec": "PSU Bank",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "NTPC",
+     "name": "NTPC Limited",
+     "headline": "NTPC plans 4.8 GW of fresh thermal capacity; to float tenders by H1 FY28",
+     "brief": "Half of the 4.8 gigawatts addition will come through joint venture subsidiaries and the rest on a standalone basis",
+     "source": "BusinessLine",
+     "time": "29 Nov 17:35",
+     "tag": "ORDER",
+     "tone": "",
+     "score": 140.6,
+     "also": [
+      "Business Standard",
+      "Economic Times"
+     ],
+     "n": 3,
+     "link": "https://www.thehindubusinessline.com/companies/ntpc-plans-48-gw-of-fresh-thermal-capacity-to-float-tenders-by-h1-fy28/article71757405.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 1827,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 51,
+      "rsi_up": false,
+      "vm": 0.7363143494073113,
+      "dp": 53.385912547048875,
+      "pct": -0.156128024980484,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.65,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend",
+     "brief": "The US government has clamped down on H-1B, citing alleged misuse by homegrown tech services firms, which send employees to work in client locations across the US on such visas.",
+     "source": "Mint",
+     "time": "30 Nov 06:00",
+     "tag": "APPROVAL",
+     "tone": "up",
+     "score": 133.7,
+     "also": [],
+     "n": 2,
+     "link": "https://www.livemint.com/companies/infosys-h1b-visa-approvals-india-it-companies-11795945465171.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.51,
+      "n": 2463,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 0.9743953038708865,
+      "dp": 58.83014412017676,
+      "pct": -2.679628064243453,
+      "above20": true,
+      "bu": "Long unwinding",
+      "pcr": 0.55,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "BRITANNIA",
+     "name": "Britannia Industries Limited",
+     "headline": "Britannia Industries CMO Puneet Das resigns within 10 months of joining",
+     "brief": "Das, who joined Britannia in February 2026, will be relieved from the company's services with effect from the close of business on December 9, 2026",
+     "source": "BusinessLine",
+     "time": "27 Nov 16:57",
+     "tag": "MANAGEMENT",
+     "tone": "dn",
+     "score": 125.9,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/britannia-industries-cmo-puneet-das-resigns-within-10-months-of-joining/article71750192.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.8,
+      "ctx": -2.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.46,
+      "n": 1134,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 60,
+      "rsi_up": false,
+      "vm": 1.069785596701142,
+      "dp": 54.87320082248115,
+      "pct": -2.3143683702989395,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.7,
+      "flow": "OUT",
+      "sec": "FMCG",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Rane eyes new OEMs to cut Maruti dependence as debt, margin pressures persist",
+     "brief": "The company aims to bring three new automakers into its steering business portfolio by FY29 and reduce Maruti Suzuki\u2019s contribution, which currently accounts for about 85% of steering revenues",
+     "source": "BusinessLine",
+     "time": "27 Nov 16:14",
+     "tag": "RESULTS",
+     "tone": "",
+     "score": 125.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/rane-eyes-new-oems-to-cut-maruti-dependence-as-debt-margin-pressures-persist/article71750076.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.46,
+      "n": 1134,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 67,
+      "rsi_up": false,
+      "vm": 0.5604890504770446,
+      "dp": 45.5664384817554,
+      "pct": -1.783803068141277,
+      "above20": true,
+      "bu": "Long unwinding",
+      "pcr": 0.82,
+      "flow": "OUT",
+      "sec": "Auto",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "BPCL",
+     "name": "Bharat Petroleum Corporation Limited",
+     "headline": "BPCL approves \u20b91.27 trillion refinery-petrochemical complex in Andhra",
+     "brief": "State-owned Bharat Petroleum Corporation Ltd (BPCL) has approved an investment of Rs 1,26,656 crore, with an estimated cost variation of 20 per cent, to set up an integrated greenfield refinery and petrochemical complex at...",
+     "source": "Business Standard",
+     "time": "28 Nov 17:07",
+     "tag": "APPROVAL",
+     "tone": "up",
+     "score": 125.6,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 3,
+     "link": "https://www.business-standard.com/companies/news/bpcl-approves-1-27-trillion-refinery-petrochemical-complex-in-andhra-126112800562_1.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 2.2,
+      "ctx": 3.0,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 53,
+      "rsi_up": true,
+      "vm": 0.7345387633536268,
+      "dp": 64.06853305762439,
+      "pct": 0.29254022428084975,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 1.34,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "GAIL",
+     "name": "GAIL (India) Limited",
+     "headline": "GAIL plans data centre foray, seeks 50:50 JV partner for 5 MW Haryana facility",
+     "brief": "GAIL aims to explore opportunities in digital infrastructure by leveraging assets developed alongside its cross-country pipeline network",
+     "source": "BusinessLine",
+     "time": "29 Nov 11:55",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 124.6,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/gail-plans-data-centre-foray-seeks-5050-jv-partner-for-5-mw-haryana-facility/article71757025.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.2,
+      "ctx": 1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.04,
+      "n": 1009,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 0.8318111259467308,
+      "dp": 62.69160706037754,
+      "pct": -1.5957446808510638,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.61,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "IOC",
+     "name": "Indian Oil Corporation Limited",
+     "headline": "Karnataka issues show-cause notice to IOC terminal over ethanol blending",
+     "brief": "Karnataka's Legal Metrology Department found discrepancies in ethanol and petrol measurements at Indian Oil's Devanagonthi terminal in Bengaluru beyond permissible limits",
+     "source": "Business Standard",
+     "time": "27 Nov 18:07",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 124.4,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/karnataka-issues-show-cause-notice-to-ioc-terminal-over-ethanol-blending-126112701020_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 0.5120104872186514,
+      "dp": 56.23071873532071,
+      "pct": -0.1454092230992796,
+      "above20": true,
+      "bu": null,
+      "pcr": 1.25,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta Resources profit jumps four fold to $2,139 mn in Apr-Sep period",
+     "brief": "Vedanta Resources has reported a nearly four-fold jump in profit to USD 2,139 million for the first half of the current financial year, driven by higher production volumes and improved operational efficiencies.",
+     "source": "Business Standard",
+     "time": "29 Nov 14:40",
+     "tag": "RESULTS",
+     "tone": "up",
+     "score": 122.8,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/vedanta-resources-profit-jumps-four-fold-to-2-139-mn-in-apr-sep-period-126112900293_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.47,
+      "n": 152,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 48,
+      "rsi_up": true,
+      "vm": 1.1662868963921615,
+      "dp": 40.864058918590615,
+      "pct": 3.0714285714285725,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.67,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "NESTLEIND",
+     "name": "Nestle India Limited",
+     "headline": "Nestle India receives \u20b936.36 lakh EPFO demand, including \u20b920 lakh penalty",
+     "brief": "FMCG major Nestle India on Friday said it has received a demand of Rs 36.36 lakh from the Employees' Provident Fund Organisation (EPFO), including damages and a penalty of over Rs 20 lakh for the period 2012-2019.",
+     "source": "Business Standard",
+     "time": "27 Nov 15:46",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 121.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/nestle-india-receives-36-36-lakh-epfo-demand-including-20-lakh-penalty-126112700719_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.8,
+      "ctx": -2.0,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 55,
+      "rsi_up": false,
+      "vm": 0.7527345991536529,
+      "dp": 51.801510320919995,
+      "pct": -0.24994319472846738,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.66,
+      "flow": "OUT",
+      "sec": "FMCG",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on cash burn",
+     "brief": "The company said the rating action was \u201cprimarily driven by JLR\u2019s weaker-than-expected operating performance and negative free operating cash flow\u201d",
+     "source": "BusinessLine",
+     "time": "27 Nov 20:29",
+     "tag": "RATING",
+     "tone": "",
+     "score": 120.9,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/sp-cuts-tata-motors-pv-rating-to-bbb-jlr-to-bb-on-cash-burn/article71751339.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.04,
+      "n": 1009,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 47,
+      "rsi_up": false,
+      "vm": 0.805019500853757,
+      "dp": 50.33523582451854,
+      "pct": -1.4037122969837614,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "APLAPOLLO",
+     "name": "APL Apollo Tubes Limited",
+     "headline": "Tata Steel board to weigh changes to APL Apollo deal; open offer extended",
+     "brief": "The move comes amid shareholder backlash, proxy firm objections and Sebi scrutiny over the \u20b928,000-crore asset sale and takeover structure.",
+     "source": "Mint",
+     "time": "29 Nov 22:04",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 100.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.64,
+      "n": 212,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 18,
+      "rsi_up": true,
+      "vm": 2.3741140671554612,
+      "dp": 47.623568787287475,
+      "pct": 1.889976375295309,
+      "above20": false,
+      "bu": "Short covering",
+      "pcr": 0.59,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "OIL",
+     "name": "Oil India Limited",
+     "headline": "OIL, Arunachal institute ink MoU for critical mineral exploration",
+     "brief": "The agreement aims to combine OIL's technical expertise in mineral exploration, mining and processing with the scientific knowledge and institutional support of CES&HS",
+     "source": "BusinessLine",
+     "time": "28 Nov 17:54",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 68.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/oil-arunachal-institute-ink-mou-for-critical-mineral-exploration/article71754409.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.22,
+      "n": 540,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 44,
+      "rsi_up": true,
+      "vm": 0.4295049857703784,
+      "dp": 48.68798396146668,
+      "pct": 1.4867712479512913,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.57,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "LLOYDSME",
+     "name": "Lloyds Metals And Energy Limited",
+     "headline": "UK bank capital rule changes: Why UBS sees Lloyds and NatWest gaining the most",
+     "brief": "UBS expects proposed UK bank capital rule changes to benefit Lloyds and NatWest most, potentially freeing up capital worth 1.5% of each lender's market value and supporting higher valuations for their shares.",
+     "source": "Mint",
+     "time": "28 Nov 14:26",
+     "tag": "BROKERAGE",
+     "tone": "dn",
+     "score": 67.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/uk-bank-capital-rule-changes-why-ubs-sees-lloyds-and-natwest-gaining-the-most-11795855835293.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.35,
+      "n": 1353,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 22,
+      "rsi_up": true,
+      "vm": 1.4425156287037235,
+      "dp": 52.51382640341576,
+      "pct": 0.9466995201659907,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "ENRIN",
+     "name": "Siemens Energy India Limited",
+     "headline": "Siemens Energy charged by transmission investment cycle",
+     "brief": "Siemens Energy is benefiting from rising investment in power transmission infrastructure in India and overseas, with transmission constituting about 72% of the outstanding order book.",
+     "source": "Mint",
+     "time": "30 Nov 07:00",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 47.0,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.livemint.com/market/mark-to-market/siemens-energy-results-share-price-siemens-power-transmission-india-11795922408071.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.65,
+      "n": 429,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 1.8770311242990918,
+      "dp": 39.47744416447371,
+      "pct": 1.4388489208633095,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.57,
+      "flow": "WEAK",
+      "sec": "Energy",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "HINDCOPPER",
+     "name": "Hindustan Copper Limited",
+     "headline": "Hindustan Copper aims to triple production in 3 years to cut imports: CMD",
+     "brief": "Hindustan Copper Ltd (HCL) Chairman and Managing Director Anupam Misra on Sunday said the state-run miner aims to triple its production from 40 lakh tonnes to 120 lakh tonnes over the next three years to boost mineral security...",
+     "source": "Business Standard",
+     "time": "29 Nov 15:40",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.7,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/hindustan-copper-aims-to-triple-production-in-3-years-to-cut-imports-cmd-126112900347_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.19,
+      "n": 644,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 46,
+      "rsi_up": true,
+      "vm": 0.7642116032647182,
+      "dp": 29.27310812850824,
+      "pct": 1.7876687340386777,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "BEL",
+     "name": "Bharat Electronics Limited",
+     "headline": "India\u2019s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
+     "brief": "India's defence sector is witnessing strong execution, rising indigenisation and a growing order pipeline, keeping Bharat Electronics and Solar Industries in focus.",
+     "source": "Economic Times",
+     "time": "29 Nov 11:52",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 40.2,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.29,
+      "n": 482,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 65,
+      "rsi_up": true,
+      "vm": 1.5467451890427708,
+      "dp": 47.580533174057805,
+      "pct": 1.7181705809641505,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.69,
+      "flow": "IN",
+      "sec": "Defence",
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "INDIGO",
+     "name": "InterGlobe Aviation Limited",
+     "headline": "IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here\u2019s why",
+     "brief": "IndiGo has withdrawn from 10 international destinations due to airspace restrictions, aircraft leasing issues and possibly weak demand, shrinking its overseas network.",
+     "source": "Mint",
+     "time": "28 Nov 14:30",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 39.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/indigo-drops-10-international-destinations-in-2026-indias-largest-airline-is-cutting-overseas-flights-here-s-why-11795856134529.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.8,
+      "ctx": -1.0,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.23,
+      "n": 3627,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 64,
+      "rsi_up": true,
+      "vm": 0.8823741076324388,
+      "dp": 61.25694240095277,
+      "pct": 0.6151111111111176,
+      "above20": true,
+      "bu": "Long unwinding",
+      "pcr": 0.8,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-11-27"
+     }
+    }
+   ],
+   "since_txt": "Fri 27 Nov, 15:30",
+   "matched": 23,
+   "model": {
+    "test_from": "2026-06-16",
+    "test_base_up": 46,
+    "test_n": 55014,
+    "asof": "2026-11-27",
+    "from": "2025-12-26",
+    "sessions": 227,
+    "cases": 87134,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 61.26482213438735
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (30 Nov 2026)",
+ "headline": "Gap-up opening likely - Nifty zone 25,789 - 25,866",
+ "bias_text": "GIFT Nifty 25,827.5 (+220 pts, +0.86% vs Nifty's last close). US: S&P 500 +1.60%, Nasdaq +2.31%, Dow +1.18%. Carry-over: Nifty's -1.07% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's -1.07% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 25827.4,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 25,789 - 25,866"
+ },
+ "mood_score": 0.86,
+ "mood_pic": "bull_roar",
+ "spark": [
+  23440.80078125,
+  23810.849609375,
+  23960.599609375,
+  24536.599609375,
+  25030.349609375,
+  25044.650390625,
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.6725000381469727,
+  "headline": "India VIX 16.55 (-1.72%)",
+  "text": "India VIX 16.55 (-1.72%); USD/INR 92.98 (+0.57%); US 10-yr yield 4.94 (+1.82%). India VIX eased 1.7% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,607.20",
+   "pct": "-1.07%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "91.17",
+   "pct": "-4.47%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,691.70",
+   "pct": "+1.43%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "16.55",
+   "pct": "-1.72%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.980",
+   "pct": "+0.57%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.94",
+   "pct": "+1.82%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,774.94",
+   "pct": "+1.18%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,297.49",
+   "pct": "+1.60%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,129.50",
+   "pct": "+2.31%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,698.80",
+   "pct": "+0.84%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,441.24",
+   "pct": "+0.90%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "59,389.26",
+   "pct": "+1.16%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,729.12",
+   "pct": "+0.15%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,609.35",
+   "pct": "+0.08%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,082.28",
+   "pct": "+3.39%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 59,389.26 (+1.16%), Hang Seng 22,729.12 (+0.15%), Shanghai 3,609.35 (+0.08%), Kospi 5,082.28 (+3.39%). Wall Street: Dow 50,774.94 (+1.18%), S&P 500 7,297.49 (+1.60%), Nasdaq 24,129.50 (+2.31%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,566 - 25,694",
+   "r": "25,909 - 26,037",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 25,909 / R2 26,037; a slide below 25,694 exposes 25,566. (R1 inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,958 - 63,310",
+   "r": "63,932 - 64,284",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 63,932 / R2 64,284; a slide below 63,310 exposes 62,958. (R1 inside the open zone.) Estimated from the Nifty gap.",
+   "flag": "Re-anchored to GIFT open zone"
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 01 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026. No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "ITC (In the news); DRREDDY (In the news); KOTAKBANK (In the news); 360ONE (Setup: BUY (A+)); ACE (Setup: BUY (A+)); TORNTPHARM (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "ITC Hotels block deal: BAT may sell 6.3% stake at 5% discount; floor price & mor | Asia-Pacific Stocks Track Gains on Wall Street as Tech Rebound Lifts Sentiment"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "JSWSTEEL",
+    "pct": "+1.40%"
+   },
+   {
+    "sym": "TITAN",
+    "pct": "+0.95%"
+   },
+   {
+    "sym": "HINDALCO",
+    "pct": "+0.82%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "SHRIRAMFIN",
+    "pct": "-3.99%"
+   },
+   {
+    "sym": "BAJAJ-AUTO",
+    "pct": "-3.36%"
+   },
+   {
+    "sym": "HCLTECH",
+    "pct": "-3.03%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
