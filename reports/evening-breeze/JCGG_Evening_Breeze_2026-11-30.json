@@ -1,0 +1,448 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "30 Nov 2026",
+  "date_iso": "2026-11-30",
+  "mood": {
+   "key": "bull",
+   "label": "Positive close",
+   "sub": "Nifty +2.12% in the session"
+  },
+  "label": "Positive close",
+  "headline": "Nifty gains 2.12%, Banks lead",
+  "summary": "Nifty 50 closed at 26,150.55 (+2.12%) and Sensex at 85,021.02 (+2.02%). Banks: Bank Nifty +2.77%. India VIX 16.16 (-2.39%). Brent crude -3.76%, USD/INR 92.290. 41 of 50 Nifty stocks advanced and 8 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "26,150.55",
+    "pct": "+2.12%",
+    "pts": "+543.35"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "85,021.02",
+    "pct": "+2.02%",
+    "pts": "+1681.77"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "64,787.15",
+    "pct": "+2.77%",
+    "pts": "+1746.25"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,389.80",
+    "pct": "+1.84%",
+    "pts": "+440.45"
+   }
+  ],
+  "spark": [
+   23810.849609375,
+   23960.599609375,
+   24536.599609375,
+   25030.349609375,
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125
+  ],
+  "flows": {
+   "date": "27 Nov",
+   "fii": 1634.33,
+   "dii": -556.42
+  },
+  "breadth": {
+   "up": 41,
+   "dn": 8
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,589 - 25,870",
+    "r": "26,291 - 26,431",
+    "note": "A close above 26,291 opens up 26,431; a slide below 25,870 would expose 25,589."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,043 - 63,915",
+    "r": "65,223 - 65,659",
+    "note": "A close above 65,223 opens up 65,659; a slide below 63,915 would expose 63,043."
+   }
+  ],
+  "events": [
+   "Nifty weekly expiry today (Tue 01 Dec 2026)."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,774.94",
+    "pct": "+1.18%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,297.49",
+    "pct": "+1.60%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,129.50",
+    "pct": "+2.31%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,723.46",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,465.12",
+    "pct": "+0.09%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "60,070.75",
+    "pct": "+2.32%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,902.43",
+    "pct": "+0.92%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,674.49",
+    "pct": "+1.89%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,221.17",
+    "pct": "+6.21%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "91.85",
+    "pct": "-3.76%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "84.16",
+    "pct": "+1.30%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,680.90",
+    "pct": "+1.13%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.290",
+    "pct": "-0.17%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.30",
+    "pct": "+0.28%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.94",
+    "pct": "+1.82%"
+   }
+  ],
+  "vix": {
+   "level": "16.16",
+   "pct": "-2.39%",
+   "gauge": 0.6922499656677246,
+   "text": "India VIX 16.16."
+  },
+  "headlines": [
+   "BEML Bags \u20b9320 Cr Coal India Letter Of Award For 190-Tonne Mining Dumpers",
+   "Nifty 50 top losers today, November 30: Tata Consumer, Adani Ports, Dr Reddy\u2019s and Max Healthcare among major laggards",
+   "Nifty 50 top gainers today, November 30: ICICI Bank, Eternal, NTPC, Tech Mahindra and Power Grid lead rally",
+   "Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally",
+   "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+   "Indian Stocks Open Higher as Nifty, Sensex Gain Amid Rising Oil Prices",
+   "Sensex surges more than 1,300 points as Nifty tops 25,950",
+   "Bull trend on Dalal Street! Sensex rises 1200 points, Nifty near 26K \u2014 why is market rising today? 3 reasons to explain"
+  ],
+  "gainers": [
+   [
+    "ICICIBANK",
+    "1,685.10",
+    "+5.75%"
+   ],
+   [
+    "DIVISLAB",
+    "12,158.50",
+    "+5.18%"
+   ],
+   [
+    "NTPC",
+    "335.35",
+    "+4.88%"
+   ],
+   [
+    "TECHM",
+    "950.50",
+    "+4.80%"
+   ],
+   [
+    "POWERGRID",
+    "279.75",
+    "+4.31%"
+   ]
+  ],
+  "losers": [
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "-3.71%"
+   ],
+   [
+    "BRITANNIA",
+    "4,994.80",
+    "-1.39%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,854.00",
+    "-1.38%"
+   ],
+   [
+    "DRREDDY",
+    "1,366.90",
+    "-1.07%"
+   ],
+   [
+    "INDUSINDBK",
+    "950.00",
+    "-0.88%"
+   ]
+  ],
+  "shock": [
+   [
+    "JSWSTEEL",
+    "1,332.40",
+    "3.8x avg vol",
+    "+0.85%"
+   ],
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "3.7x avg vol",
+    "-3.71%"
+   ],
+   [
+    "ADANIENT",
+    "2,639.10",
+    "3.1x avg vol",
+    "-0.05%"
+   ],
+   [
+    "BRITANNIA",
+    "4,994.80",
+    "3.0x avg vol",
+    "-1.39%"
+   ]
+  ],
+  "opening": {
+   "label": "Flat to marginally mixed start",
+   "zone": "26,111 - 26,190",
+   "headline": "Flat to marginally mixed start: Wall Street firm, Asia positive, crude easing",
+   "drivers": [
+    "GIFT Nifty 26,149.5 (-1 pts, -0.00% vs Nifty's last close).",
+    "US: S&P 500 +1.60%, Nasdaq +2.31%, Dow +1.18%.",
+    "Asia this morning: Nikkei +2.32%, Hang Seng +0.92%, Kospi +6.21%.",
+    "Currency, crude and volatility: Brent 91.85 (-3.76%); USD/INR 92.290 (-0.17%); India VIX 16.16 (-2.39%)."
+   ],
+   "next": "Tuesday, 01 December 2026",
+   "mood": "neutral",
+   "gift": {
+    "last": "26,149.5",
+    "pct": "+1.06%",
+    "premium": "-1 pts",
+    "vs": "-0.00%",
+    "asof": "30 Nov 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Tuesday, 01 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [],
+   "due": [
+    {
+     "t": "15:30",
+     "ccy": "EUR",
+     "title": "Core CPI Flash Estimate y/y",
+     "hi": false,
+     "fc": "2.6%"
+    },
+    {
+     "t": "15:30",
+     "ccy": "EUR",
+     "title": "CPI Flash Estimate y/y",
+     "hi": false,
+     "fc": "3.8%"
+    },
+    {
+     "t": "20:30",
+     "ccy": "USD",
+     "title": "ISM Manufacturing PMI",
+     "hi": false,
+     "fc": "55.2"
+    },
+    {
+     "t": "20:30",
+     "ccy": "USD",
+     "title": "JOLTS Job Openings",
+     "hi": false,
+     "fc": "7.49M"
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,766, a gap-up of 0.62% from the previous close of 25,607.",
+   "The index dipped to a low of 25,730 (+0.48%) around 9:15 AM and touched a high of 26,151 (+2.12%) around 3:30 PM.",
+   "It settled at 26,151 (+2.12%), near the top of the day's range, so buyers held control into the close.",
+   "The final hour added +224 points.",
+   "41 of the 50 Nifty stocks advanced and 8 declined; Bank Nifty outperformed (+2.77%).",
+   "Latest institutional data (27 Nov): FII/FPI net +1634 Cr, DII net -556 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,297.49 (+1.60%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$91.85 (-3.76%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.290 (-0.17%), US 10-year yield 4.94% (+1.82%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 26,149.5 (-0.00% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "TECHM",
+    "950.50",
+    "5.5%",
+    "+4.80%"
+   ],
+   [
+    "DIVISLAB",
+    "12,158.50",
+    "5.5%",
+    "+5.18%"
+   ],
+   [
+    "NTPC",
+    "335.35",
+    "5.3%",
+    "+4.88%"
+   ],
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "4.7%",
+    "-3.71%"
+   ],
+   [
+    "POWERGRID",
+    "279.75",
+    "4.7%",
+    "+4.31%"
+   ],
+   [
+    "ICICIBANK",
+    "1,685.10",
+    "4.4%",
+    "+5.75%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "HINDUNILVR",
+    "2,146.70",
+    "3.0x vol",
+    "+1.39%"
+   ],
+   [
+    "NTPC",
+    "335.35",
+    "2.7x vol",
+    "+4.88%"
+   ],
+   [
+    "CIPLA",
+    "1,455.30",
+    "2.5x vol",
+    "+1.07%"
+   ],
+   [
+    "POWERGRID",
+    "279.75",
+    "2.4x vol",
+    "+4.31%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "3.7x vol",
+    "-3.71%"
+   ],
+   [
+    "BRITANNIA",
+    "4,994.80",
+    "3.0x vol",
+    "-1.39%"
+   ],
+   [
+    "DRREDDY",
+    "1,366.90",
+    "1.9x vol",
+    "-1.07%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,854.00",
+    "1.7x vol",
+    "-1.38%"
+   ]
+  ],
+  "asof": "04:09 PM IST"
+ },
+ "title": "Evening Breeze (30 Nov 2026)",
+ "headline": "Nifty gains 2.12%, Banks lead",
+ "mood": {
+  "key": "bull",
+  "label": "Positive close",
+  "sub": "Nifty +2.12% in the session"
+ },
+ "mood_score": 2.970618461635621,
+ "mood_pic": "bull_roar",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
