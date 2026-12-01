@@ -1621,6 +1621,7 @@ function apRoute_(a, b) {
     return JSON.stringify({ ok: true, t: Date.now() });
   }
   if (a === 'ap_mail') return apMail_(b);
+  if (a === 'ap_from') { var u = Session.getEffectiveUser().getEmail(), al = []; try { al = GmailApp.getAliases(); } catch (e) { } return JSON.stringify({ ok: true, me: u, aliases: al }); }
   return JSON.stringify({ error: 'unknown action' });
 }
 function apMail_(b) {
@@ -1628,9 +1629,16 @@ function apMail_(b) {
   if (!to.length || to.some(function (x) { return !em.test(x); }) || cc.some(function (x) { return !em.test(x); })) return JSON.stringify({ error: 'check the broker e-mail address' });
   if (!b.approved) return JSON.stringify({ error: 'not approved' });
   var files = (b.files || []).slice(0, 10).map(function (f) { var nm = String(f.name || 'file').replace(/[\\\/:*?"<>|]/g, '_'), mt = String(f.mime || 'application/octet-stream'); return f.b64 ? Utilities.newBlob(Utilities.base64Decode(String(f.b64)), mt, nm) : Utilities.newBlob(String(f.data || ''), mt, nm); });   // b64 = the broker's own .docx / .xlsx, filled in the app
-  var me = Session.getEffectiveUser().getEmail();
-  MailApp.sendEmail({ to: to.join(','), cc: cc.join(','), bcc: me, subject: String(b.subject || 'AP compliance').slice(0, 200), htmlBody: String(b.html || ''), attachments: files, name: String(b.from || '').slice(0, 80) || undefined, replyTo: me });
-  return JSON.stringify({ ok: true, t: Date.now(), left: MailApp.getRemainingDailyQuota() });
+  var me = Session.getEffectiveUser().getEmail(), subj = String(b.subject || 'AP compliance').slice(0, 200), nm = String(b.from || '').slice(0, 80);
+  var snd = String(b.sender || '').trim().toLowerCase();
+  if (snd && snd !== me.toLowerCase()) {   // send AS a verified Gmail "Send mail as" address of this account (e.g. the AP's own Gmail)
+    var al = GmailApp.getAliases().map(function (x) { return String(x).toLowerCase(); });
+    if (al.indexOf(snd) < 0) return JSON.stringify({ error: snd + ' is not set up yet as a "Send mail as" address in ' + me + ' (Gmail › Settings › Accounts › Send mail as)' });
+    GmailApp.sendEmail(to.join(','), subj, 'Please view this mail in HTML.', { from: snd, name: nm || undefined, replyTo: snd, cc: cc.join(','), bcc: me + ',' + snd, htmlBody: String(b.html || ''), attachments: files });
+    return JSON.stringify({ ok: true, t: Date.now(), from: snd });
+  }
+  MailApp.sendEmail({ to: to.join(','), cc: cc.join(','), bcc: me, subject: subj, htmlBody: String(b.html || ''), attachments: files, name: nm || undefined, replyTo: me });
+  return JSON.stringify({ ok: true, t: Date.now(), from: me, left: MailApp.getRemainingDailyQuota() });
 }
 /* due list: the app saves cfg.due = [{k, doc, period, due:'yyyy-MM-dd'}] for every document not yet sent */
 function apRemind_() {
