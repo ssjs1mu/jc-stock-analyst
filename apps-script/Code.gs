@@ -1652,3 +1652,5 @@ function apRemind_() {
     htmlBody: '<p>These AP compliance documents are due for the broker:</p><table style="border-collapse:collapse;font:13px Arial">' + '<tr><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Document</th><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Period</th><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Due</th></tr>' + rows + '</table>' +
       '<p>Open <a href="https://ssjs1mu.github.io/jcgg-dashboard/compliance.html#s13">AP Compliance › Broker Filings</a>, unlock with your vault password, check the filled documents and press <b>Approve &amp; send</b>.</p><p style="color:#777">Nothing has been sent to the broker.</p>' });
 }
+/* Run ONCE from the editor (Run ▸ apAuthorize) to grant the mail permissions used by ap_mail / ap_from / apRemind_. Sends nothing. */
+function apAuthorize() { var me = Session.getEffectiveUser().getEmail(), al = GmailApp.getAliases(), q = MailApp.getRemainingDailyQuota(); Logger.log('Account: ' + me + ' | Send-mail-as: ' + (al.join(', ') || 'none') + ' | mails left today: ' + q); return me; }
