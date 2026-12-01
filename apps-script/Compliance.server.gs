@@ -18,6 +18,7 @@ function apRoute_(a, b) {
     return JSON.stringify({ ok: true, t: Date.now() });
   }
   if (a === 'ap_mail') return apMail_(b);
+  if (a === 'ap_pdf') return JSON.stringify({ ok: true, files: apFiles_(b.files).map(function (x) { return { name: x.getName(), mime: x.getContentType(), b64: Utilities.base64Encode(x.getBytes()) }; }) });
   if (a === 'ap_from') { var u = Session.getEffectiveUser().getEmail(), al = []; try { al = GmailApp.getAliases(); } catch (e) { } return JSON.stringify({ ok: true, me: u, aliases: al }); }
   return JSON.stringify({ error: 'unknown action' });
 }
@@ -25,7 +26,7 @@ function apMail_(b) {
   var em = /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/, to = String(b.to || '').split(/[,;\s]+/).filter(String), cc = String(b.cc || '').split(/[,;\s]+/).filter(String);
   if (!to.length || to.some(function (x) { return !em.test(x); }) || cc.some(function (x) { return !em.test(x); })) return JSON.stringify({ error: 'check the broker e-mail address' });
   if (!b.approved) return JSON.stringify({ error: 'not approved' });
-  var files = (b.files || []).slice(0, 10).map(function (f) { var nm = String(f.name || 'file').replace(/[\\\/:*?"<>|]/g, '_'), mt = String(f.mime || 'application/octet-stream'); return f.b64 ? Utilities.newBlob(Utilities.base64Decode(String(f.b64)), mt, nm) : Utilities.newBlob(String(f.data || ''), mt, nm); });   // b64 = the broker's own .docx / .xlsx, filled in the app
+  var files = apFiles_(b.files);
   var me = Session.getEffectiveUser().getEmail(), subj = String(b.subject || 'AP compliance').slice(0, 200), nm = String(b.from || '').slice(0, 80);
   var snd = String(b.sender || '').trim().toLowerCase();
   if (snd && snd !== me.toLowerCase()) {   // send AS a verified Gmail "Send mail as" address of this account (e.g. the AP's own Gmail)
@@ -51,3 +52,30 @@ function apRemind_() {
 }
 /* Run ONCE from the editor (Run ▸ apAuthorize) to grant the mail permissions used by ap_mail / ap_from / apRemind_. Sends nothing. */
 function apAuthorize() { var me = Session.getEffectiveUser().getEmail(), al = GmailApp.getAliases(), q = MailApp.getRemainingDailyQuota(); Logger.log('Account: ' + me + ' | Send-mail-as: ' + (al.join(', ') || 'none') + ' | mails left today: ' + q); return me; }
+/* files from the app: {name, mime, b64, pdf:'doc'|'sheet', land, keep}. pdf → converted by Google (Docs / Sheets) and exported as an A4 PDF
+   with the page set-up of the broker's format (rows never split, headings repeated, sheets fitted to the page). keep → the Word / Excel file too. */
+function apFiles_(list) {
+  var out = [];
+  (list || []).slice(0, 10).forEach(function (f) {
+    var nm = String(f.name || 'file').replace(/[\\\/:*?"<>|]/g, '_'), mt = String(f.mime || 'application/octet-stream');
+    var blob = f.b64 ? Utilities.newBlob(Utilities.base64Decode(String(f.b64)), mt, nm) : Utilities.newBlob(String(f.data || ''), mt, nm);
+    if (f.pdf) { out.push(apPdf_(blob, f.pdf, !!f.land, nm.replace(/\.(docx|xlsx)$/i, '') + '.pdf')); if (f.keep) out.push(blob); }
+    else out.push(blob);
+  });
+  return out;
+}
+function apPdf_(blob, kind, land, name) {
+  var tok = ScriptApp.getOAuthToken(), bd = 'apb' + Date.now();
+  var meta = { name: 'tmp_' + name, mimeType: kind === 'doc' ? 'application/vnd.google-apps.document' : 'application/vnd.google-apps.spreadsheet', parents: [apFolder_().getId()] };
+  var body = Utilities.newBlob('--' + bd + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify(meta) + '\r\n--' + bd + '\r\nContent-Type: ' + blob.getContentType() + '\r\n\r\n').getBytes()
+    .concat(blob.getBytes()).concat(Utilities.newBlob('\r\n--' + bd + '--').getBytes());
+  var r = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id', { method: 'post', contentType: 'multipart/related; boundary=' + bd, payload: body, headers: { Authorization: 'Bearer ' + tok }, muteHttpExceptions: true });
+  var id = (JSON.parse(r.getContentText() || '{}') || {}).id; if (!id) throw new Error('PDF conversion failed for ' + name + ': ' + r.getContentText().slice(0, 160));
+  try {
+    var url = kind === 'doc' ? 'https://www.googleapis.com/drive/v3/files/' + id + '/export?mimeType=application/pdf'
+      : 'https://docs.google.com/spreadsheets/d/' + id + '/export?format=pdf&size=A4&portrait=' + (land ? 'false' : 'true') + '&scale=4&gridlines=false&printtitle=false&sheetnames=false&pagenum=UNDEFINED&horizontal_alignment=CENTER&vertical_alignment=TOP&top_margin=0.5&bottom_margin=0.5&left_margin=0.4&right_margin=0.4';
+    var p = UrlFetchApp.fetch(url, { headers: { Authorization: 'Bearer ' + tok }, muteHttpExceptions: true });
+    if (p.getResponseCode() !== 200) throw new Error('PDF export failed for ' + name + ' (' + p.getResponseCode() + ')');
+    return p.getBlob().setName(name).setContentType('application/pdf');
+  } finally { try { DriveApp.getFileById(id).setTrashed(true); } catch (e) { } }
+}
