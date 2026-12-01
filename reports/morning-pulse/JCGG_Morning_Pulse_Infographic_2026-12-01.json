@@ -1,0 +1,1500 @@
+{
+ "book": {
+  "flows": {
+   "date": "27 Nov",
+   "fii": 1634.33,
+   "dii": -556.42
+  },
+  "pcr": {
+   "pcr": 1.2479491616847234,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "01 Dec 2026",
+  "date_iso": "2026-12-01",
+  "mood": {
+   "key": "bear",
+   "label": "Weak start likely",
+   "sub": "Indicative Nifty opening zone 26,049 - 26,127"
+  },
+  "label": "Weak start likely",
+  "zone": "26,049 - 26,127",
+  "headline": "Weak start likely - Nifty zone 26,049 - 26,127",
+  "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's +2.12% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's +2.12% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   23810.849609375,
+   23960.599609375,
+   24536.599609375,
+   25030.349609375,
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125
+  ],
+  "proj": 26087.8,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "26,150.55",
+    "pct": "+2.12%",
+    "pts": "+543.35"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "85,021.02",
+    "pct": "+2.02%",
+    "pts": "+1681.77"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,787.15",
+    "pct": "+2.77%",
+    "pts": "+1746.25"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,389.80",
+    "pct": "+1.84%",
+    "pts": "+440.45"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,589 - 25,870",
+    "r": "26,291 - 26,431",
+    "note": "A sustained move above 26,291 opens up 26,431; a slide below 25,870 would expose 25,589.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,043 - 63,915",
+    "r": "65,223 - 65,659",
+    "note": "A sustained move above 65,223 opens up 65,659; a slide below 63,915 would expose 63,043.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,823.73",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,344.73",
+    "pct": "+0.65%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,479.21",
+    "pct": "+1.45%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,695.20",
+    "pct": "-0.03%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,373.68",
+    "pct": "-0.27%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "60,460.69",
+    "pct": "+0.65%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,712.86",
+    "pct": "-0.83%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,657.93",
+    "pct": "-0.45%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,355.26",
+    "pct": "+2.57%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "88.54",
+    "pct": "-7.44%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "82.99",
+    "pct": "+0.72%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,631.20",
+    "pct": "-0.94%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.290",
+    "pct": "-0.75%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.38",
+    "pct": "-0.01%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.92",
+    "pct": "-0.26%"
+   }
+  ],
+  "vix": {
+   "level": "16.16",
+   "pct": "-2.36%",
+   "gauge": 0.6920000076293945,
+   "text": "India VIX 16.16 (-2.36%); USD/INR 92.29 (-0.75%); US 10-yr yield 4.92 (-0.26%). India VIX eased 2.4% - volatility expectations cooling."
+  },
+  "events": [
+   "Nifty weekly expiry today (Tue 01 Dec 2026).",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "SBIN",
+    "In the news",
+    "RBI could raise repo rate by 50 bps in December: Why SBI believes the time is right"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800"
+   ],
+   [
+    "ICICIBANK",
+    "In the news",
+    "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer"
+   ],
+   [
+    "360ONE",
+    "Setup: BUY (A+)",
+    "Entry 1,235.5, stop 1,221.1, target 1,264.0"
+   ],
+   [
+    "ACE",
+    "Setup: BUY (A+)",
+    "Entry 1,330.7, stop 1,312.1, target 1,382.0"
+   ],
+   [
+    "TORNTPHARM",
+    "Setup: BUY (A+)",
+    "Entry 5,058.0, stop 5,017.6, target 5,133.9"
+   ],
+   [
+    "AETHER",
+    "Setup: BUY (A+)",
+    "Entry 1,772.2, stop 1,742.0, target 1,826.9"
+   ],
+   [
+    "JSWSTEEL",
+    "Volume surge (last session)",
+    "3.8x average volume, +0.85%"
+   ]
+  ],
+  "headlines": [
+   "Asia stocks pause, dollar supported as AI, Fed risks in focus, Money News",
+   "GIFT Nifty signals a December dip after 543-point rally; can Nifty defend 26,000?",
+   "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+   "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
+   "Stock Market Today: Gift Nifty, GDP To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 1",
+   "Stock market outlook today,1 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since April 2020"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "360ONE",
+     "side": "BUY",
+     "entry": "1,235.48",
+     "sl": "1,221.07",
+     "t1": "1,264.00",
+     "t2": "1,285.62",
+     "rr": "2.0",
+     "risk": "14.41",
+     "riskpct": "1.17%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 40: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "ACE",
+     "side": "BUY",
+     "entry": "1,330.69",
+     "sl": "1,312.10",
+     "t1": "1,381.97",
+     "t2": "1,409.85",
+     "rr": "2.8",
+     "risk": "18.59",
+     "riskpct": "1.40%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "side": "BUY",
+     "entry": "5,058.04",
+     "sl": "5,017.56",
+     "t1": "5,133.93",
+     "t2": "5,194.65",
+     "rr": "1.9",
+     "risk": "40.48",
+     "riskpct": "0.80%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "Market: Nifty bullish \u00b7 VIX 16.5"
+     ]
+    },
+    {
+     "sym": "AETHER",
+     "side": "BUY",
+     "entry": "1,772.21",
+     "sl": "1,741.95",
+     "t1": "1,826.93",
+     "t2": "1,883.87",
+     "rr": "1.8",
+     "risk": "30.26",
+     "riskpct": "1.71%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "Market: Nifty bullish \u00b7 VIX 16.5"
+     ]
+    },
+    {
+     "sym": "AEGISVOPAK",
+     "side": "BUY",
+     "entry": "286.09",
+     "sl": "281.44",
+     "t1": "295.29",
+     "t2": "302.26",
+     "rr": "2.0",
+     "risk": "4.65",
+     "riskpct": "1.63%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 27: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [
+    {
+     "sym": "CCL",
+     "side": "SELL",
+     "entry": "914.55",
+     "sl": "926.55",
+     "t1": "888.53",
+     "t2": "871.48",
+     "rr": "2.2",
+     "risk": "12.00",
+     "riskpct": "1.31%",
+     "conv": 83,
+     "convl": "High",
+     "grade": "A",
+     "S": 7.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 20: developing trend"
+     ]
+    },
+    {
+     "sym": "CONCOR",
+     "side": "SELL",
+     "entry": "418.66",
+     "sl": "423.15",
+     "t1": "410.47",
+     "t2": "403.73",
+     "rr": "1.8",
+     "risk": "4.49",
+     "riskpct": "1.07%",
+     "conv": 83,
+     "convl": "High",
+     "grade": "A",
+     "S": 7.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 21: developing trend"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "BEML",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.23 < 1.5)"
+    },
+    {
+     "sym": "CUPID",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.26 < 1.5)"
+    },
+    {
+     "sym": "J&KBANK",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.44 < 1.5)"
+    },
+    {
+     "sym": "PTCIL",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.41 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "26,089.0",
+   "pct": "+0.01%",
+   "premium": "-62 pts",
+   "vs": "-0.24%",
+   "asof": "01 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "ICICIBANK",
+    "1,685.10",
+    "+5.75%"
+   ],
+   [
+    "DIVISLAB",
+    "12,158.50",
+    "+5.18%"
+   ],
+   [
+    "NTPC",
+    "335.35",
+    "+4.88%"
+   ],
+   [
+    "TECHM",
+    "950.50",
+    "+4.80%"
+   ],
+   [
+    "POWERGRID",
+    "279.75",
+    "+4.31%"
+   ]
+  ],
+  "losers": [
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "-3.71%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,485.00",
+    "-3.36%"
+   ],
+   [
+    "EICHERMOT",
+    "8,003.50",
+    "-2.16%"
+   ],
+   [
+    "MARUTI",
+    "13,765.00",
+    "-1.78%"
+   ],
+   [
+    "GRASIM",
+    "3,124.20",
+    "-1.72%"
+   ]
+  ],
+  "shock": [
+   [
+    "JSWSTEEL",
+    "1,332.40",
+    "3.8x avg vol",
+    "+0.85%"
+   ],
+   [
+    "TATACONSUM",
+    "1,112.20",
+    "3.7x avg vol",
+    "-3.71%"
+   ],
+   [
+    "ADANIENT",
+    "2,639.10",
+    "3.1x avg vol",
+    "-0.05%"
+   ],
+   [
+    "BRITANNIA",
+    "4,994.80",
+    "3.0x avg vol",
+    "-1.39%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,589",
+     "25,870",
+     "26,010",
+     "26,291",
+     "26,431"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,043",
+     "63,915",
+     "64,351",
+     "65,223",
+     "65,659"
+    ]
+   }
+  ],
+  "est": -0.24,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "ITC",
+     "name": "ITC Limited",
+     "headline": "BAT exits ITC Hotels with \u20b92,367 crore through pre-market block deal",
+     "brief": "The move comes after BAT sold its 9 per cent stake in ITC hotels in the month of December last year for over \u20b93,800 crore, cutting its holding in the hospitality company to just about 6.3 per cent",
+     "source": "Business Standard",
+     "time": "30 Nov 21:13",
+     "tag": "FUNDS",
+     "tone": "",
+     "score": 146.6,
+     "also": [
+      "Economic Times",
+      "Mint"
+     ],
+     "n": 4,
+     "link": "https://www.business-standard.com/companies/news/bat-exits-itc-hotels-with-2-367-crore-through-pre-market-block-deal-126113001343_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 53,
+      "p_dn": 46,
+      "avg": 0.5,
+      "n": 1058,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 70,
+      "rsi_up": false,
+      "vm": 0.5435596610382661,
+      "dp": 48.24566679738842,
+      "pct": -0.7491856677524467,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "BPCL",
+     "name": "Bharat Petroleum Corporation Limited",
+     "headline": "Petrol marketing margins turn positive, diesel still in red: BPCL chief",
+     "brief": "BPCL chief Sanjay Khanna said crude oil prices in the range of $75-80 per barrel would make the situation broadly neutral for the company, as diesel sales remain loss-making",
+     "source": "Business Standard",
+     "time": "30 Nov 20:16",
+     "tag": "RESULTS",
+     "tone": "dn",
+     "score": 125.7,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/petrol-marketing-margins-turn-positive-diesel-still-in-red-bpcl-chief-126113001257_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.3,
+      "ctx": -1.5,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 53,
+      "rsi_up": true,
+      "vm": 0.7345387633536268,
+      "dp": 64.06853305762439,
+      "pct": 0.29254022428084975,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "POWERGRID",
+     "name": "Power Grid Corporation of India Limited",
+     "headline": "Power Grid board approves unsecured ECB term loan facility of up to $800Mn",
+     "brief": "The board of the Maharatna company also approved the proposal for borrowing up to \u20b945,000 crore till March 2027.",
+     "source": "BusinessLine",
+     "time": "30 Nov 21:34",
+     "tag": "APPROVAL",
+     "tone": "up",
+     "score": 123.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/power-grid-board-approves-unsecured-ecb-term-loan-facility-of-up-to-800mn/article71762325.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 59,
+      "rsi_up": true,
+      "vm": 0.8198494915603791,
+      "dp": 59.397549680984994,
+      "pct": 0.46825248173815326,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans",
+     "brief": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December.",
+     "source": "Mint",
+     "time": "30 Nov 19:47",
+     "tag": "FUNDS",
+     "tone": "up",
+     "score": 120.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.04,
+      "n": 1009,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 47,
+      "rsi_up": false,
+      "vm": 0.805019500853757,
+      "dp": 50.33523582451854,
+      "pct": -1.4037122969837614,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "MEESHO",
+     "name": "Meesho Limited",
+     "headline": "Meesho board members Rohit Bhagat and Mohit Bhatnagar resign: Who are they and why did they step down?",
+     "brief": "Bhagat, who joined in 2023, cited a conflict of interest, while Bhatnagar, a Peak XV Partners nominee who joined in 2018, cited pre-existing commitments.",
+     "source": "Mint",
+     "time": "30 Nov 21:32",
+     "tag": "MANAGEMENT",
+     "tone": "dn",
+     "score": 116.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/people/meesho-board-members-rohit-bhagat-and-mohit-bhatnagar-resign-who-are-they-and-why-did-they-step-down-11796052486972.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.3,
+      "ctx": -1.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.23,
+      "n": 2225,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 65,
+      "rsi_up": true,
+      "vm": 1.1040780430333557,
+      "dp": 59.39670571059257,
+      "pct": 2.8412256267409415,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "BOSCHLTD",
+     "name": "Bosch Limited",
+     "headline": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
+     "brief": "Bosch stock split, bonus issue 2026: Bosch share price opened at \u20b949,955 apiece on NSE today, as compared to previous close of \u20b949,170 on Friday last week.",
+     "source": "Mint",
+     "time": "30 Nov 17:30",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 115.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 1827,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 54,
+      "rsi_up": true,
+      "vm": 0.6961655676255402,
+      "dp": 45.65937418286411,
+      "pct": 0.6962932623387261,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "ADANIGREEN",
+     "name": "Adani Green Energy Limited",
+     "headline": "Adani Green Energy signs agreements to sell 10,258 MWh of stored power",
+     "brief": "Adani Green Energy subsidiaries have signed power sale agreements with PTSL for 10,258 MWh of electricity from battery storage projects at \u20b94.94 per kWh, plus charging costs.",
+     "source": "Business Standard",
+     "time": "30 Nov 20:01",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 115.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/adani-green-energy-signs-agreements-to-sell-10-258-mwh-of-stored-power-126113001222_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.54,
+      "n": 1381,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 44,
+      "rsi_up": false,
+      "vm": 0.8180124731207278,
+      "dp": 41.209902293113785,
+      "pct": -1.5717674970344042,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "AXISBANK",
+     "name": "Axis Bank Limited",
+     "headline": "Citi Hikes Axis Bank Share Price Target, Bernstein, Jefferies Remain Bullish; NIM Recovery In Focus",
+     "brief": "Citi expects Axis Bank's NIM recovery to begin in Q4FY27, supported by repo rate repricing, FCNR deposit deployment and an improving asset-liability mix.",
+     "source": "NDTV Profit",
+     "time": "01 Dec 07:46",
+     "tag": "BROKERAGE",
+     "tone": "dn",
+     "score": 81.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/citi-hikes-axis-bank-share-price-target-bernstein-jefferies-remain-bullish-nim-recovery-in-focus-12399361#publisher=newsstand",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.8,
+      "ctx": -1.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.51,
+      "n": 2463,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 0.7689026840701249,
+      "dp": 67.5585017860847,
+      "pct": -1.9815340909090973,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "TATASTEEL",
+     "name": "Tata Steel Limited",
+     "headline": "Tata Steel board seen reviewing valuation, funding concerns in APL Apollo deal",
+     "brief": "The board review comes amid growing investor scrutiny of the proposed transaction",
+     "source": "BusinessLine",
+     "time": "30 Nov 20:57",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 76.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/tata-steel-board-seen-reviewing-valuation-funding-concerns-in-apl-apollo-deal/article71762113.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.4,
+      "ctx": -0.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.03,
+      "n": 2263,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 5776,
+      "t_avg": 0.07,
+      "edge": 0.1,
+      "rsi": 37,
+      "rsi_up": true,
+      "vm": 1.1467576225847989,
+      "dp": 44.36328992171233,
+      "pct": 0.24458847988260102,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "PREMIERENE",
+     "name": "Premier Energies Limited",
+     "headline": "Premier Energies partners RCT Space GmbH for space solar segment",
+     "brief": "The two companies will also jointly set up a dedicated R&D centre in India for space solar based on RCT Space\u2019s patented technologies",
+     "source": "BusinessLine",
+     "time": "30 Nov 17:14",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 64.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/premier-energies-partners-rct-space-gmbh-for-space-solar-segment/article71760763.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.01,
+      "n": 175,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 9219,
+      "t_avg": -0.13,
+      "edge": -1.7,
+      "rsi": 36,
+      "rsi_up": true,
+      "vm": 2.6871516148951247,
+      "dp": 48.371156537118054,
+      "pct": 0.9956440572495333,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "GODFRYPHLP",
+     "name": "Godfrey Phillips India Limited",
+     "headline": "Buy or sell? Godfrey Phillips India shares rise 7% as Lalit Modi declares thaw in dispute with mother Bina Modi",
+     "brief": "Godfrey Phillips India shares skyrocketed on Monday after the announcement of reconsiliation in the family dispute by Lalit K Modi",
+     "source": "Mint",
+     "time": "30 Nov 16:22",
+     "tag": "SHARES",
+     "tone": "up",
+     "score": 63.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/buy-or-sell-godfrey-phillips-india-shares-rise-7-as-lalit-modi-declares-thaw-in-dispute-with-mother-bina-modi-11796033278333.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.56,
+      "n": 2715,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 51,
+      "rsi_up": true,
+      "vm": 0.8300541642259098,
+      "dp": 31.917032831313776,
+      "pct": 1.8187999320074741,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "HDFC Bank CFO Vaidyanathan retires, Puneet Sharma to take charge on Dec 1",
+     "brief": "Srinivasan Vaidyanathan retires after an eight-year association with HDFC Bank, with Puneet Sharma, who was named CFO-designate in June, set to take charge on December 1",
+     "source": "Business Standard",
+     "time": "30 Nov 21:52",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 45.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/people/hdfc-bank-cfo-vaidyanathan-retires-puneet-sharma-to-take-charge-on-dec-1-126113001407_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.8,
+      "ctx": -1.0,
+      "p_up": 53,
+      "p_dn": 46,
+      "avg": 0.5,
+      "n": 1058,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 71,
+      "rsi_up": false,
+      "vm": 0.7763617104342629,
+      "dp": 66.20654193785847,
+      "pct": -0.5510440835266821,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "ETERNAL",
+     "name": "ETERNAL LIMITED",
+     "headline": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
+     "brief": "Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee.",
+     "source": "Economic Times",
+     "time": "30 Nov 20:39",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 41.6,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.51,
+      "n": 2463,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 57,
+      "rsi_up": false,
+      "vm": 0.8370997772389095,
+      "dp": 56.08751313882207,
+      "pct": -1.2782159369050825,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "LT",
+     "name": "Larsen & Toubro Limited",
+     "headline": "Broker\u2019s call: L&T (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "30 Nov 16:05",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 39.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/brokers-call-lampt-buy/article71760661.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 51,
+      "p_dn": 48,
+      "avg": 0.44,
+      "n": 5588,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 57,
+      "rsi_up": false,
+      "vm": 0.4975863943685776,
+      "dp": 51.84381409264107,
+      "pct": -0.5711381621935665,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "SWIGGY",
+     "name": "Swiggy Limited",
+     "headline": "Ownly starts charging delivery fee as Swiggy, Zomato lean on loyalty perks",
+     "brief": "Rapido-owned Ownly will add a distance-based delivery fee in Bengaluru from November 30: \u20b925 on orders under \u20b999; free delivery above \u20b999",
+     "source": "BusinessLine",
+     "time": "30 Nov 21:05",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 36.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/ownly-starts-charging-delivery-fee-as-swiggy-zomato-lean-on-loyalty-perks/article71762158.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.54,
+      "n": 1381,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 38,
+      "rsi_up": false,
+      "vm": 0.6020096208962159,
+      "dp": 33.132147035513455,
+      "pct": -1.6017055704367826,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "URBANCO",
+     "name": "Urban Company Limited",
+     "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
+     "brief": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore.",
+     "source": "Economic Times",
+     "time": "30 Nov 20:46",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 34.9,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.56,
+      "n": 2715,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 1.2618053983708262,
+      "dp": 41.78453972616031,
+      "pct": 2.4601686972820924,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "CRISIL",
+     "name": "Crisil Limited",
+     "headline": "Private airports' revenue to grow 10-12% to Rs 27,000 crore this fiscal: Crisil",
+     "brief": "Passenger traffic at private airports, which remained flat in the first half of the fiscal, is expected to grow by just 5-6% during the year.",
+     "source": "Economic Times",
+     "time": "30 Nov 17:45",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 33.5,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/private-airports-revenue-to-grow-10-12-to-rs-27000-crore-this-fiscal-crisil/articleshow/136294966.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.9,
+      "ctx": -0.5,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 0.64,
+      "n": 258,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 11550,
+      "t_avg": 0.19,
+      "edge": 2.8,
+      "rsi": 23,
+      "rsi_up": false,
+      "vm": 2.1570288086260017,
+      "dp": 64.93099975502872,
+      "pct": -1.2923664889872182,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold And Silver Rates Today, December 1: Check 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru",
+     "brief": "Gold and silver prices in India fell due to a stronger rupee and weak global trends, lowering the cost of imported bullion.",
+     "source": "NDTV Profit",
+     "time": "01 Dec 07:15",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-and-silver-rates-today-december-1-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-12399251#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.54,
+      "n": 1381,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 23255,
+      "t_avg": -0.17,
+      "edge": -1.7,
+      "rsi": 38,
+      "rsi_up": false,
+      "vm": 0.5415907660318727,
+      "dp": 36.340088233345305,
+      "pct": -1.6077404335806715,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-27"
+     }
+    }
+   ],
+   "since_txt": "Mon 30 Nov, 15:30",
+   "matched": 18,
+   "model": {
+    "test_from": "2026-06-16",
+    "test_base_up": 46,
+    "test_n": 55014,
+    "asof": "2026-11-27",
+    "from": "2025-12-26",
+    "sessions": 227,
+    "cases": 87134,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": false,
+    "breadth": 61.26482213438735
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (01 Dec 2026)",
+ "headline": "Weak start likely - Nifty zone 26,049 - 26,127",
+ "bias_text": "GIFT Nifty 26,089.0 (-62 pts, -0.24% vs Nifty's last close). US: S&P 500 +0.65%, Nasdaq +1.45%, Dow +0.10%. Carry-over: Nifty's +2.12% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's +2.12% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 26087.8,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 26,049 - 26,127"
+ },
+ "mood_score": -0.24,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  23810.849609375,
+  23960.599609375,
+  24536.599609375,
+  25030.349609375,
+  25044.650390625,
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.6920000076293945,
+  "headline": "India VIX 16.16 (-2.36%)",
+  "text": "India VIX 16.16 (-2.36%); USD/INR 92.29 (-0.75%); US 10-yr yield 4.92 (-0.26%). India VIX eased 2.4% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "26,150.55",
+   "pct": "+2.12%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "88.54",
+   "pct": "-7.44%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,631.20",
+   "pct": "-0.94%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "16.16",
+   "pct": "-2.36%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.290",
+   "pct": "-0.75%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.92",
+   "pct": "-0.26%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,823.73",
+   "pct": "+0.10%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,344.73",
+   "pct": "+0.65%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,479.21",
+   "pct": "+1.45%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,695.20",
+   "pct": "-0.03%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,373.68",
+   "pct": "-0.27%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "60,460.69",
+   "pct": "+0.65%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,712.86",
+   "pct": "-0.83%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,657.93",
+   "pct": "-0.45%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,355.26",
+   "pct": "+2.57%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 60,460.69 (+0.65%), Hang Seng 22,712.86 (-0.83%), Shanghai 3,657.93 (-0.45%), Kospi 5,355.26 (+2.57%). Wall Street: Dow 50,823.73 (+0.10%), S&P 500 7,344.73 (+0.65%), Nasdaq 24,479.21 (+1.45%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,589 - 25,870",
+   "r": "26,291 - 26,431",
+   "note": "A sustained move above 26,291 opens up 26,431; a slide below 25,870 would expose 25,589.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "63,043 - 63,915",
+   "r": "65,223 - 65,659",
+   "note": "A sustained move above 65,223 opens up 65,659; a slide below 63,915 would expose 63,043.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Nifty weekly expiry today (Tue 01 Dec 2026). No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "SBIN (In the news); KOTAKBANK (In the news); ICICIBANK (In the news); 360ONE (Setup: BUY (A+)); ACE (Setup: BUY (A+)); TORNTPHARM (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Asia stocks pause, dollar supported as AI, Fed risks in focus, Money News | GIFT Nifty signals a December dip after 543"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "ICICIBANK",
+    "pct": "+5.75%"
+   },
+   {
+    "sym": "DIVISLAB",
+    "pct": "+5.18%"
+   },
+   {
+    "sym": "NTPC",
+    "pct": "+4.88%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "TATACONSUM",
+    "pct": "-3.71%"
+   },
+   {
+    "sym": "BAJAJ-AUTO",
+    "pct": "-3.36%"
+   },
+   {
+    "sym": "EICHERMOT",
+    "pct": "-2.16%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
