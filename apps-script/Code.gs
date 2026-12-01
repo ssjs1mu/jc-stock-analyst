@@ -1627,7 +1627,7 @@ function apMail_(b) {
   var em = /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/, to = String(b.to || '').split(/[,;\s]+/).filter(String), cc = String(b.cc || '').split(/[,;\s]+/).filter(String);
   if (!to.length || to.some(function (x) { return !em.test(x); }) || cc.some(function (x) { return !em.test(x); })) return JSON.stringify({ error: 'check the broker e-mail address' });
   if (!b.approved) return JSON.stringify({ error: 'not approved' });
-  var files = (b.files || []).slice(0, 10).map(function (f) { return Utilities.newBlob(String(f.data || ''), String(f.mime || 'text/html'), String(f.name || 'file.doc').replace(/[\\\/:*?"<>|]/g, '_')); });
+  var files = (b.files || []).slice(0, 10).map(function (f) { var nm = String(f.name || 'file').replace(/[\\\/:*?"<>|]/g, '_'), mt = String(f.mime || 'application/octet-stream'); return f.b64 ? Utilities.newBlob(Utilities.base64Decode(String(f.b64)), mt, nm) : Utilities.newBlob(String(f.data || ''), mt, nm); });   // b64 = the broker's own .docx / .xlsx, filled in the app
   var me = Session.getEffectiveUser().getEmail();
   MailApp.sendEmail({ to: to.join(','), cc: cc.join(','), bcc: me, subject: String(b.subject || 'AP compliance').slice(0, 200), htmlBody: String(b.html || ''), attachments: files, name: String(b.from || '').slice(0, 80) || undefined, replyTo: me });
   return JSON.stringify({ ok: true, t: Date.now(), left: MailApp.getRemainingDailyQuota() });
