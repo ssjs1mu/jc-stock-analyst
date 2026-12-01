@@ -941,6 +941,7 @@ function ghWatchdog_() {
 }
 function tgPostReports() {
   ghWatchdog_();
+  try { apRemind_(); } catch (e) { }   // AP compliance due reminder to the owner (Compliance.server.gs)
   var pp = PropertiesService.getScriptProperties(); if (!pp.getProperty('TG_TOKEN') || !pp.getProperty('TG_CHAT')) return 0; // not configured yet - stay quiet
   var s = tgProps_(), sent = {}; try { sent = JSON.parse(s.p.getProperty('TG_SENT') || '{}'); } catch (e) { }
   var today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd'), n = 0;
@@ -1220,6 +1221,11 @@ function postRoute_(b) {
     if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
     return a === 'pf_save' ? pfSave_(b) : a === 'pf_load' ? pfLoad_() : a === 'pf_state_save' ? pfStateSave_(b) : a === 'pf_state_load' ? pfStateLoad_() : pfClear_();
+  }
+  if (/^ap_/.test(a)) {   // AP Compliance (Compliance.server.gs)
+    if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
+    if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
+    return apRoute_(a, b);
   }
   if (/^(cl_|tg_)/.test(a)) {
     if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
@@ -1593,3 +1599,48 @@ function rulesGet_() {
   catch (e) { return JSON.stringify({ error: String(e) }); }
 }
 function rulesLive_() { try { var j = JSON.parse(rulesGet_()); return j.rules || []; } catch (e) { return []; } }
+
+
+/* ===================== AP Compliance (jcgg-dashboard compliance.html) =====================
+   ap_load / ap_save : the AP's personal details live ONLY in an encrypted file (AES-GCM, password known to the owner alone;
+                       this script never sees the password) - Drive › Joshi's Corner - Client Uploads › AP Compliance › AP_vault.jcvault.
+                       The non-secret settings (answers, intervals, what was sent) are kept next to it as AP_settings.json.
+   ap_mail           : sends the pack to the broker's compliance desk. Called only from the app after the owner has seen the
+                       full filled-in documents and pressed "Approve & send". All three need the admin passcode.
+   apRemind_()       : from the 5-minute poster - once a day (09:30 IST) e-mails the OWNER (never the broker) when a document
+                       is due, with a link to review it. Nothing is sent to the broker without approval in the app. */
+var AP_VAULT = 'AP_vault.jcvault', AP_CFG = 'AP_settings.json';
+function apFolder_() { return pfFolder_(pfRoot_(), 'AP Compliance'); }
+function apFile_(name) { var it = apFolder_().getFilesByName(name); return it.hasNext() ? it.next() : null; }
+function apPut_(name, txt) { var f = apFile_(name); if (f) f.setContent(txt); else apFolder_().createFile(name, txt, MimeType.PLAIN_TEXT); }
+function apRoute_(a, b) {
+  if (a === 'ap_load') { var v = apFile_(AP_VAULT), c = apFile_(AP_CFG); return JSON.stringify({ ok: true, vault: v ? v.getBlob().getDataAsString() : '', cfg: c ? c.getBlob().getDataAsString() : '' }); }
+  if (a === 'ap_save') {
+    if (b.vault != null) { var s = String(b.vault); if (!/^JCV1\.[A-Za-z0-9+\/=]+$/.test(s) || s.length > 400000) return JSON.stringify({ error: 'not an encrypted vault' }); apPut_(AP_VAULT, s); }
+    if (b.cfg != null) { var t = typeof b.cfg === 'string' ? b.cfg : JSON.stringify(b.cfg); if (t.length > 200000) return JSON.stringify({ error: 'settings too large' }); JSON.parse(t); apPut_(AP_CFG, t); }
+    return JSON.stringify({ ok: true, t: Date.now() });
+  }
+  if (a === 'ap_mail') return apMail_(b);
+  return JSON.stringify({ error: 'unknown action' });
+}
+function apMail_(b) {
+  var em = /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/, to = String(b.to || '').split(/[,;\s]+/).filter(String), cc = String(b.cc || '').split(/[,;\s]+/).filter(String);
+  if (!to.length || to.some(function (x) { return !em.test(x); }) || cc.some(function (x) { return !em.test(x); })) return JSON.stringify({ error: 'check the broker e-mail address' });
+  if (!b.approved) return JSON.stringify({ error: 'not approved' });
+  var files = (b.files || []).slice(0, 10).map(function (f) { return Utilities.newBlob(String(f.data || ''), String(f.mime || 'text/html'), String(f.name || 'file.doc').replace(/[\\\/:*?"<>|]/g, '_')); });
+  var me = Session.getEffectiveUser().getEmail();
+  MailApp.sendEmail({ to: to.join(','), cc: cc.join(','), bcc: me, subject: String(b.subject || 'AP compliance').slice(0, 200), htmlBody: String(b.html || ''), attachments: files, name: String(b.from || '').slice(0, 80) || undefined, replyTo: me });
+  return JSON.stringify({ ok: true, t: Date.now(), left: MailApp.getRemainingDailyQuota() });
+}
+/* due list: the app saves cfg.due = [{k, doc, period, due:'yyyy-MM-dd'}] for every document not yet sent */
+function apRemind_() {
+  var ist = new Date(Date.now() + 19800000), min = ist.getUTCHours() * 60 + ist.getUTCMinutes(); if (min < 570 || min > 600) return;
+  var p = PropertiesService.getScriptProperties(), today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd'); if (p.getProperty('AP_REM') === today) return;
+  p.setProperty('AP_REM', today);
+  var f = apFile_(AP_CFG); if (!f) return; var cfg = {}; try { cfg = JSON.parse(f.getBlob().getDataAsString()); } catch (e) { return; }
+  var due = (cfg.due || []).filter(function (d) { return d.due && d.due <= today; }); if (!due.length) return;
+  var rows = due.map(function (d) { return '<tr><td style="padding:4px 10px;border:1px solid #ccd">' + d.doc + '</td><td style="padding:4px 10px;border:1px solid #ccd">' + d.period + '</td><td style="padding:4px 10px;border:1px solid #ccd">' + d.due.split('-').reverse().join('-') + '</td></tr>'; }).join('');
+  MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: 'AP compliance due - ' + due.length + ' document' + (due.length > 1 ? 's' : '') + ' waiting for your approval',
+    htmlBody: '<p>These AP compliance documents are due for the broker:</p><table style="border-collapse:collapse;font:13px Arial">' + '<tr><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Document</th><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Period</th><th style="padding:4px 10px;border:1px solid #ccd;background:#eef2f8">Due</th></tr>' + rows + '</table>' +
+      '<p>Open <a href="https://ssjs1mu.github.io/jcgg-dashboard/compliance.html#s13">AP Compliance › Broker Filings</a>, unlock with your vault password, check the filled documents and press <b>Approve &amp; send</b>.</p><p style="color:#777">Nothing has been sent to the broker.</p>' });
+}

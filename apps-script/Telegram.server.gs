@@ -50,6 +50,7 @@ function ghWatchdog_() {
 }
 function tgPostReports() {
   ghWatchdog_();
+  try { apRemind_(); } catch (e) { }   // AP compliance due reminder to the owner (Compliance.server.gs)
   var pp = PropertiesService.getScriptProperties(); if (!pp.getProperty('TG_TOKEN') || !pp.getProperty('TG_CHAT')) return 0; // not configured yet - stay quiet
   var s = tgProps_(), sent = {}; try { sent = JSON.parse(s.p.getProperty('TG_SENT') || '{}'); } catch (e) { }
   var today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd'), n = 0;

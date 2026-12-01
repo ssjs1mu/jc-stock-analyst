@@ -98,6 +98,11 @@ function postRoute_(b) {
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
     return a === 'pf_save' ? pfSave_(b) : a === 'pf_load' ? pfLoad_() : a === 'pf_state_save' ? pfStateSave_(b) : a === 'pf_state_load' ? pfStateLoad_() : pfClear_();
   }
+  if (/^ap_/.test(a)) {   // AP Compliance (Compliance.server.gs)
+    if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
+    if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
+    return apRoute_(a, b);
+  }
   if (/^(cl_|tg_)/.test(a)) {
     if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
