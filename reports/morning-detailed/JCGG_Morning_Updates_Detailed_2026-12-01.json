@@ -1,0 +1,284 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "01 Dec 2026",
+ "report_time": "08:13 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 26,049 - 26,127"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Weak start likely: Wall Street firm, Asia positive, crude easing. Expected Nifty opening zone: 26,049 - 26,127 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 26,089.0 (-62 pts, -0.24% vs Nifty's last close).",
+      "US: S&P 500 +0.65%, Nasdaq +1.45%, Dow +0.10%.",
+      "Asia this morning: Nikkei +0.66%, Hang Seng -0.82%, Kospi +2.54%.",
+      "Currency, crude and volatility: Brent 88.46 (-7.53%); USD/INR 92.290 (-0.75%); India VIX 16.16 (-2.36%)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Carry-over from yesterday: Nifty's +2.12% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour."
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Nifty weekly expiry today (Tue 01 Dec 2026).",
+      "No major quarterly results flagged for today."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "SBIN",
+       "In the news",
+       "RBI could raise repo rate by 50 bps in December: Why SBI believes the time is right"
+      ],
+      [
+       "KOTAKBANK",
+       "In the news",
+       "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800"
+      ],
+      [
+       "ICICIBANK",
+       "In the news",
+       "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer"
+      ],
+      [
+       "360ONE",
+       "Setup: BUY (A+)",
+       "Entry 1,235.5, stop 1,221.1, target 1,264.0"
+      ],
+      [
+       "ACE",
+       "Setup: BUY (A+)",
+       "Entry 1,330.7, stop 1,312.1, target 1,382.0"
+      ],
+      [
+       "TORNTPHARM",
+       "Setup: BUY (A+)",
+       "Entry 5,058.0, stop 5,017.6, target 5,133.9"
+      ],
+      [
+       "AETHER",
+       "Setup: BUY (A+)",
+       "Entry 1,772.2, stop 1,742.0, target 1,826.9"
+      ],
+      [
+       "JSWSTEEL",
+       "Volume surge (last session)",
+       "3.8x average volume, +0.85%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Asia stocks pause, dollar supported as AI, Fed risks in focus, Money News",
+      "GIFT Nifty signals a December dip after 543-point rally; can Nifty defend 26,000?",
+      "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+      "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "50,823.73",
+        "+0.10%"
+       ],
+       [
+        "S&P 500",
+        "7,344.73",
+        "+0.65%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,479.21",
+        "+1.45%"
+       ],
+       [
+        "FTSE 100",
+        "10,695.20",
+        "-0.03%"
+       ],
+       [
+        "DAX",
+        "25,373.68",
+        "-0.27%"
+       ],
+       [
+        "Nikkei 225",
+        "60,468.51",
+        "+0.66%"
+       ],
+       [
+        "Hang Seng",
+        "22,715.63",
+        "-0.82%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,657.84",
+        "-0.45%"
+       ],
+       [
+        "Kospi",
+        "5,353.91",
+        "+2.54%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "88.46",
+        "-7.53%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "83.00",
+        "+0.73%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,630.40",
+        "-0.97%"
+       ],
+       [
+        "USD/INR",
+        "92.29",
+        "-0.75%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.38",
+        "-0.01%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "4.92",
+        "-0.26%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50",
+       "25,870",
+       "26,291"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,589",
+       "26,431"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation."
+    }
+   ]
+  }
+ ]
+}
