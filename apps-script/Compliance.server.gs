@@ -18,6 +18,22 @@ function apRoute_(a, b) {
     return JSON.stringify({ ok: true, t: Date.now() });
   }
   if (a === 'ap_mail') return apMail_(b);
+  if (a === 'ap_ev_put') {   // an encrypted evidence / submission file (encrypted in the browser; this script never sees the content)
+    var d = String(b.data || ''); if (!/^JCF1\./.test(d)) return JSON.stringify({ error: 'not an encrypted file' });
+    var nm = String(b.name || 'file').replace(/[\\\/:*?"<>|]/g, '_').slice(0, 150); if (!/\.jcenc$/.test(nm)) nm += '.jcenc';
+    var f = apPath_(String(b.folder || 'Evidence')).createFile(nm, d, MimeType.PLAIN_TEXT); return JSON.stringify({ ok: true, id: f.getId(), size: d.length });
+  }
+  if (a === 'ap_ev_get' || a === 'ap_ev_del') {
+    var g = DriveApp.getFileById(String(b.id || '')); if (!/\.jcenc$/.test(g.getName())) return JSON.stringify({ error: 'not an AP compliance file' });
+    if (a === 'ap_ev_del') { g.setTrashed(true); return JSON.stringify({ ok: true }); }
+    return JSON.stringify({ ok: true, data: g.getBlob().getDataAsString() });
+  }
+  if (a === 'ap_reg') {   // dated submission register (no personal data): Drive › AP Compliance › Submission_register.csv
+    var row = (b.row || []).map(function (x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; }).join(',');
+    var rf = apFile_('Submission_register.csv'), head = '"Date","Time","Sent to","Documents","Periods","Files","Size (KB)","Drive folder"';
+    if (rf) rf.setContent(rf.getBlob().getDataAsString().replace(/\s*$/, '') + '\n' + row); else apFolder_().createFile('Submission_register.csv', head + '\n' + row, MimeType.CSV);
+    return JSON.stringify({ ok: true });
+  }
   if (a === 'ap_pdf') return JSON.stringify({ ok: true, files: apFiles_(b.files).map(function (x) { return { name: x.getName(), mime: x.getContentType(), b64: Utilities.base64Encode(x.getBytes()) }; }) });
   if (a === 'ap_from') { var u = Session.getEffectiveUser().getEmail(), al = []; try { al = GmailApp.getAliases(); } catch (e) { } return JSON.stringify({ ok: true, me: u, aliases: al }); }
   return JSON.stringify({ error: 'unknown action' });
@@ -26,17 +42,17 @@ function apMail_(b) {
   var em = /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/, to = String(b.to || '').split(/[,;\s]+/).filter(String), cc = String(b.cc || '').split(/[,;\s]+/).filter(String);
   if (!to.length || to.some(function (x) { return !em.test(x); }) || cc.some(function (x) { return !em.test(x); })) return JSON.stringify({ error: 'check the broker e-mail address' });
   if (!b.approved) return JSON.stringify({ error: 'not approved' });
-  var files = apFiles_(b.files);
+  var gen = [], files = apFiles_(b.files, gen), ret = function (o) { if (b.ret) o.pdfs = gen.map(function (x) { return { name: x.getName(), b64: Utilities.base64Encode(x.getBytes()) }; }); return JSON.stringify(o); };
   var me = Session.getEffectiveUser().getEmail(), subj = String(b.subject || 'AP compliance').slice(0, 200), nm = String(b.from || '').slice(0, 80);
   var snd = String(b.sender || '').trim().toLowerCase();
   if (snd && snd !== me.toLowerCase()) {   // send AS a verified Gmail "Send mail as" address of this account (e.g. the AP's own Gmail)
     var al = GmailApp.getAliases().map(function (x) { return String(x).toLowerCase(); });
     if (al.indexOf(snd) < 0) return JSON.stringify({ error: snd + ' is not set up yet as a "Send mail as" address in ' + me + ' (Gmail › Settings › Accounts › Send mail as)' });
     GmailApp.sendEmail(to.join(','), subj, 'Please view this mail in HTML.', { from: snd, name: nm || undefined, replyTo: snd, cc: cc.join(','), bcc: me + ',' + snd, htmlBody: String(b.html || ''), attachments: files });
-    return JSON.stringify({ ok: true, t: Date.now(), from: snd });
+    return ret({ ok: true, t: Date.now(), from: snd });
   }
   MailApp.sendEmail({ to: to.join(','), cc: cc.join(','), bcc: me, subject: subj, htmlBody: String(b.html || ''), attachments: files, name: nm || undefined, replyTo: me });
-  return JSON.stringify({ ok: true, t: Date.now(), from: me, left: MailApp.getRemainingDailyQuota() });
+  return ret({ ok: true, t: Date.now(), from: me, left: MailApp.getRemainingDailyQuota() });
 }
 /* due list: the app saves cfg.due = [{k, doc, period, due:'yyyy-MM-dd'}] for every document not yet sent */
 function apRemind_() {
@@ -54,12 +70,12 @@ function apRemind_() {
 function apAuthorize() { var me = Session.getEffectiveUser().getEmail(), al = GmailApp.getAliases(), q = MailApp.getRemainingDailyQuota(); Logger.log('Account: ' + me + ' | Send-mail-as: ' + (al.join(', ') || 'none') + ' | mails left today: ' + q); return me; }
 /* files from the app: {name, mime, b64, pdf:'doc'|'sheet', land, keep}. pdf → converted by Google (Docs / Sheets) and exported as an A4 PDF
    with the page set-up of the broker's format (rows never split, headings repeated, sheets fitted to the page). keep → the Word / Excel file too. */
-function apFiles_(list) {
+function apFiles_(list, gen) {
   var out = [];
-  (list || []).slice(0, 10).forEach(function (f) {
+  (list || []).slice(0, 40).forEach(function (f) {
     var nm = String(f.name || 'file').replace(/[\\\/:*?"<>|]/g, '_'), mt = String(f.mime || 'application/octet-stream');
     var blob = f.b64 ? Utilities.newBlob(Utilities.base64Decode(String(f.b64)), mt, nm) : Utilities.newBlob(String(f.data || ''), mt, nm);
-    if (f.pdf) { out.push(apPdf_(blob, f.pdf, !!f.land, nm.replace(/\.(docx|xlsx)$/i, '') + '.pdf')); if (f.keep) out.push(blob); }
+    if (f.pdf) { var pb = apPdf_(blob, f.pdf, !!f.land, nm.replace(/\.(docx|xlsx)$/i, '') + '.pdf'); out.push(pb); if (gen) gen.push(pb); if (f.keep) out.push(blob); }
     else out.push(blob);
   });
   return out;
@@ -79,3 +95,5 @@ function apPdf_(blob, kind, land, name) {
     return p.getBlob().setName(name).setContentType('application/pdf');
   } finally { try { DriveApp.getFileById(id).setTrashed(true); } catch (e) { } }
 }
+/* nested folder under AP Compliance, e.g. 'Evidence/bank/2026-04_to_2026-09' or 'Submissions/2026-12-01' */
+function apPath_(path) { var f = apFolder_(); String(path).split('/').filter(String).slice(0, 4).forEach(function (n) { f = pfFolder_(f, n.replace(/[\\:*?"<>|]/g, '_').slice(0, 60)); }); return f; }
