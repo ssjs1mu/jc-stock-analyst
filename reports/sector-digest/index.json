@@ -2,6 +2,81 @@
  "schedule_id": "sector-digest",
  "runs": [
   {
+   "generated_at": "2026-12-01T19:19:05+05:30",
+   "date": "2026-12-01",
+   "status": "ok",
+   "caption": "Sector Digest 01 Dec: money in Defence, Consumer Durables, Media; out of Oil & Gas, Realty, PSU Bank; circuits 81 up / 35 down",
+   "note": "",
+   "files": [
+    {
+     "name": "Sector_Digest_2026-12-01.pdf",
+     "path": "reports/sector-digest/Sector_Digest_2026-12-01.pdf",
+     "type": "pdf",
+     "bytes": 2428177
+    },
+    {
+     "name": "Sector_Digest_2026-12-01.json",
+     "path": "reports/sector-digest/Sector_Digest_2026-12-01.json",
+     "type": "json",
+     "bytes": 124
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_1.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_1.png",
+     "type": "png",
+     "bytes": 281952
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_2.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_2.png",
+     "type": "png",
+     "bytes": 339713
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_3.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_3.png",
+     "type": "png",
+     "bytes": 319726
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_4.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_4.png",
+     "type": "png",
+     "bytes": 356899
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_5.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_5.png",
+     "type": "png",
+     "bytes": 301836
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_6.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_6.png",
+     "type": "png",
+     "bytes": 313668
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_7.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_7.png",
+     "type": "png",
+     "bytes": 426550
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_8.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_8.png",
+     "type": "png",
+     "bytes": 330567
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-01_9.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-01_9.png",
+     "type": "png",
+     "bytes": 258919
+    }
+   ]
+  },
+  {
    "generated_at": "2026-11-30T19:31:38+05:30",
    "date": "2026-11-30",
    "status": "ok",
@@ -446,5 +521,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T19:31:38+05:30"
+ "updated_at": "2026-12-01T19:19:05+05:30"
 }
