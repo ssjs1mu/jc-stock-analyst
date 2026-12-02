@@ -72,25 +72,29 @@ def xbrl(url):
     for e in root:
         n = local(e.tag)
         if n in ("ShareholdingAsAPercentageOfTotalNumberOfShares", "PercentageOfShareholding", "ShareholdingAsPercentageOfTotalNumberOfShares"):
-            v = num(e.text)
+            try:
+                v = float(str(e.text).strip())
+            except Exception:
+                v = None
             if v is not None:
                 facts.append((ctx.get(e.attrib.get("contextRef", ""), e.attrib.get("contextRef", "")), v, n))
     return facts
 
 
 def classify(facts):
-    """map XBRL member names to the five buckets; uses the category totals where the filing has them"""
-    v = lambda pat: max([f[1] for f in facts if re.search(pat, f[0], re.I)] or [None], key=lambda z: -1 if z is None else z)
-    pv = lambda pat: v(pat)
-    fii = pv(r"ForeignPortfolioInvestor(sCategory)?(I|II)?Member$|InstitutionsForeignMember$|ForeignInstitutionalInvestorsMember")
-    dii = pv(r"InstitutionsDomesticMember$")
-    if dii is None:
-        dii = sum(filter(None, [pv(r"MutualFundsOrUTIMember$|MutualFundsMember$"), pv(r"InsuranceCompaniesMember$"), pv(r"BanksMember$"), pv(r"ProvidentFunds|PensionFunds"), pv(r"AlternativeInvestmentFundsMember$")])) or None
-    ret = sum(filter(None, [pv(r"ResidentIndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakhMember$|IndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakh"), pv(r"ResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakhMember$|InExcessOfRsTwoLakh")])) or None
-    return fii, dii, ret
+    """XBRL members (NSE / BSE shareholding taxonomy) -> % of total shares; facts are fractions (0.4998 = 49.98 %)"""
+    def v(*names):
+        x = [f[1] for f in facts if f[0].split(":")[-1] in names]
+        return round(max(x) * 100, 2) if x else None
+    fii = v("InstitutionsForeignMember")
+    dii = v("InstitutionsDomesticMember")
+    mf = v("MutualFundsOrUTIMember")
+    r1, r2 = v("ResidentIndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakhMember"), v("ResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakhMember")
+    ret = round((r1 or 0) + (r2 or 0), 2) if (r1 is not None or r2 is not None) else None
+    return fii, dii, ret, mf
 
 
-def one(sym, probe=False):
+def one(sym, probe=False, keep=None):
     q = urllib.parse.quote(sym)
     m = json.loads(get("https://www.nseindia.com/api/corporate-share-holdings-master?index=equities&symbol=" + q))
     rows = m if isinstance(m, list) else m.get("data", [])
@@ -100,6 +104,9 @@ def one(sym, probe=False):
         return None
     rows = sorted(rows, key=lambda r: dt.datetime.strptime(r.get("date", "01-JAN-1900"), "%d-%b-%Y"), reverse=True)
     out = []
+    if keep and keep.get("cur", {}).get("q") == rows[0].get("date") and keep["cur"].get("fii") is not None:
+        out = [keep["cur"], keep.get("prev")]          # no new filing: keep the parsed quarters, refresh only the pledge
+        rows = []
     for r in rows[:2]:
         o = {"q": r.get("date"), "pr": num(r.get("pr_and_prgrp")), "pub": num(r.get("public_val"))}
         u = r.get("xbrl")
@@ -110,7 +117,7 @@ def one(sym, probe=False):
                     print("XBRL", u, len(F))
                     for f in F[:80]:
                         print("  ", f)
-                o["fii"], o["dii"], o["ret"] = classify(F)
+                o["fii"], o["dii"], o["ret"], o["mf"] = classify(F)
             except Exception as e:
                 if probe:
                     print("XBRL ERR", e)
@@ -125,11 +132,11 @@ def one(sym, probe=False):
             print("PLEDGE", json.dumps(d[:2] if isinstance(d, list) else d, indent=1)[:1500])
         if isinstance(d, list) and d:
             r = d[0]
-            pl = {"q": r.get("shp") or r.get("broadcastDt"), "pct": num(r.get("percPromoterShares") or r.get("percSharesPledged") or r.get("per3"))}
+            pl = {"q": r.get("shp") or r.get("broadcastDt"), "pct": num(r.get("percPromoterShares")), "tot": num(r.get("percTotShares"))}
     except Exception as e:
         if probe:
             print("PLEDGE ERR", e)
-    return {"cur": out[0], "prev": out[1] if len(out) > 1 else None, "pledge": pl}
+    return {"cur": out[0], "prev": out[1] if len(out) > 1 else None, "pledge": pl, "name": (m[0] if isinstance(m, list) and m else {}).get("name")}
 
 
 def main():
@@ -148,23 +155,30 @@ def main():
         U = U[:lim]
     n = ok = 0
     t0 = time.time()
+    today = dt.date.today()
+    def age(x):
+        try:
+            return (today - dt.date.fromisoformat(x.get("seen", "2000-01-01"))).days
+        except Exception:
+            return 999
+    U.sort(key=lambda s: -age(D["stocks"].get(s, {})))          # never-fetched / oldest first, so a cut-short run resumes
     for s in U:
-        if time.time() - t0 > 40 * 60:
+        if time.time() - t0 > 42 * 60:
             print("time budget reached")
             break
         old = D["stocks"].get(s)
-        if old and old.get("seen") == dt.date.today().isoformat():
+        if old and age(old) < 5:
             continue
         n += 1
         try:
-            r = one(s)
+            r = one(s, keep=old)
             if r:
-                r["seen"] = dt.date.today().isoformat()
+                r["seen"] = today.isoformat()
                 D["stocks"][s] = r
                 ok += 1
         except Exception as e:
             print(s, "ERR", str(e)[:120])
-        time.sleep(0.35)
+        time.sleep(0.3)
         if n % 100 == 0:
             print(n, "done", ok, "ok", round(time.time() - t0), "s")
             D["made"] = dt.datetime.utcnow().isoformat() + "Z"
