@@ -45,13 +45,23 @@ def num(v):
 
 
 def universe():
-    S = set()
-    for f, key in (("stock_stats.json", "stocks"),):
-        try:
-            S |= set(json.load(open(os.path.join(ROOT, "data", f)))[key].keys())
-        except Exception:
-            pass
-    return sorted(s for s in S if re.match(r"^[A-Z0-9&\-]+$", s))
+    """stocks the apps follow (stock_stats) first, then every other NSE equity (nse_equity.json) - so any stock searched in the
+    Pivot Calculator gets its shareholding within a few runs"""
+    first, rest = [], []
+    try:
+        first = list(json.load(open(os.path.join(ROOT, "data", "stock_stats.json")))["stocks"].keys())
+    except Exception:
+        pass
+    try:
+        rest = list(json.load(open(os.path.join(ROOT, "data", "nse_equity.json")))["syms"])
+    except Exception:
+        pass
+    seen, out = set(), []
+    for s in first + rest:
+        if s not in seen and re.match(r"^[A-Z0-9&\-]+$", s):
+            seen.add(s)
+            out.append(s)
+    return out
 
 
 def local(tag):
@@ -161,7 +171,8 @@ def main():
             return (today - dt.date.fromisoformat(x.get("seen", "2000-01-01"))).days
         except Exception:
             return 999
-    U.sort(key=lambda s: -age(D["stocks"].get(s, {})))          # never-fetched / oldest first, so a cut-short run resumes
+    rank = {s: i for i, s in enumerate(U)}
+    U.sort(key=lambda s: (-age(D["stocks"].get(s, {})), rank[s]))          # never-fetched / oldest first, so a cut-short run resumes
     for s in U:
         if time.time() - t0 > 42 * 60:
             print("time budget reached")

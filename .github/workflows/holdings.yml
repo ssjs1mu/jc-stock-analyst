@@ -3,8 +3,8 @@ name: Shareholding & pledge (Pivot Calculator report)
 # NSE shareholding pattern (promoter / FII / DII / retail) + promoter pledge for every followed stock -> data/holdings.json
 on:
   schedule:
+    - cron: '41 13 * * 1-5' # weekdays 19:11 IST - each stock is refreshed once it is 5+ days old, so a run is short
     - cron: '41 3 * * 6'    # Saturday 09:11 IST
-    - cron: '41 13 * * 3'   # Wednesday 19:11 IST (new quarter filings)
   workflow_dispatch:
     inputs:
       probe:
