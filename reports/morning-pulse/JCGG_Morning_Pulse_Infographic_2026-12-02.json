@@ -1,0 +1,1554 @@
+{
+ "book": {
+  "flows": {
+   "date": "30 Nov",
+   "fii": 6305.37,
+   "dii": -2305.55
+  },
+  "pcr": {
+   "pcr": 0.9057201352834047,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "02 Dec 2026",
+  "date_iso": "2026-12-02",
+  "mood": {
+   "key": "neutral",
+   "label": "Flat to marginally mixed start",
+   "sub": "Indicative Nifty opening zone 25,839 - 25,917"
+  },
+  "label": "Flat to marginally mixed start",
+  "zone": "25,839 - 25,917",
+  "headline": "Flat to marginally mixed start - Nifty zone 25,839 - 25,917",
+  "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's -0.98% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's -0.98% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   23960.599609375,
+   24536.599609375,
+   25030.349609375,
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25
+  ],
+  "proj": 25877.7,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,893.25",
+    "pct": "-0.98%",
+    "pts": "-257.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "84,483.08",
+    "pct": "-0.63%",
+    "pts": "-537.95"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,168.05",
+    "pct": "-0.96%",
+    "pts": "-619.10"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,248.80",
+    "pct": "-0.58%",
+    "pts": "-141.00"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,732 - 25,813",
+    "r": "26,025 - 26,158",
+    "note": "A sustained move above 26,025 opens up 26,158; a slide below 25,813 would expose 25,732.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,634 - 63,901",
+    "r": "64,549 - 64,930",
+    "note": "A sustained move above 64,549 opens up 64,930; a slide below 63,901 would expose 63,634.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,935.33",
+    "pct": "+0.22%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,404.20",
+    "pct": "+0.81%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,800.05",
+    "pct": "+1.31%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,785.40",
+    "pct": "+0.84%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,558.80",
+    "pct": "+0.73%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "61,357.52",
+    "pct": "+1.66%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,518.69",
+    "pct": "-1.24%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,654.70",
+    "pct": "+0.04%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,385.08",
+    "pct": "+1.90%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "92.34",
+    "pct": "-3.47%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "86.57",
+    "pct": "+0.19%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,603.10",
+    "pct": "-0.68%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.490",
+    "pct": "+0.24%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.75",
+    "pct": "+0.03%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.05",
+    "pct": "+2.66%"
+   }
+  ],
+  "vix": {
+   "level": "15.77",
+   "pct": "-2.41%",
+   "gauge": 0.7114999771118165,
+   "text": "India VIX 15.77 (-2.41%); USD/INR 92.49 (+0.24%); US 10-yr yield 5.05 (+2.66%). India VIX eased 2.4% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026.",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "TATASTEEL",
+    "In the news",
+    "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC"
+   ],
+   [
+    "AXISBANK",
+    "In the news",
+    "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target pri"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Tr"
+   ],
+   [
+    "GRASIM",
+    "Setup: BUY (A+)",
+    "Entry 3,241.3, stop 3,211.1, target 3,305.6"
+   ],
+   [
+    "ABCAPITAL",
+    "Setup: BUY (A+)",
+    "Entry 427.5, stop 422.7, target 435.6"
+   ],
+   [
+    "AUROPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 1,859.3, stop 1,842.1, target 1,894.3"
+   ],
+   [
+    "FEDERALBNK",
+    "Setup: BUY (A+)",
+    "Entry 377.9, stop 374.0, target 385.9"
+   ],
+   [
+    "ADANIENT",
+    "Volume surge (last session)",
+    "3.1x average volume, -0.05%"
+   ]
+  ],
+  "headlines": [
+   "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC",
+   "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
+   "Dec opens with a correction, some lock in Nov gains",
+   "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "Stock Market Today: Gift Nifty, Oil Prices To Gold Rate; Five Key Factors That May Drive Sensex, Nifty 50 On December 2",
+   "Stock market outlook today,2 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "NSE, BSE derivatives turnover surges 45% since August low; earnings outlook brightens",
+   "Sensex, Nifty Slip As Broad-based Selling Weighs On Markets; Auto, Realty Lead Losses"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "GRASIM",
+     "side": "BUY",
+     "entry": "3,241.26",
+     "sl": "3,211.12",
+     "t1": "3,305.55",
+     "t2": "3,350.76",
+     "rr": "2.1",
+     "risk": "30.14",
+     "riskpct": "0.93%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 26: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "ABCAPITAL",
+     "side": "BUY",
+     "entry": "427.51",
+     "sl": "422.74",
+     "t1": "435.59",
+     "t2": "442.75",
+     "rr": "1.7",
+     "risk": "4.77",
+     "riskpct": "1.12%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 33: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "side": "BUY",
+     "entry": "1,859.29",
+     "sl": "1,842.07",
+     "t1": "1,894.30",
+     "t2": "1,920.13",
+     "rr": "2.0",
+     "risk": "17.22",
+     "riskpct": "0.93%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "FEDERALBNK",
+     "side": "BUY",
+     "entry": "377.89",
+     "sl": "373.99",
+     "t1": "385.88",
+     "t2": "391.74",
+     "rr": "2.0",
+     "risk": "3.90",
+     "riskpct": "1.03%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "PHOENIXLTD",
+     "side": "BUY",
+     "entry": "2,333.75",
+     "sl": "2,305.13",
+     "t1": "2,381.49",
+     "t2": "2,424.40",
+     "rr": "1.7",
+     "risk": "28.62",
+     "riskpct": "1.23%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 42: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [],
+   "watch_buy": [
+    {
+     "sym": "SUNPHARMA",
+     "conv": 49,
+     "S": 12.5,
+     "why": "first target too close for the risk (R:R 1.33 < 1.5)"
+    },
+    {
+     "sym": "GLAND",
+     "conv": 49,
+     "S": 12.5,
+     "why": "first target too close for the risk (R:R 1.35 < 1.5)"
+    },
+    {
+     "sym": "MANKIND",
+     "conv": 49,
+     "S": 12.5,
+     "why": "first target too close for the risk (R:R 1.40 < 1.5)"
+    },
+    {
+     "sym": "ICICIBANK",
+     "conv": 49,
+     "S": 11.5,
+     "why": "first target too close for the risk (R:R 1.35 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,879.0",
+   "pct": "+0.00%",
+   "premium": "-14 pts",
+   "vs": "-0.06%",
+   "asof": "02 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "DIVISLAB",
+    "12,158.50",
+    "+5.18%"
+   ],
+   [
+    "GRASIM",
+    "3,239.00",
+    "+3.67%"
+   ],
+   [
+    "TATACONSUM",
+    "1,133.40",
+    "+1.91%"
+   ],
+   [
+    "SBILIFE",
+    "1,887.00",
+    "+1.67%"
+   ],
+   [
+    "KOTAKBANK",
+    "519.70",
+    "+1.59%"
+   ]
+  ],
+  "losers": [
+   [
+    "HEROMOTOCO",
+    "5,450.00",
+    "-4.92%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,234.00",
+    "-3.00%"
+   ],
+   [
+    "POWERGRID",
+    "271.55",
+    "-2.93%"
+   ],
+   [
+    "SUNPHARMA",
+    "1,913.40",
+    "-2.87%"
+   ],
+   [
+    "BPCL",
+    "302.60",
+    "-2.86%"
+   ]
+  ],
+  "shock": [
+   [
+    "ADANIENT",
+    "2,639.10",
+    "3.1x avg vol",
+    "-0.05%"
+   ],
+   [
+    "BRITANNIA",
+    "4,994.80",
+    "3.0x avg vol",
+    "-1.39%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,546.10",
+    "3.0x avg vol",
+    "+0.53%"
+   ],
+   [
+    "DRREDDY",
+    "1,378.30",
+    "2.7x avg vol",
+    "+0.83%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,732",
+     "25,813",
+     "25,945",
+     "26,025",
+     "26,158"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,634",
+     "63,901",
+     "64,282",
+     "64,549",
+     "64,930"
+    ]
+   }
+  ],
+  "est": -0.06,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "AXISBANK",
+     "name": "Axis Bank Limited",
+     "headline": "Axis Bank eyes margin recovery from Q4FY27, \u20b91,000 crore in AI-led savings",
+     "brief": "The private sector lender expects margins to improve from the March quarter, supported by higher-yielding retail assets, while AI initiatives are set to boost profitability",
+     "source": "Business Standard",
+     "time": "01 Dec 19:36",
+     "tag": "RESULTS",
+     "tone": "dn",
+     "score": 140.8,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/finance/news/axis-bank-eyes-margin-recovery-from-q4fy27-1-000-crore-in-ai-led-savings-126120101156_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.0,
+      "ctx": -1.0,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.24,
+      "n": 3664,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 61,
+      "rsi_up": true,
+      "vm": 1.4907076482094044,
+      "dp": 67.8870799580935,
+      "pct": 0.7897978407361852,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "TATASTEEL",
+     "name": "Tata Steel Limited",
+     "headline": "Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy",
+     "brief": "Tata Steel has scrapped the \u20b928,000 crore downstream asset transfer and will raise its stake in APL Apollo to 16.47 per cent through promoter purchases, retaining the open offer",
+     "source": "Business Standard",
+     "time": "01 Dec 21:21",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 140.1,
+     "also": [
+      "BusinessLine",
+      "Mint"
+     ],
+     "n": 6,
+     "link": "https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.2,
+      "n": 551,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 7680,
+      "t_avg": -0.11,
+      "edge": -1.5,
+      "rsi": 39,
+      "rsi_up": true,
+      "vm": 0.9639925861498333,
+      "dp": 58.23593486266141,
+      "pct": 1.1040624618762975,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "DABUR",
+     "name": "Dabur India Limited",
+     "headline": "Who is Sachin Budhraja? Dabur appoints former Reckitt executive as CEO of international business",
+     "brief": "Dabur India has appointed former Reckitt Benckiser executive Sachin Budhraja as CEO of its international business. He brings over 29 years of experience, including 22 years at Reckitt.",
+     "source": "Mint",
+     "time": "01 Dec 21:35",
+     "tag": "MANAGEMENT",
+     "tone": "",
+     "score": 135.0,
+     "also": [
+      "Business Standard",
+      "BusinessLine",
+      "Economic Times"
+     ],
+     "n": 5,
+     "link": "https://www.livemint.com/companies/people/who-is-sachin-budhraja-dabur-appoints-former-reckitt-executive-as-ceo-of-international-business-11796139328572.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 52,
+      "p_dn": 47,
+      "avg": 0.33,
+      "n": 185,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 58,
+      "rsi_up": false,
+      "vm": 2.3023764657359904,
+      "dp": 59.45539849543544,
+      "pct": -1.6838279830405787,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "BPCL",
+     "name": "Bharat Petroleum Corporation Limited",
+     "headline": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco, source says",
+     "brief": "BPCL plans to keep 60% of the project and sell up to 30% to overseas investors",
+     "source": "BusinessLine",
+     "time": "01 Dec 22:10",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 125.5,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/bpcl-in-talks-to-sell-20-stake-in-new-southern-india-refinery-to-saudi-aramco-source-says/article71765596.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.5,
+      "n": 345,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 56,
+      "rsi_up": true,
+      "vm": 2.5952484200648662,
+      "dp": 60.675728969523234,
+      "pct": 0.9560849133041609,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "GRASIM",
+     "name": "Grasim Industries Limited",
+     "headline": "Grasim and Aditya Birla Capital shares in focus on Wednesday after \u20b9799 crore block deal | Check details, stock returns",
+     "brief": "Grasim-Aditya Birla Capital block deal: Grasim Industries, the Aditya Birla Group's cement-making arm, has acquired an additional 1.94 crore shares of its listed subsidiary, Aditya Birla Capital, for \u20b9799.07 crore through a...",
+     "source": "Mint",
+     "time": "01 Dec 19:44",
+     "tag": "FUNDS",
+     "tone": "",
+     "score": 122.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/grasim-and-aditya-birla-capital-shares-in-focus-on-wednesday-after-799-crore-block-deal-check-details-stock-returns-11796132640001.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.52,
+      "n": 760,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 62,
+      "rsi_up": true,
+      "vm": 2.0701596133455493,
+      "dp": 81.89167063965903,
+      "pct": 3.674540682414704,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "PAYTM",
+     "name": "One 97 Communications Limited",
+     "headline": "Paytm founder Vijay Shekhar Sharma\u2019s Resilient plans to sell up to 1.98% stake",
+     "brief": "The proposed transaction marks another reduction in Resilient\u2019s holding following its 2023 acquisition of shares from Antfin",
+     "source": "BusinessLine",
+     "time": "02 Dec 03:43",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 121.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/paytm-founder-vijay-shekhar-sharmas-resilient-plans-to-sell-up-to-198-stake/article71766196.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 0.0,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 0.85,
+      "n": 1066,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 15934,
+      "t_avg": 0.11,
+      "edge": 2.0,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 1.377087290088638,
+      "dp": 78.99722007329923,
+      "pct": 5.557150238245591,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "Tata Motors, TVS Motor, Maruti Suzuki: November Auto Sales Split As Tractor Demand Weakens. What Do Brokerages Prefer?",
+     "brief": "Citi's preferred stocks are Maruti Suzuki, Eicher Motors and Mahindra & Mahindra.",
+     "source": "NDTV Profit",
+     "time": "02 Dec 07:30",
+     "tag": "CORP ACTION",
+     "tone": "",
+     "score": 120.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/tata-motors-tvs-motor-maruti-suzuki-tamo-pv-cv-truck-sales-november-auto-sales-split-as-tractor-demand-weakens-what-do-brokerages-prefer-auto-stock-to-12404686#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.0,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 55,
+      "avg": -0.27,
+      "n": 291,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 5756,
+      "t_avg": 0.08,
+      "edge": 0.0,
+      "rsi": 49,
+      "rsi_up": true,
+      "vm": 1.8948178457092488,
+      "dp": 54.96367929195802,
+      "pct": 0.9530533003882837,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "VBL",
+     "name": "Varun Beverages Limited",
+     "headline": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
+     "brief": "Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters.",
+     "source": "Economic Times",
+     "time": "01 Dec 18:47",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 117.6,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 0.0,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 0.85,
+      "n": 1066,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 15934,
+      "t_avg": 0.11,
+      "edge": 2.0,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.9418553700736193,
+      "dp": 68.2888874598853,
+      "pct": 3.5773123087785472,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "LENSKART",
+     "name": "Lenskart Solutions Limited",
+     "headline": "Block Deal: Why Lenskart shares will remain in focus on Wednesday, December 2? Check details, stock returns",
+     "brief": "Block deal: Lenskart shares declined 5.65% during Tuesday's trading session, closing at \u20b9728.50 apiece on the NSE.",
+     "source": "Mint",
+     "time": "01 Dec 20:23",
+     "tag": "FUNDS",
+     "tone": "dn",
+     "score": 117.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/block-deal-why-lenskart-shares-will-remain-in-focus-on-wednesday-december-2-check-details-stock-returns-11796135375462.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.0,
+      "ctx": -1.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.66,
+      "n": 430,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 7.470695645749225,
+      "dp": 66.11120960923523,
+      "pct": 2.1994849307440596,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "ASHOKLEY",
+     "name": "Ashok Leyland Limited",
+     "headline": "Ashok Leyland flags off India\u2019s first 28-seater bullet and blast-protected armoured tactical vehicle",
+     "brief": "Ashok Leyland secured an order for 124 armoured vehicles, set to be deployed in counter insurgency operations across India",
+     "source": "BusinessLine",
+     "time": "01 Dec 18:51",
+     "tag": "OPERATIONS",
+     "tone": "up",
+     "score": 116.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/news/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-protected-armoured-tactical-vehicle/article71764789.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.2,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.01,
+      "n": 175,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 7680,
+      "t_avg": -0.11,
+      "edge": -1.5,
+      "rsi": 41,
+      "rsi_up": true,
+      "vm": 1.560178696459558,
+      "dp": 62.86154005217482,
+      "pct": 0.5283317923656131,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "APLAPOLLO",
+     "name": "APL Apollo Tubes Limited",
+     "headline": "Tata Steel drops sale of biz to APL Apollo Tubes, trims stake buy",
+     "brief": "Tata Steel has scrapped the \u20b928,000 crore downstream asset transfer and will raise its stake in APL Apollo to 16.47 per cent through promoter purchases, retaining the open offer",
+     "source": "Business Standard",
+     "time": "01 Dec 21:21",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 101.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.25,
+      "n": 87639,
+      "fine": false,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 7680,
+      "t_avg": -0.11,
+      "edge": -1.5,
+      "rsi": 27,
+      "rsi_up": true,
+      "vm": 2.5256591443422836,
+      "dp": 53.28741607143519,
+      "pct": 6.24710168930109,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "BLS",
+     "name": "BLS International Services Limited",
+     "headline": "BLS International wins contract from Jordanian Consular Services in the Philippines",
+     "brief": "The services will include document attestation, certified translation assistance and dedicated consular support, making these services more accessible and convenient for applicants, the company said in a statement.",
+     "source": "Economic Times",
+     "time": "01 Dec 16:59",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 93.9,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/services/travel/bls-international-wins-contract-from-jordanian-consular-services-in-the-philippines/articleshow/136328409.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.2,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.19,
+      "n": 657,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 7680,
+      "t_avg": -0.11,
+      "edge": -1.5,
+      "rsi": 49,
+      "rsi_up": true,
+      "vm": 0.8130202351793319,
+      "dp": 57.65308673612891,
+      "pct": 2.010606409960809,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Maruti pips Mahindra in SUV sales for the first time in FY27; M&M leads overall from Jan to Nov",
+     "brief": "The Brezza, Fronx and Victoris from the Maruti stable drove SUV wholesales of 61,429 vehicles in November",
+     "source": "BusinessLine",
+     "time": "01 Dec 20:28",
+     "tag": "BUSINESS",
+     "tone": "",
+     "score": 77.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/maruti-pips-mahindra-in-suv-sales-for-the-first-time-in-fy27-mm-leads-overall-from-jan-to-nov/article71765788.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.24,
+      "n": 3664,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 68,
+      "rsi_up": true,
+      "vm": 0.8011389877711865,
+      "dp": 59.62522019288365,
+      "pct": 0.8354522339266255,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "COALINDIA",
+     "name": "Coal India Limited",
+     "headline": "Coal India\u2019s supplies to power sector grows 12% in Nov",
+     "brief": "CIL recorded around 5 per cent growth in coal production in November, producing 71.2 mt of coal against 68 MT in the corresponding month last year",
+     "source": "BusinessLine",
+     "time": "01 Dec 20:43",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 47.3,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 3,
+     "link": "https://www.thehindubusinessline.com/companies/coal-indias-supplies-to-power-sector-grows-12-in-nov/article71765976.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": 0.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.01,
+      "n": 175,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 7680,
+      "t_avg": -0.11,
+      "edge": -1.5,
+      "rsi": 44,
+      "rsi_up": true,
+      "vm": 2.1991194978712816,
+      "dp": 79.73683908342817,
+      "pct": 0.5400540054005313,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "TATACONSUM",
+     "name": "TATA CONSUMER PRODUCTS LIMITED",
+     "headline": "Tata Consumer Products gets partial relief in Rs 790 cr of tax adjustments",
+     "brief": "\"The Commissioner of Income-tax (Appeals), vide order dated November 30, 2026, has partly allowed the Company's appeal for Assessment Year 2022-23 against the assessment order passed under Section 143(3) of the Income-tax Act,...",
+     "source": "Economic Times",
+     "time": "01 Dec 22:33",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 38.6,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/tata-consumer-products-gets-partial-relief-in-rs-790-cr-of-tax-adjustments/articleshow/136341814.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.5,
+      "ctx": 0.5,
+      "p_up": 56,
+      "p_dn": 44,
+      "avg": 0.46,
+      "n": 210,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 15934,
+      "t_avg": 0.11,
+      "edge": 2.0,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 3.9843787884023243,
+      "dp": 82.1942684205986,
+      "pct": -3.705627705627702,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "BHEL",
+     "name": "Bharat Heavy Electricals Limited",
+     "headline": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
+     "brief": "Stocks to buy today: Vinay Rajani has said that as long as Nifty holds 25,600 support, the short-term outlook remains bullish. He has recommended two stocks to buy -- BHEL and GE Vernova T&D",
+     "source": "Business Standard",
+     "time": "02 Dec 07:48",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 38.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-bias-bullish-above-25-600-vinay-rajani-picks-bhel-ge-vernova-126120200090_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.58,
+      "n": 2753,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 56,
+      "rsi_up": true,
+      "vm": 1.0829785389764568,
+      "dp": 49.36688921226802,
+      "pct": 2.9742860528498665,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "WIPRO",
+     "name": "Wipro Limited",
+     "headline": "Wipro rents out Bengaluru's Electronic City campus space to InterviewBit",
+     "brief": "Wipro has leased about 1 million sq. ft of its Electronic City campus to InterviewBit in a 30-year deal worth roughly \u20b91,680 crore in rental income.",
+     "source": "Mint",
+     "time": "01 Dec 18:01",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/wipro-rents-out-bengalurus-electronic-city-campus-space-to-interviewbit-11796096632169.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.5,
+      "n": 345,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 56,
+      "rsi_up": true,
+      "vm": 1.9336213765149919,
+      "dp": 63.38738158955327,
+      "pct": 0.7600208224882915,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "NYKAA",
+     "name": "FSN E-Commerce Ventures Limited",
+     "headline": "Nykaa opens nationwide contest for brides and bridesmaids",
+     "brief": "Selected brides will receive personalised skin consultations and professional hair and makeup from makeup artists, dermatologists and hair stylists",
+     "source": "BusinessLine",
+     "time": "01 Dec 21:26",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/nykaa-opens-nationwide-contest-for-brides-and-bridesmaids/article71765255.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 0.0,
+      "p_up": 56,
+      "p_dn": 44,
+      "avg": 0.5,
+      "n": 457,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 15934,
+      "t_avg": 0.11,
+      "edge": 2.0,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 3.7152311211121596,
+      "dp": 76.38810440935289,
+      "pct": 3.2225866248395874,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "ABCAPITAL",
+     "name": "Aditya Birla Capital Limited",
+     "headline": "Aditya Birla Capital reports AI-led cost savings of \u20b9120 crore in H1FY27",
+     "brief": "Aditya Birla Capital has deployed over 800 AI agents and identified more than 125 use cases across eight strategic themes to improve productivity and operational efficiency",
+     "source": "Business Standard",
+     "time": "01 Dec 20:12",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/aditya-birla-capital-reports-120-crore-in-ai-led-cost-savings-in-h1-fy27-126120101223_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.52,
+      "n": 760,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 64,
+      "rsi_up": true,
+      "vm": 1.917264451678056,
+      "dp": 71.61173630607578,
+      "pct": 4.106751157689487,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold And Silver Rates Today, December 2: Check 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru",
+     "brief": "Gold and silver prices in India fell on Wednesday after steep losses in November, pressured by dollar strength and rising Treasury yields.",
+     "source": "NDTV Profit",
+     "time": "02 Dec 07:21",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 32.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-and-silver-rates-today-december-2-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-12404675#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.5,
+      "ctx": -0.5,
+      "p_up": 54,
+      "p_dn": 46,
+      "avg": 0.6,
+      "n": 1432,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20422,
+      "t_avg": -0.18,
+      "edge": -2.0,
+      "rsi": 34,
+      "rsi_up": false,
+      "vm": 0.8765283778754848,
+      "dp": 46.1304673006129,
+      "pct": -2.698706099815157,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-11-30"
+     }
+    }
+   ],
+   "since_txt": "Tue 01 Dec, 15:30",
+   "matched": 21,
+   "model": {
+    "test_from": "2026-06-17",
+    "test_base_up": 46,
+    "test_n": 55019,
+    "asof": "2026-11-30",
+    "from": "2025-12-26",
+    "sessions": 228,
+    "cases": 87639,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": false,
+    "breadth": 62.97029702970297
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (02 Dec 2026)",
+ "headline": "Flat to marginally mixed start - Nifty zone 25,839 - 25,917",
+ "bias_text": "GIFT Nifty 25,879.0 (-14 pts, -0.06% vs Nifty's last close). US: S&P 500 +0.81%, Nasdaq +1.31%, Dow +0.22%. Carry-over: Nifty's -0.98% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive, crude easing. Carry-over: Nifty's -0.98% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 25877.7,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "neutral",
+  "label": "Flat to marginally mixed start",
+  "sub": "Indicative Nifty opening zone 25,839 - 25,917"
+ },
+ "mood_score": -0.06,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  23960.599609375,
+  24536.599609375,
+  25030.349609375,
+  25044.650390625,
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7114999771118165,
+  "headline": "India VIX 15.77 (-2.41%)",
+  "text": "India VIX 15.77 (-2.41%); USD/INR 92.49 (+0.24%); US 10-yr yield 5.05 (+2.66%). India VIX eased 2.4% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,893.25",
+   "pct": "-0.98%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "92.34",
+   "pct": "-3.47%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,603.10",
+   "pct": "-0.68%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "15.77",
+   "pct": "-2.41%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.490",
+   "pct": "+0.24%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.05",
+   "pct": "+2.66%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,935.33",
+   "pct": "+0.22%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,404.20",
+   "pct": "+0.81%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,800.05",
+   "pct": "+1.31%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,785.40",
+   "pct": "+0.84%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,558.80",
+   "pct": "+0.73%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "61,357.52",
+   "pct": "+1.66%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,518.69",
+   "pct": "-1.24%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,654.70",
+   "pct": "+0.04%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,385.08",
+   "pct": "+1.90%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 61,357.52 (+1.66%), Hang Seng 22,518.69 (-1.24%), Shanghai 3,654.70 (+0.04%), Kospi 5,385.08 (+1.90%). Wall Street: Dow 50,935.33 (+0.22%), S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,732 - 25,813",
+   "r": "26,025 - 26,158",
+   "note": "A sustained move above 26,025 opens up 26,158; a slide below 25,813 would expose 25,732.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "63,634 - 63,901",
+   "r": "64,549 - 64,930",
+   "note": "A sustained move above 64,549 opens up 64,930; a slide below 63,901 would expose 63,634.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026. No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "TATASTEEL (In the news); AXISBANK (In the news); KOTAKBANK (In the news); GRASIM (Setup: BUY (A+)); ABCAPITAL (Setup: BUY (A+)); AUROPHARMA (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC | Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "DIVISLAB",
+    "pct": "+5.18%"
+   },
+   {
+    "sym": "GRASIM",
+    "pct": "+3.67%"
+   },
+   {
+    "sym": "TATACONSUM",
+    "pct": "+1.91%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "HEROMOTOCO",
+    "pct": "-4.92%"
+   },
+   {
+    "sym": "BAJAJ-AUTO",
+    "pct": "-3.00%"
+   },
+   {
+    "sym": "POWERGRID",
+    "pct": "-2.93%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
