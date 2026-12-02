@@ -132,7 +132,7 @@ def one(sym, probe=False, keep=None):
             print("PLEDGE", json.dumps(d[:2] if isinstance(d, list) else d, indent=1)[:1500])
         if isinstance(d, list) and d:
             r = d[0]
-            pl = {"q": r.get("shp") or r.get("broadcastDt"), "pct": num(r.get("percPromoterShares")), "tot": num(r.get("percTotShares"))}
+            pl = {"q": r.get("shp") or r.get("broadcastDt"), "pct": num(r.get("percPromoterShares")), "tot": num(r.get("percTotShares")), "sh": num(r.get("totIssuedShares"))}
     except Exception as e:
         if probe:
             print("PLEDGE ERR", e)
@@ -167,7 +167,7 @@ def main():
             print("time budget reached")
             break
         old = D["stocks"].get(s)
-        if old and age(old) < 5:
+        if old and age(old) < 5 and (old.get("pledge") or {}).get("sh"):
             continue
         n += 1
         try:
