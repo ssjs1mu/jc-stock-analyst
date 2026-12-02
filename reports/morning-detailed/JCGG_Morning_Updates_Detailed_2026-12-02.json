@@ -1,0 +1,284 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "02 Dec 2026",
+ "report_time": "08:15 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "neutral",
+  "label": "Flat to marginally mixed start",
+  "sub": "Indicative Nifty opening zone 25,839 - 25,917"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Flat to marginally mixed start: Wall Street firm, Asia positive, crude easing. Expected Nifty opening zone: 25,839 - 25,917 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 25,879.0 (-14 pts, -0.06% vs Nifty's last close).",
+      "US: S&P 500 +0.81%, Nasdaq +1.31%, Dow +0.22%.",
+      "Asia this morning: Nikkei +1.66%, Hang Seng -1.23%, Kospi +1.94%.",
+      "Currency, crude and volatility: Brent 92.34 (-3.47%); USD/INR 92.490 (+0.24%); India VIX 15.77 (-2.41%)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Carry-over from yesterday: Nifty's -0.98% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour."
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 03 Dec 2026.",
+      "No major quarterly results flagged for today."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "TATASTEEL",
+       "In the news",
+       "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC"
+      ],
+      [
+       "AXISBANK",
+       "In the news",
+       "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target pri"
+      ],
+      [
+       "KOTAKBANK",
+       "In the news",
+       "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Tr"
+      ],
+      [
+       "GRASIM",
+       "Setup: BUY (A+)",
+       "Entry 3,241.3, stop 3,211.1, target 3,305.6"
+      ],
+      [
+       "ABCAPITAL",
+       "Setup: BUY (A+)",
+       "Entry 427.5, stop 422.7, target 435.6"
+      ],
+      [
+       "AUROPHARMA",
+       "Setup: BUY (A+)",
+       "Entry 1,859.3, stop 1,842.1, target 1,894.3"
+      ],
+      [
+       "FEDERALBNK",
+       "Setup: BUY (A+)",
+       "Entry 377.9, stop 374.0, target 385.9"
+      ],
+      [
+       "ADANIENT",
+       "Volume surge (last session)",
+       "3.1x average volume, -0.05%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC",
+      "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
+      "Dec opens with a correction, some lock in Nov gains",
+      "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "50,935.33",
+        "+0.22%"
+       ],
+       [
+        "S&P 500",
+        "7,404.20",
+        "+0.81%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,800.05",
+        "+1.31%"
+       ],
+       [
+        "FTSE 100",
+        "10,785.40",
+        "+0.84%"
+       ],
+       [
+        "DAX",
+        "25,558.80",
+        "+0.73%"
+       ],
+       [
+        "Nikkei 225",
+        "61,357.52",
+        "+1.66%"
+       ],
+       [
+        "Hang Seng",
+        "22,520.95",
+        "-1.23%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,653.80",
+        "+0.02%"
+       ],
+       [
+        "Kospi",
+        "5,386.99",
+        "+1.94%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "92.34",
+        "-3.47%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "86.57",
+        "+0.19%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,602.70",
+        "-0.69%"
+       ],
+       [
+        "USD/INR",
+        "92.49",
+        "+0.24%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.75",
+        "+0.03%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "5.05",
+        "+2.66%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50",
+       "25,813",
+       "26,025"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,732",
+       "26,158"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation."
+    }
+   ]
+  }
+ ]
+}
