@@ -1,0 +1,52 @@
+name: Shareholding & pledge (Pivot Calculator report)
+
+# NSE shareholding pattern (promoter / FII / DII / retail) + promoter pledge for every followed stock -> data/holdings.json
+on:
+  schedule:
+    - cron: '41 3 * * 6'    # Saturday 09:11 IST
+    - cron: '41 13 * * 3'   # Wednesday 19:11 IST (new quarter filings)
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'symbols to probe (debug, nothing saved)'
+        required: false
+        default: ''
+      limit:
+        description: 'only the first N stocks'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: holdings
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Probe
+        if: ${{ github.event.inputs.probe != '' }}
+        run: python pipeline/holdings.py --probe ${{ github.event.inputs.probe }}
+      - name: Collect
+        if: ${{ github.event.inputs.probe == '' }}
+        env:
+          LIMIT: ${{ github.event.inputs.limit }}
+        run: python pipeline/holdings.py
+      - name: Commit if changed
+        if: ${{ github.event.inputs.probe == '' }}
+        run: |
+          if git diff --quiet -- data/holdings.json && git ls-files --error-unmatch data/holdings.json >/dev/null 2>&1; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/holdings.json
+          git commit -m "data: shareholding $(date -u +%F)"
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && exit 0; sleep $((i*5)); done
+          exit 1
