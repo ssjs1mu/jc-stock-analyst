@@ -1,0 +1,284 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "03 Dec 2026",
+ "report_time": "08:12 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 25,827 - 25,904"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Gap-up opening likely: Wall Street steady, Asia positive, crude easing. Expected Nifty opening zone: 25,827 - 25,904 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 25,866.0 (+196 pts, +0.76% vs Nifty's last close).",
+      "US: S&P 500 -0.04%, Nasdaq -0.45%, Dow +0.63%.",
+      "Asia this morning: Nikkei +1.31%, Hang Seng -0.73%, Kospi +2.07%.",
+      "Currency, crude and volatility: Brent 92.37 (-2.55%); USD/INR 92.970 (+0.48%); India VIX 16.10 (+2.09%)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Carry-over from yesterday: Nifty's -0.86% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour."
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Sensex weekly expiry today (Thu 03 Dec 2026).",
+      "Results today (1 companies): JKSHAH."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "TCS",
+       "In the news",
+       "Stock Market: Sensex Plunges 852 Points, Nifty Falls Below 25,700; TCS and Titan Among Top"
+      ],
+      [
+       "LT",
+       "In the news",
+       "Sensex Today | Stock Market Live: Sensex plunges over 1,100 pts, Nifty below 25,600; L&T w"
+      ],
+      [
+       "KOTAKBANK",
+       "In the news",
+       "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade"
+      ],
+      [
+       "ASIANPAINT",
+       "In the news",
+       "Sensex, Nifty Extend Losses As Oil Prices Surge; Asian Paints Leads Declines"
+      ],
+      [
+       "MANAPPURAM",
+       "Setup: SELL (A)",
+       "Entry 263.4, stop 267.9, target 254.9"
+      ],
+      [
+       "SHRIRAMFIN",
+       "Setup: SELL (A)",
+       "Entry 915.4, stop 928.1, target 891.1"
+      ],
+      [
+       "ASHOKLEY",
+       "Setup: SELL (A)",
+       "Entry 147.9, stop 150.1, target 142.2"
+      ],
+      [
+       "TRENT",
+       "Volume surge (last session)",
+       "2.8x average volume, +3.76%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh",
+      "Stock Market: Sensex Plunges 852 Points, Nifty Falls Below 25,700; TCS and Titan Among Top Losers",
+      "Asian market rebound extends into sixth day as Nvidia and Fed loom",
+      "Indices dip for second day as US yields, oil prices increase"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "51,257.32",
+        "+0.63%"
+       ],
+       [
+        "S&P 500",
+        "7,401.26",
+        "-0.04%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,689.01",
+        "-0.45%"
+       ],
+       [
+        "FTSE 100",
+        "10,924.10",
+        "+1.29%"
+       ],
+       [
+        "DAX",
+        "25,801.24",
+        "+0.95%"
+       ],
+       [
+        "Nikkei 225",
+        "61,430.04",
+        "+1.31%"
+       ],
+       [
+        "Hang Seng",
+        "22,498.02",
+        "-0.73%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,662.79",
+        "-0.14%"
+       ],
+       [
+        "Kospi",
+        "5,459.36",
+        "+2.07%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "92.37",
+        "-2.55%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "86.82",
+        "+0.47%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,687.60",
+        "+1.65%"
+       ],
+       [
+        "USD/INR",
+        "92.97",
+        "+0.48%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.93",
+        "+0.08%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "5.08",
+        "+0.44%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50 (1st)",
+       "25,814",
+       "25,951"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,674",
+       "26,087"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation. Because GIFT Nifty points to an open (25,827 - 25,904) outside yesterday's pivot band, support and resistance are the nearest levels below and above that zone."
+    }
+   ]
+  }
+ ]
+}
