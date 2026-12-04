@@ -1,0 +1,1067 @@
+{
+ "book": {
+  "flows": {
+   "date": "03 Dec",
+   "fii": -1096.08,
+   "dii": 18.03
+  },
+  "pcr": {
+   "pcr": 0.7514194070565663,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "04 Dec 2026",
+  "date_iso": "2026-12-04",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 25,710 - 25,787"
+  },
+  "label": "Positive start likely",
+  "zone": "25,710 - 25,787",
+  "headline": "Positive start likely - Nifty zone 25,710 - 25,787",
+  "open_text": "Wall Street steady, Asia mixed, crude easing. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25030.349609375,
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5
+  ],
+  "proj": 25748.5,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,648.50",
+    "pct": "-0.08%",
+    "pts": "-21.50"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,367.37",
+    "pct": "-0.31%",
+    "pts": "-263.32"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,275.70",
+    "pct": "-0.80%",
+    "pts": "-509.85"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,049.25",
+    "pct": "-0.02%",
+    "pts": "-5.05"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,310 - 25,480",
+    "r": "25,819 - 25,989",
+    "note": "A sustained move above 25,819 opens up 25,989; a slide below 25,480 would expose 25,310.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,266 - 62,771",
+    "r": "63,934 - 64,592",
+    "note": "A sustained move above 63,934 opens up 64,592; a slide below 62,771 would expose 62,266.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "51,156.87",
+    "pct": "-0.20%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,405.98",
+    "pct": "+0.06%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,773.02",
+    "pct": "+0.34%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,926.50",
+    "pct": "+0.02%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,812.68",
+    "pct": "+0.04%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "61,257.45",
+    "pct": "-0.57%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,516.71",
+    "pct": "-0.09%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,664.97",
+    "pct": "+0.03%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,592.32",
+    "pct": "+1.34%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "89.77",
+    "pct": "-3.41%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "83.93",
+    "pct": "-0.51%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,740.50",
+    "pct": "-0.81%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.874",
+    "pct": "-0.12%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.07",
+    "pct": "+0.03%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.08",
+    "pct": "-0.00%"
+   }
+  ],
+  "vix": {
+   "level": "15.31",
+   "pct": "-4.91%",
+   "gauge": 0.7344999790191651,
+   "text": "India VIX 15.31 (-4.91%); USD/INR 92.87 (-0.12%); US 10-yr yield 5.08 (-0.00%). India VIX eased 4.9% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026.",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Closing Bell, 3 December 2026: Sensex Falls 263 Points, Nifty Slips Below 25,650 Ahead Of "
+   ],
+   [
+    "SBIN",
+    "In the news",
+    "Sensex Today Ends 263 Points Lower | Nifty Below 25,650 | SBI & Tech Mahindra Top Losers"
+   ],
+   [
+    "FIVESTAR",
+    "Setup: SELL (A+)",
+    "Entry 372.5, stop 379.1, target 358.5"
+   ],
+   [
+    "IFCI",
+    "Setup: SELL (A+)",
+    "Entry 55.4, stop 56.3, target 53.0"
+   ],
+   [
+    "KEC",
+    "Setup: SELL (A)",
+    "Entry 290.0, stop 294.6, target 281.5"
+   ],
+   [
+    "MANAPPURAM",
+    "Setup: SELL (A)",
+    "Entry 258.7, stop 263.1, target 252.0"
+   ],
+   [
+    "CIPLA",
+    "Volume surge (last session)",
+    "2.7x average volume, +2.15%"
+   ],
+   [
+    "DRREDDY",
+    "Volume surge (last session)",
+    "1.5x average volume, +2.87%"
+   ]
+  ],
+  "headlines": [
+   "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Everyone's Short Oil, Long AI and Betting Against the Fed. What Could Go Wrong?",
+   "Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine",
+   "Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally",
+   "Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648 as RBI Policy Concerns Weigh on Investors",
+   "Stock Market Today: Gift Nifty, RBI Policy To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 4",
+   "Stock market cues to watch today: GIFT Nifty, RBI MPC, FII, crude, and other data",
+   "Wall Street Futures Mixed as Fed Hike Bets and Nvidia Hearings Weigh on Stocks"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [
+    {
+     "sym": "FIVESTAR",
+     "side": "SELL",
+     "entry": "372.50",
+     "sl": "379.13",
+     "t1": "358.47",
+     "t2": "348.53",
+     "rr": "2.1",
+     "risk": "6.63",
+     "riskpct": "1.78%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 26: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "IFCI",
+     "side": "SELL",
+     "entry": "55.36",
+     "sl": "56.29",
+     "t1": "53.04",
+     "t2": "51.64",
+     "rr": "2.5",
+     "risk": "0.93",
+     "riskpct": "1.68%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 29: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "KEC",
+     "side": "SELL",
+     "entry": "290.01",
+     "sl": "294.56",
+     "t1": "281.48",
+     "t2": "274.65",
+     "rr": "1.9",
+     "risk": "4.55",
+     "riskpct": "1.57%",
+     "conv": 94,
+     "convl": "Very high",
+     "grade": "A",
+     "S": 8.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 31: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "MANAPPURAM",
+     "side": "SELL",
+     "entry": "258.67",
+     "sl": "263.05",
+     "t1": "251.97",
+     "t2": "245.39",
+     "rr": "1.5",
+     "risk": "4.38",
+     "riskpct": "1.69%",
+     "conv": 94,
+     "convl": "Very high",
+     "grade": "A",
+     "S": 8.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 30: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "ONGC",
+     "side": "SELL",
+     "entry": "220.63",
+     "sl": "222.20",
+     "t1": "218.22",
+     "t2": "215.88",
+     "rr": "1.5",
+     "risk": "1.57",
+     "riskpct": "0.71%",
+     "conv": 89,
+     "convl": "Very high",
+     "grade": "A",
+     "S": 8,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 21: developing trend"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "AETHER",
+     "conv": 49,
+     "S": 12,
+     "why": "against today's market mood (BEARISH 34/100)"
+    },
+    {
+     "sym": "FORCEMOT",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 34/100)"
+    },
+    {
+     "sym": "IGIL",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 34/100)"
+    },
+    {
+     "sym": "NEULANDLAB",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 34/100)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,747.5",
+   "pct": "+0.09%",
+   "premium": "+99 pts",
+   "vs": "+0.39%",
+   "asof": "04 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "DRREDDY",
+    "1,405.00",
+    "+2.87%"
+   ],
+   [
+    "CIPLA",
+    "1,464.00",
+    "+2.15%"
+   ],
+   [
+    "DIVISLAB",
+    "12,681.00",
+    "+1.86%"
+   ],
+   [
+    "TATACONSUM",
+    "1,125.80",
+    "+1.24%"
+   ],
+   [
+    "ONGC",
+    "223.44",
+    "+1.10%"
+   ]
+  ],
+  "losers": [
+   [
+    "GRASIM",
+    "3,037.80",
+    "-2.38%"
+   ],
+   [
+    "SBILIFE",
+    "1,842.40",
+    "-2.26%"
+   ],
+   [
+    "HDFCLIFE",
+    "574.40",
+    "-1.89%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,352.00",
+    "-1.80%"
+   ],
+   [
+    "SBIN",
+    "1,116.00",
+    "-1.54%"
+   ]
+  ],
+  "shock": [
+   [
+    "CIPLA",
+    "1,464.00",
+    "2.7x avg vol",
+    "+2.15%"
+   ],
+   [
+    "DRREDDY",
+    "1,405.00",
+    "1.5x avg vol",
+    "+2.87%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,310",
+     "25,480",
+     "25,650",
+     "25,819",
+     "25,989"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,266",
+     "62,771",
+     "63,429",
+     "63,934",
+     "64,592"
+    ]
+   }
+  ],
+  "est": 0.39,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "BSE",
+     "name": "BSE Limited",
+     "headline": "BSE shares rise 3% after SEBI approval for MSCI India Index derivatives",
+     "brief": "The exchange plans to introduce cash-settled monthly index futures and monthly index options on the MSCI BSE India Index",
+     "source": "BusinessLine",
+     "time": "03 Dec 16:09",
+     "tag": "REGULATOR",
+     "tone": "up",
+     "score": 125.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-2-after-sebi-approval-for-msci-india-index-derivatives/article71771855.ece",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.5,
+      "ctx": 2.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.1,
+      "n": 495,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 1.0916785237751945,
+      "dp": 30.799980186943664,
+      "pct": 2.7355163727959675,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.77,
+      "flow": "OUT",
+      "sec": "Financial Services",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "AUROPHARMA",
+     "name": "Aurobindo Pharma Limited",
+     "headline": "Aurobindo Pharma arm receives USFDA EIR for Andhra facility",
+     "brief": "Aurobindo Pharma announced that Auroactive Pharma Pvt Ltd received an establishment inspection report from the USFDA.",
+     "source": "Economic Times",
+     "time": "03 Dec 15:38",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 116.6,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/aurobindo-pharma-arm-receives-usfda-eir-for-andhra-facility/articleshow/136412773.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.1,
+      "n": 495,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 64,
+      "rsi_up": true,
+      "vm": 1.310311670583033,
+      "dp": 56.96873877627988,
+      "pct": 2.644808743169404,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 0.66,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "PPLPHARMA",
+     "name": "Piramal Pharma Limited",
+     "headline": "Piramal Pharma receives USFDA EIR for UK manufacturing facility",
+     "brief": "Piramal Pharma Ltd announced receiving a voluntary action indicated classification from the US FDA for its UK manufacturing facility.",
+     "source": "Economic Times",
+     "time": "03 Dec 16:11",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 107.6,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/piramal-pharma-receives-usfda-eir-for-uk-manufacturing-facility/articleshow/136413988.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.1,
+      "n": 495,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 1.3224530068469191,
+      "dp": 38.85465893261771,
+      "pct": 2.061022428773499,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Pharma",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "CYIENT",
+     "name": "Cyient Limited",
+     "headline": "Cyient arm wins $145 million-plus contract from European telecom firm for network overhaul",
+     "brief": "The contract will start on March 1, 2027 and run for five years, with an option to extend it by two years",
+     "source": "BusinessLine",
+     "time": "03 Dec 15:56",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 103.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/cyient-arm-wins-145-million-plus-contract-from-european-telecom-firm-for-network-overhaul/article71772544.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": -0.02,
+      "n": 890,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 75,
+      "rsi_up": true,
+      "vm": 14.366439309459421,
+      "dp": 14.717988936466464,
+      "pct": 7.717409038994953,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Digital",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "PWL",
+     "name": "Physicswallah Limited",
+     "headline": "Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over \u20b9134 crore",
+     "brief": "The acquisitions are part of Physicswallah\u2019s broader strategy to expand its presence in the higher education and online skilling segments",
+     "source": "Mint",
+     "time": "03 Dec 17:20",
+     "tag": "DEAL",
+     "tone": "up",
+     "score": 103.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.77,
+      "n": 782,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 19678,
+      "t_avg": -0.19,
+      "edge": -2.2,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.34317514925550163,
+      "dp": 36.89083055964386,
+      "pct": 1.3332356603911961,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Digital",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "BEML",
+     "name": "BEML Limited",
+     "headline": "BEML bags \u20b9767 crore order for indigenous mine burier; stock up 75% from March lows \u2014 can the rally sustain?",
+     "brief": "BEML secured a \u20b9767.54 crore Ministry of Defence order to produce India\u2019s first indigenous Self-Propelled Mine Burier, designed by DRDO.",
+     "source": "Mint",
+     "time": "03 Dec 19:45",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 103.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.5,
+      "ctx": 2.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.35,
+      "n": 207,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 71,
+      "rsi_up": false,
+      "vm": 0.4421725040091536,
+      "dp": 24.374569982183893,
+      "pct": -0.28980637574027013,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Defence",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "Eris Lifesciences secures \u20b9280 crore term loan from HDFC Bank",
+     "brief": "The sanction letter securing the transaction was executed on Wednesday, the company said in a regulatory filing",
+     "source": "BusinessLine",
+     "time": "03 Dec 17:04",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 45.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/eris-lifesciences-secures-280-crore-term-loan-from-hdfc-bank/article71772867.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": -0.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": -0.01,
+      "n": 775,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 0.5797975532251057,
+      "dp": 42.431740257455616,
+      "pct": 0.4486395152362667,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.62,
+      "flow": "OUT",
+      "sec": "Financial Services",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "PINELABS",
+     "name": "Pine Labs Limited",
+     "headline": "Pine Labs: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
+     "brief": "Pine Labs Limited has informed the Exchange about Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
+     "source": "NSE filing",
+     "time": "04 Dec 00:34",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 40.8,
+     "also": [],
+     "n": 2,
+     "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_26410_WebXMLFile_20261204_003431643.xml",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.77,
+      "n": 782,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 19678,
+      "t_avg": -0.19,
+      "edge": -2.2,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 0.7996205147792792,
+      "dp": 45.71868467008453,
+      "pct": 1.1313932466320626,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Digital",
+      "asof": "2026-12-03"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today: Check 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru on December 4",
+     "brief": "Gold and silver prices remained in focus on Dec. 4 after a sharp rally in the previous session. Domestic 24K gold was priced at Rs 1,29,780 per 10 grams, while silver stood at Rs 1,62,530 per kg.",
+     "source": "NDTV Profit",
+     "time": "04 Dec 07:54",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 32.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-on-december-4-12415028#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 8158,
+      "t_avg": -0.05,
+      "edge": -1.0,
+      "rsi": 32,
+      "rsi_up": true,
+      "vm": 0.5755771980292966,
+      "dp": 25.901805414204016,
+      "pct": 0.7081595719568808,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-03"
+     }
+    }
+   ],
+   "since_txt": "Thu 03 Dec, 15:30",
+   "matched": 9,
+   "model": {
+    "test_from": "2026-06-18",
+    "test_base_up": 47,
+    "test_n": 56034,
+    "asof": "2026-12-03",
+    "from": "2025-12-26",
+    "sessions": 231,
+    "cases": 89154,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 51.48514851485149
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (04 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 25,710 - 25,787",
+ "bias_text": "GIFT Nifty 25,747.5 (+99 pts, +0.39% vs Nifty's last close). US: S&P 500 +0.06%, Nasdaq +0.34%, Dow -0.20%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street steady, Asia mixed, crude easing. Opening call anchored on GIFT Nifty.",
+ "proj": 25748.5,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,710 - 25,787"
+ },
+ "mood_score": 0.39,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25030.349609375,
+  25044.650390625,
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7344999790191651,
+  "headline": "India VIX 15.31 (-4.91%)",
+  "text": "India VIX 15.31 (-4.91%); USD/INR 92.87 (-0.12%); US 10-yr yield 5.08 (-0.00%). India VIX eased 4.9% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,648.50",
+   "pct": "-0.08%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "89.77",
+   "pct": "-3.41%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,740.50",
+   "pct": "-0.81%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "15.31",
+   "pct": "-4.91%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.874",
+   "pct": "-0.12%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.08",
+   "pct": "-0.00%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "51,156.87",
+   "pct": "-0.20%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,405.98",
+   "pct": "+0.06%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,773.02",
+   "pct": "+0.34%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,926.50",
+   "pct": "+0.02%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,812.68",
+   "pct": "+0.04%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "61,257.45",
+   "pct": "-0.57%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,516.71",
+   "pct": "-0.09%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,664.97",
+   "pct": "+0.03%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,592.32",
+   "pct": "+1.34%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 61,257.45 (-0.57%), Hang Seng 22,516.71 (-0.09%), Shanghai 3,664.97 (+0.03%), Kospi 5,592.32 (+1.34%). Wall Street: Dow 51,156.87 (-0.20%), S&P 500 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,310 - 25,480",
+   "r": "25,819 - 25,989",
+   "note": "A sustained move above 25,819 opens up 25,989; a slide below 25,480 would expose 25,310.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,266 - 62,771",
+   "r": "63,934 - 64,592",
+   "note": "A sustained move above 63,934 opens up 64,592; a slide below 62,771 would expose 62,266.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026. No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "KOTAKBANK (In the news); SBIN (In the news); FIVESTAR (Setup: SELL (A+)); IFCI (Setup: SELL (A+)); KEC (Setup: SELL (A)); MANAPPURAM (Setup: SELL (A))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GI | Everyone's Short Oil, Long AI and Betting Against the Fed. What Could Go Wrong?"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "DRREDDY",
+    "pct": "+2.87%"
+   },
+   {
+    "sym": "CIPLA",
+    "pct": "+2.15%"
+   },
+   {
+    "sym": "DIVISLAB",
+    "pct": "+1.86%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "GRASIM",
+    "pct": "-2.38%"
+   },
+   {
+    "sym": "SBILIFE",
+    "pct": "-2.26%"
+   },
+   {
+    "sym": "HDFCLIFE",
+    "pct": "-1.89%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
