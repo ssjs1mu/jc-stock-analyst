@@ -1,0 +1,280 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "04 Dec 2026",
+ "report_time": "08:15 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,710 - 25,787"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Positive start likely: Wall Street steady, Asia mixed, crude easing. Expected Nifty opening zone: 25,710 - 25,787 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 25,747.5 (+99 pts, +0.39% vs Nifty's last close).",
+      "US: S&P 500 +0.06%, Nasdaq +0.34%, Dow -0.20%.",
+      "Asia this morning: Nikkei -0.57%, Hang Seng -0.11%, Kospi +1.38%.",
+      "Currency, crude and volatility: Brent 89.77 (-3.41%); USD/INR 92.874 (-0.12%); India VIX 15.31 (-4.91%)."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026.",
+      "No major quarterly results flagged for today."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "KOTAKBANK",
+       "In the news",
+       "Closing Bell, 3 December 2026: Sensex Falls 263 Points, Nifty Slips Below 25,650 Ahead Of "
+      ],
+      [
+       "SBIN",
+       "In the news",
+       "Sensex Today Ends 263 Points Lower | Nifty Below 25,650 | SBI & Tech Mahindra Top Losers"
+      ],
+      [
+       "FIVESTAR",
+       "Setup: SELL (A+)",
+       "Entry 372.5, stop 379.1, target 358.5"
+      ],
+      [
+       "IFCI",
+       "Setup: SELL (A+)",
+       "Entry 55.4, stop 56.3, target 53.0"
+      ],
+      [
+       "KEC",
+       "Setup: SELL (A)",
+       "Entry 290.0, stop 294.6, target 281.5"
+      ],
+      [
+       "MANAPPURAM",
+       "Setup: SELL (A)",
+       "Entry 258.7, stop 263.1, target 252.0"
+      ],
+      [
+       "CIPLA",
+       "Volume surge (last session)",
+       "2.7x average volume, +2.15%"
+      ],
+      [
+       "DRREDDY",
+       "Volume surge (last session)",
+       "1.5x average volume, +2.87%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "Everyone's Short Oil, Long AI and Betting Against the Fed. What Could Go Wrong?",
+      "Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine",
+      "Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "51,156.87",
+        "-0.20%"
+       ],
+       [
+        "S&P 500",
+        "7,405.98",
+        "+0.06%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,773.02",
+        "+0.34%"
+       ],
+       [
+        "FTSE 100",
+        "10,926.50",
+        "+0.02%"
+       ],
+       [
+        "DAX",
+        "25,812.68",
+        "+0.04%"
+       ],
+       [
+        "Nikkei 225",
+        "61,257.45",
+        "-0.57%"
+       ],
+       [
+        "Hang Seng",
+        "22,511.89",
+        "-0.11%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,665.30",
+        "+0.03%"
+       ],
+       [
+        "Kospi",
+        "5,594.46",
+        "+1.38%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "89.77",
+        "-3.41%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "83.93",
+        "-0.51%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,739.90",
+        "-0.82%"
+       ],
+       [
+        "USD/INR",
+        "92.87",
+        "-0.12%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "105.07",
+        "+0.02%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "5.08",
+        "-0.00%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50",
+       "25,480",
+       "25,819"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,310",
+       "25,989"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation."
+    }
+   ]
+  }
+ ]
+}
