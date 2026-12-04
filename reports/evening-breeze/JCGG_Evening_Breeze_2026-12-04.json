@@ -1,0 +1,401 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "04 Dec 2026",
+  "date_iso": "2026-12-04",
+  "mood": {
+   "key": "neutral",
+   "label": "Range-bound close",
+   "sub": "Nifty +0.20% in the session"
+  },
+  "label": "Range-bound close",
+  "headline": "Nifty gains 0.20%, Banks lead",
+  "summary": "Nifty 50 closed at 25,698.90 (+0.20%) and Sensex at 83,796.94 (+0.52%). Banks: Bank Nifty +1.33%. India VIX 15.06 (-1.63%). Brent crude -2.17%, USD/INR 92.970. 22 of 50 Nifty stocks advanced and 27 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,698.90",
+    "pct": "+0.20%",
+    "pts": "+50.40"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "83,796.94",
+    "pct": "+0.52%",
+    "pts": "+429.57"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "64,118.75",
+    "pct": "+1.33%",
+    "pts": "+843.05"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,066.25",
+    "pct": "+0.07%",
+    "pts": "+17.00"
+   }
+  ],
+  "spark": [
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625
+  ],
+  "flows": {
+   "date": "03 Dec",
+   "fii": -1096.08,
+   "dii": 18.03
+  },
+  "breadth": {
+   "up": 22,
+   "dn": 27
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,308 - 25,503",
+    "r": "25,848 - 25,998",
+    "note": "A close above 25,848 opens up 25,998; a slide below 25,503 would expose 25,308."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "61,941 - 63,030",
+    "r": "64,794 - 65,469",
+    "note": "A close above 64,794 opens up 65,469; a slide below 63,030 would expose 61,941."
+   }
+  ],
+  "events": [
+   "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "51,156.87",
+    "pct": "-0.20%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,405.98",
+    "pct": "+0.06%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,773.02",
+    "pct": "+0.34%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,973.30",
+    "pct": "+0.43%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,861.28",
+    "pct": "+0.19%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "59,944.73",
+    "pct": "-2.70%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,272.52",
+    "pct": "-1.17%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,618.69",
+    "pct": "-1.24%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,241.55",
+    "pct": "-5.01%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.92",
+    "pct": "-2.17%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "82.75",
+    "pct": "-1.91%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,667.70",
+    "pct": "-2.74%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.970",
+    "pct": "-0.02%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.21",
+    "pct": "+0.17%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.08",
+    "pct": "+0.00%"
+   }
+  ],
+  "vix": {
+   "level": "15.06",
+   "pct": "-1.63%",
+   "gauge": 0.746999979019165,
+   "text": "India VIX 15.06."
+  },
+  "headlines": [
+   "Closing Bell: Sensex, Nifty 50 Snap 3-Day Losing Streak; PSU Banks and IT Lead Rally",
+   "Premarket: Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
+   "Sensex Today Ends 430 Points Higher",
+   "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
+   "Wall Street Sees Red? Nasdaq Futures Down 2.5%, Dow Falls 300 Points: Three Key Drags",
+   "Fed interest rate outlook set to test US stock market's rebound",
+   "Wall St Week Ahead-Fed interest rate outlook set to test US stock market's rebound",
+   "Sensex ends 429 points higher, Nifty nears 25,700; banking stocks lead rally"
+  ],
+  "gainers": [
+   [
+    "HCLTECH",
+    "1,438.80",
+    "+4.37%"
+   ],
+   [
+    "WIPRO",
+    "195.49",
+    "+2.59%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "+2.52%"
+   ],
+   [
+    "KOTAKBANK",
+    "529.95",
+    "+2.44%"
+   ],
+   [
+    "TECHM",
+    "913.90",
+    "+2.00%"
+   ]
+  ],
+  "losers": [
+   [
+    "ULTRACEMCO",
+    "11,869.00",
+    "-2.90%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,060.50",
+    "-2.80%"
+   ],
+   [
+    "TRENT",
+    "3,354.30",
+    "-2.63%"
+   ],
+   [
+    "BAJAJFINSV",
+    "1,776.60",
+    "-2.28%"
+   ],
+   [
+    "DRREDDY",
+    "1,383.60",
+    "-1.52%"
+   ]
+  ],
+  "shock": [
+   [
+    "HCLTECH",
+    "1,438.80",
+    "1.6x avg vol",
+    "+4.37%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "1.6x avg vol",
+    "+2.52%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,207.00",
+    "1.6x avg vol",
+    "+1.83%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,794 - 25,871",
+   "headline": "Positive start likely: Wall Street steady, Asia negative, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,831.5 (+133 pts, +0.52% vs Nifty's last close).",
+    "US: S&P 500 +0.06%, Nasdaq +0.34%, Dow -0.20%.",
+    "Asia this morning: Nikkei -2.70%, Hang Seng -1.17%, Kospi -5.01%.",
+    "Currency, crude and volatility: Brent 90.92 (-2.17%); USD/INR 92.970 (-0.02%); India VIX 15.06 (-1.63%)."
+   ],
+   "next": "Monday, 07 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "25,831.5",
+    "pct": "+0.24%",
+    "premium": "+133 pts",
+    "vs": "+0.52%",
+    "asof": "04 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Monday, 07 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,678, a gap-up of 0.11% from the previous close of 25,648.",
+   "The index dipped to a low of 25,457 (-0.75%) around 10:05 AM and touched a high of 25,802 (+0.60%) around 10:45 AM.",
+   "It settled at 25,699 (+0.20%), in the middle of the day's range, a session of two-way trade.",
+   "22 of the 50 Nifty stocks advanced and 27 declined; Bank Nifty outperformed (+1.33%).",
+   "Latest institutional data (03 Dec): FII/FPI net -1096 Cr, DII net +18 Cr."
+  ],
+  "risks": [
+   "Markets stay shut until Monday (3 days): weekend news, geopolitics and any Wall Street or Asian moves will all be priced in at the open.",
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,405.98 (+0.06%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$90.92 (-2.17%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.970 (-0.02%), US 10-year yield 5.08% (+0.00%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,831.5 (+0.52% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "KOTAKBANK",
+    "529.95",
+    "4.3%",
+    "+2.44%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "4.3%",
+    "+2.52%"
+   ],
+   [
+    "TRENT",
+    "3,354.30",
+    "3.9%",
+    "-2.63%"
+   ],
+   [
+    "HCLTECH",
+    "1,438.80",
+    "3.4%",
+    "+4.37%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,060.50",
+    "3.4%",
+    "-2.80%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,869.00",
+    "3.2%",
+    "-2.90%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "HCLTECH",
+    "1,438.80",
+    "1.6x vol",
+    "+4.37%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "1.6x vol",
+    "+2.52%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,207.00",
+    "1.6x vol",
+    "+1.83%"
+   ],
+   [
+    "TECHM",
+    "913.90",
+    "1.3x vol",
+    "+2.00%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "SHRIRAMFIN",
+    "903.95",
+    "1.4x vol",
+    "-1.35%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,869.00",
+    "1.3x vol",
+    "-2.90%"
+   ]
+  ],
+  "asof": "04:08 PM IST"
+ },
+ "title": "Evening Breeze (04 Dec 2026)",
+ "headline": "Nifty gains 0.20%, Banks lead",
+ "mood": {
+  "key": "neutral",
+  "label": "Range-bound close",
+  "sub": "Nifty +0.20% in the session"
+ },
+ "mood_score": 0.2751059394311558,
+ "mood_pic": "bull_over_bear",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
