@@ -1,0 +1,280 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "07 Dec 2026",
+ "report_time": "08:12 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 25,851 - 25,928"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Gap-up opening likely: Wall Street weak, Asia mixed, crude rising. Expected Nifty opening zone: 25,851 - 25,928 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 25,888.0 (+189 pts, +0.74% vs Nifty's last close).",
+      "US: S&P 500 -1.47%, Nasdaq -2.37%, Dow -0.77%.",
+      "Asia this morning: Nikkei +0.00%, Hang Seng +0.11%, Kospi +0.62%.",
+      "Currency, crude and volatility: Brent 92.84 (+1.32%); USD/INR 92.960 (+0.77%); India VIX 15.06 (-1.63%)."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026.",
+      "No major quarterly results flagged for today."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "ADANIPORTS",
+       "In the news",
+       "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and "
+      ],
+      [
+       "ADANIENT",
+       "In the news",
+       "Stocks in news: Adani Enterprises, Adani Ports, IOCL, SpiceJet and Brainbees Solutions"
+      ],
+      [
+       "BOSCHLTD",
+       "Setup: BUY (A+)",
+       "Entry 54,127.6, stop 53,626.2, target 54,880.0"
+      ],
+      [
+       "AUROPHARMA",
+       "Setup: BUY (A+)",
+       "Entry 1,903.9, stop 1,886.6, target 1,949.5"
+      ],
+      [
+       "GROWW",
+       "Setup: BUY (A+)",
+       "Entry 242.6, stop 238.3, target 249.1"
+      ],
+      [
+       "GESHIP",
+       "Setup: BUY (A+)",
+       "Entry 1,695.1, stop 1,670.7, target 1,734.6"
+      ],
+      [
+       "HCLTECH",
+       "Volume surge (last session)",
+       "1.6x average volume, +4.37%"
+      ],
+      [
+       "AXISBANK",
+       "Volume surge (last session)",
+       "1.6x average volume, +2.52%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Taiwan Stocks Slide 4% as AI Selloff Spreads",
+      "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+      "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
+      "Pre-Market Update: GIFT Nifty Signals Positive Opening; Wall Street Selloff, RBI Rate Hike and New Market Timings in Focus"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "50,760.79",
+        "-0.77%"
+       ],
+       [
+        "S&P 500",
+        "7,297.07",
+        "-1.47%"
+       ],
+       [
+        "Nasdaq Composite",
+        "24,186.78",
+        "-2.37%"
+       ],
+       [
+        "FTSE 100",
+        "10,976.30",
+        "+0.46%"
+       ],
+       [
+        "DAX",
+        "25,917.05",
+        "+0.40%"
+       ],
+       [
+        "Nikkei 225",
+        "59,947.65",
+        "+0.00%"
+       ],
+       [
+        "Hang Seng",
+        "22,295.96",
+        "+0.11%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,612.22",
+        "-0.18%"
+       ],
+       [
+        "Kospi",
+        "5,274.20",
+        "+0.62%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "92.84",
+        "+1.32%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "84.18",
+        "+1.24%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,795.00",
+        "+0.31%"
+       ],
+       [
+        "USD/INR",
+        "92.96",
+        "+0.77%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "105.04",
+        "+0.13%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "5.02",
+        "-1.06%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50 (1st)",
+       "25,849",
+       "25,998"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,803",
+       "26,194"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation. Because GIFT Nifty points to an open (25,851 - 25,928) outside yesterday's pivot band, support and resistance are the nearest levels below and above that zone."
+    }
+   ]
+  }
+ ]
+}

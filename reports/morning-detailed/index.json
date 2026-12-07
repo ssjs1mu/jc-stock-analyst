@@ -2,6 +2,27 @@
  "schedule_id": "morning-detailed",
  "runs": [
   {
+   "generated_at": "2026-12-07T08:12:41+05:30",
+   "date": "2026-12-07",
+   "status": "ok",
+   "caption": "Morning Detailed 07 Dec",
+   "note": "",
+   "files": [
+    {
+     "name": "JCGG_Morning_Updates_Detailed_2026-12-07.pdf",
+     "path": "reports/morning-detailed/JCGG_Morning_Updates_Detailed_2026-12-07.pdf",
+     "type": "pdf",
+     "bytes": 374227
+    },
+    {
+     "name": "JCGG_Morning_Updates_Detailed_2026-12-07.json",
+     "path": "reports/morning-detailed/JCGG_Morning_Updates_Detailed_2026-12-07.json",
+     "type": "json",
+     "bytes": 5847
+    }
+   ]
+  },
+  {
    "generated_at": "2026-12-04T08:15:08+05:30",
    "date": "2026-12-04",
    "status": "ok",
@@ -698,5 +719,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-04T08:15:08+05:30"
+ "updated_at": "2026-12-07T08:12:41+05:30"
 }
