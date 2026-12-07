@@ -1,0 +1,1307 @@
+{
+ "book": {
+  "flows": {
+   "date": "03 Dec",
+   "fii": -1096.08,
+   "dii": 18.03
+  },
+  "pcr": {
+   "pcr": 0.9089187704354043,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "07 Dec 2026",
+  "date_iso": "2026-12-07",
+  "mood": {
+   "key": "bull",
+   "label": "Gap-up opening likely",
+   "sub": "Indicative Nifty opening zone 25,851 - 25,928"
+  },
+  "label": "Gap-up opening likely",
+  "zone": "25,851 - 25,928",
+  "headline": "Gap-up opening likely - Nifty zone 25,851 - 25,928",
+  "open_text": "Wall Street weak, Asia mixed, crude rising. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25044.650390625,
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625
+  ],
+  "proj": 25889.1,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,698.90",
+    "pct": "+0.20%",
+    "pts": "+50.40"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,796.94",
+    "pct": "+0.52%",
+    "pts": "+429.57"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,118.75",
+    "pct": "+1.33%",
+    "pts": "+843.05"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,066.25",
+    "pct": "+0.07%",
+    "pts": "+17.00"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,803 - 25,849",
+    "r": "25,998 - 26,194",
+    "note": "Gap up expected: yesterday's resistance levels now act as support. Support R1 25,849 / Prev high 25,803; a hold above 25,998 targets 26,194.",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "61,941 - 63,030",
+    "r": "64,794 - 65,469",
+    "note": "A sustained move above 64,794 opens up 65,469; a slide below 63,030 would expose 61,941.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,760.79",
+    "pct": "-0.77%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,297.07",
+    "pct": "-1.47%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,186.78",
+    "pct": "-2.37%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,976.30",
+    "pct": "+0.46%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,917.05",
+    "pct": "+0.40%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "59,951.72",
+    "pct": "+0.01%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,292.76",
+    "pct": "+0.09%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,612.07",
+    "pct": "-0.18%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,274.20",
+    "pct": "+0.62%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "92.84",
+    "pct": "+1.32%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "84.19",
+    "pct": "+1.25%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,794.30",
+    "pct": "+0.29%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.960",
+    "pct": "+0.77%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.04",
+    "pct": "+0.13%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.02",
+    "pct": "-1.06%"
+   }
+  ],
+  "vix": {
+   "level": "15.06",
+   "pct": "-1.63%",
+   "gauge": 0.746999979019165,
+   "text": "India VIX 15.06 (-1.63%); USD/INR 92.96 (+0.77%); US 10-yr yield 5.02 (-1.06%). India VIX eased 1.6% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026.",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "ADANIPORTS",
+    "In the news",
+    "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and "
+   ],
+   [
+    "ADANIENT",
+    "In the news",
+    "Stocks in news: Adani Enterprises, Adani Ports, IOCL, SpiceJet and Brainbees Solutions"
+   ],
+   [
+    "BOSCHLTD",
+    "Setup: BUY (A+)",
+    "Entry 54,127.6, stop 53,626.2, target 54,880.0"
+   ],
+   [
+    "AUROPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 1,903.9, stop 1,886.6, target 1,949.5"
+   ],
+   [
+    "GROWW",
+    "Setup: BUY (A+)",
+    "Entry 242.6, stop 238.3, target 249.1"
+   ],
+   [
+    "GESHIP",
+    "Setup: BUY (A+)",
+    "Entry 1,695.1, stop 1,670.7, target 1,734.6"
+   ],
+   [
+    "HCLTECH",
+    "Volume surge (last session)",
+    "1.6x average volume, +4.37%"
+   ],
+   [
+    "AXISBANK",
+    "Volume surge (last session)",
+    "1.6x average volume, +2.52%"
+   ]
+  ],
+  "headlines": [
+   "Taiwan Stocks Slide 4% as AI Selloff Spreads",
+   "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+   "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
+   "Pre-Market Update: GIFT Nifty Signals Positive Opening; Wall Street Selloff, RBI Rate Hike and New Market Timings in Focus",
+   "Round-the-clock trading looms, bringing headaches and opportunities",
+   "Asian equities are priced for disaster: Manishi Raychaudhuri",
+   "Wall Street goes 23/5: Nasdaq, NYSE Arca open 23 hours a day, widening access to US stocks",
+   "Nvidia\u2019s 10-Q Filing, Central Bank Meetings In Focus For Asian Markets"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "BOSCHLTD",
+     "side": "BUY",
+     "entry": "54,127.60",
+     "sl": "53,626.21",
+     "t1": "54,880.00",
+     "t2": "55,632.09",
+     "rr": "1.5",
+     "risk": "501.39",
+     "riskpct": "0.93%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "side": "BUY",
+     "entry": "1,903.90",
+     "sl": "1,886.55",
+     "t1": "1,949.53",
+     "t2": "1,975.56",
+     "rr": "2.6",
+     "risk": "17.35",
+     "riskpct": "0.91%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "GROWW",
+     "side": "BUY",
+     "entry": "242.61",
+     "sl": "238.30",
+     "t1": "249.14",
+     "t2": "253.80",
+     "rr": "1.5",
+     "risk": "4.31",
+     "riskpct": "1.78%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "GESHIP",
+     "side": "BUY",
+     "entry": "1,695.06",
+     "sl": "1,670.68",
+     "t1": "1,734.57",
+     "t2": "1,775.63",
+     "rr": "1.6",
+     "risk": "24.38",
+     "riskpct": "1.44%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 27: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "MCX",
+     "side": "BUY",
+     "entry": "4,124.19",
+     "sl": "4,068.31",
+     "t1": "4,217.40",
+     "t2": "4,301.22",
+     "rr": "1.7",
+     "risk": "55.88",
+     "riskpct": "1.35%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 36: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [
+    {
+     "sym": "KEC",
+     "side": "SELL",
+     "entry": "280.83",
+     "sl": "285.48",
+     "t1": "270.68",
+     "t2": "264.24",
+     "rr": "2.2",
+     "risk": "4.65",
+     "riskpct": "1.66%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 32: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "BANKINDIA",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.16 < 1.5)"
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.49 < 1.5)"
+    },
+    {
+     "sym": "ANURAS",
+     "conv": 49,
+     "S": 10.5,
+     "why": "RSI stretched"
+    },
+    {
+     "sym": "HINDUNILVR",
+     "conv": 49,
+     "S": 10,
+     "why": "first target too close for the risk (R:R 1.26 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,888.0",
+   "pct": "+0.01%",
+   "premium": "+189 pts",
+   "vs": "+0.74%",
+   "asof": "07 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "HCLTECH",
+    "1,438.80",
+    "+4.37%"
+   ],
+   [
+    "WIPRO",
+    "195.49",
+    "+2.59%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "+2.52%"
+   ],
+   [
+    "KOTAKBANK",
+    "529.95",
+    "+2.44%"
+   ],
+   [
+    "TECHM",
+    "913.90",
+    "+2.00%"
+   ]
+  ],
+  "losers": [
+   [
+    "ULTRACEMCO",
+    "11,869.00",
+    "-2.90%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,060.50",
+    "-2.80%"
+   ],
+   [
+    "TRENT",
+    "3,354.30",
+    "-2.63%"
+   ],
+   [
+    "BAJAJFINSV",
+    "1,776.60",
+    "-2.28%"
+   ],
+   [
+    "DRREDDY",
+    "1,383.60",
+    "-1.52%"
+   ]
+  ],
+  "shock": [
+   [
+    "HCLTECH",
+    "1,438.80",
+    "1.6x avg vol",
+    "+4.37%"
+   ],
+   [
+    "AXISBANK",
+    "1,443.00",
+    "1.6x avg vol",
+    "+2.52%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,207.00",
+    "1.6x avg vol",
+    "+1.83%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,307",
+     "25,503",
+     "25,653",
+     "25,849",
+     "25,998"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "61,941",
+     "63,030",
+     "63,705",
+     "64,794",
+     "65,469"
+    ]
+   }
+  ],
+  "est": 0.74,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "ITC",
+     "name": "ITC Limited",
+     "headline": "ITC in advanced talks to acquire Vahdam for \u20b91,200 crore: Here\u2019s all you need to know about the premium tea brand",
+     "brief": "ITC is reportedly in advanced talks to acquire premium tea brand Vahdam India for around \u20b91,200 crore.",
+     "source": "Mint",
+     "time": "05 Dec 14:14",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 130.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.1,
+      "n": 495,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 61,
+      "rsi_up": true,
+      "vm": 0.7714169892160125,
+      "dp": 49.8884714234509,
+      "pct": 1.0535117056856111,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.51,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "ADANIPORTS",
+     "name": "Adani Ports and Special Economic Zone Limited",
+     "headline": "Adani Ports acquires Karanja Terminal for \u20b9682 crore; plans \u20b92,000-crore investment over next decade | What we know",
+     "brief": "Adani Ports has acquired Karanja Terminal for \u20b9682.01 crore through the insolvency resolution process.",
+     "source": "Mint",
+     "time": "06 Dec 13:08",
+     "tag": "DEAL",
+     "tone": "dn",
+     "score": 126.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.0,
+      "ctx": -1.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.7,
+      "n": 1400,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 57,
+      "rsi_up": false,
+      "vm": 0.5147490337047801,
+      "dp": 52.435837121128294,
+      "pct": -0.2549560330922572,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.65,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "IOC",
+     "name": "Indian Oil Corporation Limited",
+     "headline": "Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant",
+     "brief": "Indian Oil Corporation is set to establish a green ammonia plant at Nagapattinam in Tamil Nadu. The plant, costing \u20b910,071 crore, will produce 500,000 tonnes of green ammonia annually.",
+     "source": "Economic Times",
+     "time": "07 Dec 00:07",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 124.4,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 3,
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-in-talks-with-foreign-customers-to-sell-green-ammonia-from-tamil-nadu-unit-oks-500000-tn/annum-plant/articleshow/136507149.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.32,
+      "n": 434,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 54,
+      "rsi_up": true,
+      "vm": 0.7957358664226857,
+      "dp": 51.51773640832587,
+      "pct": 1.655395886165113,
+      "above20": false,
+      "bu": null,
+      "pcr": 1.17,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "COALINDIA",
+     "name": "Coal India Limited",
+     "headline": "Coal India board approves bringing in \u20b96,254 crore equity for coal gasification project",
+     "brief": "CIL said Bharat Coal Gasification and Chemicals is entering into a debt financing arrangement of around \u20b919,000 crore",
+     "source": "BusinessLine",
+     "time": "05 Dec 17:32",
+     "tag": "APPROVAL",
+     "tone": "up",
+     "score": 121.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/coal-india-board-approves-bringing-in-6254-crore-equity-for-coal-gasification-project/article71780583.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 42,
+      "rsi_up": false,
+      "vm": 0.6010545945972398,
+      "dp": 57.28072778245084,
+      "pct": -0.7682458386683738,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.48,
+      "flow": "WEAK",
+      "sec": "Energy",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "DRREDDY",
+     "name": "Dr. Reddy's Laboratories Limited",
+     "headline": "Dr Reddy\u2019s gets USFDA nod for two biosimilars",
+     "brief": "Sybdensi and Fidoncy will be the first biosimilars that Dr Reddy\u2019s plans to commercialise directly in the US through its own commercial infrastructure",
+     "source": "BusinessLine",
+     "time": "05 Dec 17:46",
+     "tag": "REGULATOR",
+     "tone": "up",
+     "score": 120.5,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/dr-reddys-gets-usfda-nod-for-two-biosimilars/article71780542.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 56,
+      "rsi_up": false,
+      "vm": 1.2170666442737341,
+      "dp": 50.08512306100078,
+      "pct": -1.5231316725978712,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.51,
+      "flow": "WEAK",
+      "sec": "Pharma",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "FEDERALBNK",
+     "name": "The Federal Bank  Limited",
+     "headline": "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
+     "brief": "Markets are widely expecting a 25-basis-point increase in the benchmark interest rate, although a larger 50-basis-point hike remains a possibility",
+     "source": "Mint",
+     "time": "07 Dec 00:28",
+     "tag": "RESULTS",
+     "tone": "",
+     "score": 119.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.32,
+      "n": 434,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 51,
+      "rsi_up": true,
+      "vm": 1.4704364889964858,
+      "dp": 52.9741027449018,
+      "pct": 1.9770773638968415,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.58,
+      "flow": "IN",
+      "sec": "Bank",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "PATANJALI",
+     "name": "Patanjali Foods Limited",
+     "headline": "Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch",
+     "brief": "Patanjali Foods informed that it had received an order on December 3 from officials at the FSSAI, Eastern Region, Kolkata",
+     "source": "BusinessLine",
+     "time": "04 Dec 17:56",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 114.4,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/patanjali-foods-vanaspati-sample-found-unsafe-in-kolkata-fssai-bans-sale-of-one-batch/article71776927.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": 0.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 0.9003450284841962,
+      "dp": 16.466367922414843,
+      "pct": -1.2810851544838038,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.69,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "HINDPETRO",
+     "name": "Hindustan Petroleum Corporation Limited",
+     "headline": "JK Tyre partners with HPCL to sell tyres, services through 100 fuel stations",
+     "brief": "JK Tyre already operates one of the country\u2019s largest tyre distribution ecosystems, with over 6,000 dealers and dedicated brand shops",
+     "source": "BusinessLine",
+     "time": "04 Dec 19:12",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 114.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/news/jk-tyre-partners-with-hpcl-to-sell-tyres-services-through-100-fuel-stations/article71777102.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.32,
+      "n": 434,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 52,
+      "rsi_up": true,
+      "vm": 0.42181124144624327,
+      "dp": 44.58639455465488,
+      "pct": 1.524267950260727,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.89,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "IREDA",
+     "name": "Indian Renewable Energy Development Agency Limited",
+     "headline": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+     "brief": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026.",
+     "source": "Economic Times",
+     "time": "04 Dec 20:01",
+     "tag": "FUNDS",
+     "tone": "up",
+     "score": 103.8,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.77,
+      "n": 782,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.9071662122328755,
+      "dp": 10.918677121811815,
+      "pct": 2.5949419227284007,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "FIRSTCRY",
+     "name": "Brainbees Solutions Limited",
+     "headline": "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from \u20b9800 crore to \u20b9631 crore \u2014 What we know",
+     "brief": "IPO update: Brainbees Solutions, in a filing with the exchanges today, said that subsidiary Swara Baby Products has reduced the size of its initial public offering from earlier \u20b9800 crore to \u20b9631.69 crore.",
+     "source": "Mint",
+     "time": "06 Dec 11:47",
+     "tag": "FUNDS",
+     "tone": "",
+     "score": 95.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": 1.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.52,
+      "n": 513,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 55,
+      "rsi_up": false,
+      "vm": 0.1589136143123242,
+      "dp": 26.49639035114125,
+      "pct": -1.1395521960716997,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "MOTILALOFS",
+     "name": "Motilal Oswal Financial Services Limited",
+     "headline": "Home First Shares May Rally Up To 25% On Strong Growth Outlook, Says Motilal Oswal; Check Target Price",
+     "brief": "Home First's combination of a granular loan book, conservative underwriting and a predominantly floating-rate portfolio provides reasonable visibility on growth and margin management, says the brokerage",
+     "source": "NDTV Profit",
+     "time": "07 Dec 07:26",
+     "tag": "BROKERAGE",
+     "tone": "up",
+     "score": 68.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/home-first-shares-in-focus-motilal-oswal-sees-up-to-25-percent-upside-on-attractive-growth-profitability-outlook-check-target-price-12427035#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": 0.0,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": -0.01,
+      "n": 775,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 67,
+      "rsi_up": false,
+      "vm": 0.8659018547019385,
+      "dp": 29.154636511379632,
+      "pct": -0.5849358974358938,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.72,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "SAIL",
+     "name": "Steel Authority of India Limited",
+     "headline": "SAIL Chairman estimates 50% reduction in employee count by 2031 amid expansion plan",
+     "brief": "By 2031, Steel Authority of India Ltd (SAIL) expects its employee count to drop to 26,000, primarily due to routine retirements and voluntary retirement initiatives.",
+     "source": "Economic Times",
+     "time": "06 Dec 14:13",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 67.9,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/sail-chairman-estimates-50-pc-reduction-in-employee-count-by-2031-amid-expansion-plan/articleshow/136496444.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 38,
+      "rsi_up": false,
+      "vm": 0.6532881395615232,
+      "dp": 40.8518161563717,
+      "pct": -0.5000000000000071,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.59,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "IDFCFIRSTB",
+     "name": "IDFC First Bank Limited",
+     "headline": "IDFC First Bank: General Updates",
+     "brief": "IDFC First Bank Limited has informed the Exchange about Schedule of Analysts/ Institutional Investors meet - Intimation",
+     "source": "NSE filing",
+     "time": "07 Dec 06:44",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 44.0,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/IDFCFIRSTB_07122026064406_IDFCFIRSTB_Investor_Meetings_Dec2026.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.5,
+      "ctx": 1.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.22,
+      "n": 906,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 59,
+      "rsi_up": true,
+      "vm": 2.5403206177816826,
+      "dp": 45.4064280504037,
+      "pct": 1.2524874165983766,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.82,
+      "flow": "IN",
+      "sec": "Bank",
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "NYKAA",
+     "name": "FSN E-Commerce Ventures Limited",
+     "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
+     "brief": "On Black Friday, sales were 10x a normal day, with 6,000+ products bought per minute in the opening hour and makeup peaking at 5,800+ in a minute",
+     "source": "BusinessLine",
+     "time": "04 Dec 19:54",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/nykaa-pink-friday-sale-draws-half-a-million-new-customers-in-first-week/article71777636.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 51,
+      "rsi_up": false,
+      "vm": 0.5715887680013041,
+      "dp": 52.25160462750268,
+      "pct": -2.7260273972602707,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.56,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-04"
+     }
+    }
+   ],
+   "since_txt": "Fri 04 Dec, 15:30",
+   "matched": 14,
+   "model": {
+    "test_from": "2026-06-19",
+    "test_base_up": 46,
+    "test_n": 56043,
+    "asof": "2026-12-04",
+    "from": "2025-12-26",
+    "sessions": 232,
+    "cases": 89659,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 48.418972332015805
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (07 Dec 2026)",
+ "headline": "Gap-up opening likely - Nifty zone 25,851 - 25,928",
+ "bias_text": "GIFT Nifty 25,888.0 (+189 pts, +0.74% vs Nifty's last close). US: S&P 500 -1.47%, Nasdaq -2.37%, Dow -0.77%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia mixed, crude rising. Opening call anchored on GIFT Nifty.",
+ "proj": 25889.1,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 25,851 - 25,928"
+ },
+ "mood_score": 0.74,
+ "mood_pic": "bull_roar",
+ "spark": [
+  25044.650390625,
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.746999979019165,
+  "headline": "India VIX 15.06 (-1.63%)",
+  "text": "India VIX 15.06 (-1.63%); USD/INR 92.96 (+0.77%); US 10-yr yield 5.02 (-1.06%). India VIX eased 1.6% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,698.90",
+   "pct": "+0.20%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "92.84",
+   "pct": "+1.32%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,794.30",
+   "pct": "+0.29%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "15.06",
+   "pct": "-1.63%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.960",
+   "pct": "+0.77%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.02",
+   "pct": "-1.06%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,760.79",
+   "pct": "-0.77%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,297.07",
+   "pct": "-1.47%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,186.78",
+   "pct": "-2.37%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,976.30",
+   "pct": "+0.46%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,917.05",
+   "pct": "+0.40%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "59,951.72",
+   "pct": "+0.01%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,292.76",
+   "pct": "+0.09%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,612.07",
+   "pct": "-0.18%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,274.20",
+   "pct": "+0.62%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 59,951.72 (+0.01%), Hang Seng 22,292.76 (+0.09%), Shanghai 3,612.07 (-0.18%), Kospi 5,274.20 (+0.62%). Wall Street: Dow 50,760.79 (-0.77%), S&P 500 7,297.07 (-1.47%), Nasdaq 24,186.78 (-2.37%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,803 - 25,849",
+   "r": "25,998 - 26,194",
+   "note": "Gap up expected: yesterday's resistance levels now act as support. Support R1 25,849 / Prev high 25,803; a hold above 25,998 targets 26,194.",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "61,941 - 63,030",
+   "r": "64,794 - 65,469",
+   "note": "A sustained move above 64,794 opens up 65,469; a slide below 63,030 would expose 61,941.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 08 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026. No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "ADANIPORTS (In the news); ADANIENT (In the news); BOSCHLTD (Setup: BUY (A+)); AUROPHARMA (Setup: BUY (A+)); GROWW (Setup: BUY (A+)); GESHIP (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Taiwan Stocks Slide 4% as AI Selloff Spreads | Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone "
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "HCLTECH",
+    "pct": "+4.37%"
+   },
+   {
+    "sym": "WIPRO",
+    "pct": "+2.59%"
+   },
+   {
+    "sym": "AXISBANK",
+    "pct": "+2.52%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "ULTRACEMCO",
+    "pct": "-2.90%"
+   },
+   {
+    "sym": "BAJFINANCE",
+    "pct": "-2.80%"
+   },
+   {
+    "sym": "TRENT",
+    "pct": "-2.63%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
