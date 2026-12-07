@@ -1,0 +1,401 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "07 Dec 2026",
+  "date_iso": "2026-12-07",
+  "mood": {
+   "key": "bull",
+   "label": "Positive close",
+   "sub": "Nifty +0.87% in the session"
+  },
+  "label": "Positive close",
+  "headline": "Nifty gains 0.87%, Banks lag",
+  "summary": "Nifty 50 closed at 25,921.20 (+0.87%) and Sensex at 84,199.85 (+0.48%). Banks: Bank Nifty +0.23%. India VIX 15.06 (+0.00%). Brent crude +0.72%, USD/INR 92.715. 42 of 50 Nifty stocks advanced and 7 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,921.20",
+    "pct": "+0.87%",
+    "pts": "+222.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "84,199.85",
+    "pct": "+0.48%",
+    "pts": "+402.91"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "64,265.60",
+    "pct": "+0.23%",
+    "pts": "+146.85"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,236.90",
+    "pct": "+0.71%",
+    "pts": "+170.65"
+   }
+  ],
+  "spark": [
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875
+  ],
+  "flows": {
+   "date": "03 Dec",
+   "fii": -1096.08,
+   "dii": 18.03
+  },
+  "breadth": {
+   "up": 42,
+   "dn": 7
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,596 - 25,758",
+    "r": "26,003 - 26,084",
+    "note": "A close above 26,003 opens up 26,084; a slide below 25,758 would expose 25,596."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,502 - 63,884",
+    "r": "64,462 - 64,659",
+    "note": "A close above 64,462 opens up 64,659; a slide below 63,884 would expose 63,502."
+   }
+  ],
+  "events": [
+   "Nifty weekly expiry today (Tue 08 Dec 2026)."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,760.79",
+    "pct": "-0.77%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,297.07",
+    "pct": "-1.47%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,186.78",
+    "pct": "-2.37%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,987.06",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,921.17",
+    "pct": "+0.02%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "59,623.36",
+    "pct": "-0.54%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,351.86",
+    "pct": "+0.36%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,600.62",
+    "pct": "-0.50%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,223.94",
+    "pct": "-0.34%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "92.29",
+    "pct": "+0.72%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "83.60",
+    "pct": "+0.54%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,803.10",
+    "pct": "+0.52%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.715",
+    "pct": "+0.50%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.71",
+    "pct": "-0.18%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.02",
+    "pct": "-1.06%"
+   }
+  ],
+  "vix": {
+   "level": "15.06",
+   "pct": "+0.00%",
+   "gauge": 0.746999979019165,
+   "text": "India VIX 15.06."
+  },
+  "headlines": [
+   "Sensex jumps 681 points, Nifty reclaims 25,900: Why did stock market rally in last hour?",
+   "IT stocks lead Sensex, Nifty higher as investors turn to Indian tech shares",
+   "Sensex Surges 681 Points, Nifty Nears 25,950; IT Stocks Rally 4.6%, Smallcaps Shine",
+   "Sebi\u2019s new CAS rules kick off: How did Sensex, Nifty perform on Day 1?",
+   "Taking Stock: Markets extend gains; Nifty ends above 25,900, Sensex rises 681 points",
+   "Sensex gains 681 points, Nifty closes 0.87% higher as IT stocks rally over 4%",
+   "Stock Market Today: Sensex and Nifty Likely to Open Higher; GIFT Nifty Gains 60 Points, Adani and IOCL in Focus",
+   "Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut"
+  ],
+  "gainers": [
+   [
+    "TECHM",
+    "963.05",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "+5.09%"
+   ],
+   [
+    "TCS",
+    "2,664.60",
+    "+4.66%"
+   ],
+   [
+    "INFY",
+    "1,221.90",
+    "+4.32%"
+   ],
+   [
+    "DRREDDY",
+    "1,437.00",
+    "+3.86%"
+   ]
+  ],
+  "losers": [
+   [
+    "KOTAKBANK",
+    "522.40",
+    "-1.42%"
+   ],
+   [
+    "TRENT",
+    "3,321.10",
+    "-0.99%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,553.00",
+    "-0.90%"
+   ],
+   [
+    "ICICIBANK",
+    "1,652.20",
+    "-0.65%"
+   ],
+   [
+    "M&M",
+    "3,370.00",
+    "-0.44%"
+   ]
+  ],
+  "shock": [
+   [
+    "DRREDDY",
+    "1,437.00",
+    "3.1x avg vol",
+    "+3.86%"
+   ],
+   [
+    "TECHM",
+    "963.05",
+    "2.5x avg vol",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "2.0x avg vol",
+    "+5.09%"
+   ],
+   [
+    "WIPRO",
+    "200.90",
+    "1.8x avg vol",
+    "+2.77%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,957 - 26,035",
+   "headline": "Positive start likely: Wall Street weak, Asia mixed, rupee softer",
+   "drivers": [
+    "GIFT Nifty 25,997.0 (+76 pts, +0.29% vs Nifty's last close).",
+    "US: S&P 500 -1.47%, Nasdaq -2.37%, Dow -0.77%.",
+    "Asia this morning: Nikkei -0.54%, Hang Seng +0.36%, Kospi -0.34%.",
+    "Currency, crude and volatility: Brent 92.29 (+0.72%); USD/INR 92.715 (+0.50%); India VIX 15.06 (+0.00%)."
+   ],
+   "next": "Tuesday, 08 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "25,997.0",
+    "pct": "+0.43%",
+    "premium": "+76 pts",
+    "vs": "+0.29%",
+    "asof": "07 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Tuesday, 08 December 2026",
+   "results": [
+    "CRYSTALCP"
+   ],
+   "results_n": 1,
+   "actions": [
+    {
+     "sym": "SUKHJITS",
+     "what": "Buy Back"
+    }
+   ],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,741, a gap-up of 0.16% from the previous close of 25,699.",
+   "The index dipped to a low of 25,677 (-0.08%) around 12:20 PM and touched a high of 25,921 (+0.87%) around 3:30 PM.",
+   "It settled at 25,921 (+0.87%), near the top of the day's range, so buyers held control into the close.",
+   "The final hour added +176 points.",
+   "42 of the 50 Nifty stocks advanced and 7 declined; Bank Nifty lagged (+0.23%).",
+   "Latest institutional data (03 Dec): FII/FPI net -1096 Cr, DII net +18 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,297.07 (-1.47%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$92.29 (+0.72%); no sharp move so far, but it is a swing factor for inflation and the rupee.",
+   "Currency and yields to track: USD/INR 92.715 (+0.50%), US 10-year yield 5.02% (-1.06%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,997.0 (+0.29% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "TECHM",
+    "963.05",
+    "4.9%",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "4.5%",
+    "+5.09%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,415.00",
+    "4.5%",
+    "+0.04%"
+   ],
+   [
+    "TCS",
+    "2,664.60",
+    "4.1%",
+    "+4.66%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,087.90",
+    "3.6%",
+    "+2.58%"
+   ],
+   [
+    "DRREDDY",
+    "1,437.00",
+    "3.5%",
+    "+3.86%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "DRREDDY",
+    "1,437.00",
+    "3.1x vol",
+    "+3.86%"
+   ],
+   [
+    "TECHM",
+    "963.05",
+    "2.5x vol",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "2.0x vol",
+    "+5.09%"
+   ],
+   [
+    "WIPRO",
+    "200.90",
+    "1.8x vol",
+    "+2.77%"
+   ]
+  ],
+  "pv_dn": [],
+  "asof": "04:10 PM IST"
+ },
+ "title": "Evening Breeze (07 Dec 2026)",
+ "headline": "Nifty gains 0.87%, Banks lag",
+ "mood": {
+  "key": "bull",
+  "label": "Positive close",
+  "sub": "Nifty +0.87% in the session"
+ },
+ "mood_score": 1.211018193947835,
+ "mood_pic": "bull_calm",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
