@@ -898,9 +898,9 @@ function installCallsTriggers() {
           TG_TOKEN = <bot token>      TG_CHAT = @yourchannelname   (or the numeric id like -100123456789)
      3. Run installTelegramTrigger() once (authorise when asked). Run tgTest() to send a test line.            */
 var TG_SITE = 'https://ssjs1mu.github.io/jc-stock-analyst/';
-var TG_MORNING = { 'premarket-news': 480, 'morning-brief': 510, 'morning-detailed': 510, 'morning-pulse': 525 }; // fixed post times (minutes after midnight IST) on trading days: 08:00, 08:30, 08:30, 08:45 - never earlier
-// SUSPENDED 2026-11-05 (not in the booklets): premarket-news, morning-brief, evening-market-wrap, evening-news-wrap
-var TG_IDS = ['morning-detailed', 'morning-pulse', 'evening-breeze', 'circuit-watch', 'sector-digest'];
+var TG_MORNING = { 'morning-pulse': 525 }; // fixed post time (minutes after midnight IST) on trading days: 08:45 - never earlier
+// REMOVED 2026-12-08 (not in the booklets): premarket-news, morning-brief, morning-detailed, evening-market-wrap, evening-news-wrap, circuit-watch
+var TG_IDS = ['morning-pulse', 'evening-breeze', 'sector-digest'];
 var TG_ALBUM = {}; // posted as one photo album (all pages) + the PDF; latest edition, once, as soon as it is published
 // Booklet reports are NOT posted page by page: one thumbnail (og.jpg) + the link to the flip-book booklet. id -> site folder.
 var TG_BOOKLET = { 'morning-pulse': ['morning', '\uD83C\uDF05 Morning Sunrise'], 'evening-breeze': ['evening', '\uD83C\uDF07 Evening Breeze'], 'sector-digest': ['digest', '\uD83E\uDDED Sector Digest'] };
@@ -919,7 +919,7 @@ var TG_HOLIDAYS = {
 function tgTradingDay_(ymd, dow) { return dow >= 1 && dow <= 5 && !TG_HOLIDAYS[ymd]; }
 // Watchdog: GitHub's own cron is often hours late. If GH_TOKEN (fine-grained token, repo ssjs1mu/jc-stock-analyst, Actions: read & write only)
 // is set in Script properties, this asks GitHub to build any report that is due but not yet published today. No token = does nothing.
-var GH_DUE = [['morning-detailed', 490, 900], ['morning-pulse', 505, 900], ['evening-breeze', 975, 1380]];
+var GH_DUE = [['morning-pulse', 505, 900], ['evening-breeze', 975, 1380]];
 function ghWatchdog_() {
   try {
     var p = PropertiesService.getScriptProperties(), tok = p.getProperty('GH_TOKEN'); if (!tok) return;

@@ -1,10 +1,12 @@
 {
- "note": "Reports suspended by the owner on 2026-11-05 (not linked to the Morning Sunrise / Evening Breeze booklets). Nothing builds, publishes or posts to Telegram for these ids. To resume: remove the id here (and re-add it to TG_IDS / GH_DUE in apps-script/Telegram.server.gs, rebuild Code.gs, redeploy).",
+ "note": "Removed for good by the owner on 2026-12-08: the Claude tasks are deleted and nothing builds, publishes or posts these ids. Only Morning Sunrise, Evening Breeze and Sector Digest remain.",
  "ids": [
-  "premarket-news",
-  "morning-brief",
+  "circuit-watch",
   "evening-market-wrap",
-  "evening-news-wrap"
+  "evening-news-wrap",
+  "morning-brief",
+  "morning-detailed",
+  "premarket-news"
  ],
  "since": "2026-11-05"
 }

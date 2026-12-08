@@ -3,19 +3,6 @@
   "note": "One entry per scheduled task. The page builds a View-menu tab for each. Times are IST. days: 'weekdays' = Mon-Fri (NSE holidays are skipped by the run itself), 'daily' = every day.",
   "schedules": [
     {
-      "id": "morning-detailed",
-      "task_id": "trig_01BFJzcDET7zm8pZACSuYUCr",
-      "name": "JCGG Morning Updates (Detailed)",
-      "icon": "📘",
-      "time": "08:30",
-      "days": "weekdays",
-      "session": "morning",
-      "kind": "pdf",
-      "file_pattern": "JCGG_Morning_Updates_Detailed_<date>.pdf",
-      "summary": "Full-depth pre-market report: global close, Asia, GIFT Nifty, commodities, VIX/INR, outlook, levels, sectors, trading ideas, corporate-action & F&O ban calendar.",
-      "telegram": true
-    },
-    {
       "id": "morning-pulse",
       "task_id": "",
       "name": "JCGG Morning Sunrise (booklet)",
@@ -40,20 +27,6 @@
       "file_pattern": "Sector_Digest_Mobile_<date>_<page>.png",
       "summary": "Where money flowed in and out by sector, the stocks that show it (volume, delivery, RSI-14, PCR and option OI range, F&O build-up), RSI reversal attempts, index option positioning, and the full Circuit Watch (band hitters, 52-week highs / lows on heavy volume). Built by GitHub from NSE's end-of-day files.",
       "telegram": true
-    },
-    {
-      "id": "circuit-watch",
-      "task_id": "trig_01TDfJMwtQUXfamf74rgtCq3",
-      "suspended": "Paused from 23 Nov · Sector Digest trial (covers circuits)",
-      "name": "Circuit Watch Scanner",
-      "icon": "⚡",
-      "time": "21:00",
-      "days": "weekdays",
-      "session": "evening",
-      "kind": "pdf",
-      "file_pattern": "Circuit_Watch_<date>.pdf",
-      "summary": "Price-band & momentum scanner: circuit hits, fresh 52-week highs/lows on heavy volume, hedged recommendations and verification notes.",
-      "telegram": false
     },
     {
       "id": "evening-breeze",
