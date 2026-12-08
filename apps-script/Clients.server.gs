@@ -146,13 +146,21 @@ function tgAutoLink_(s) {
   });
   var today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd'), sent = {}; try { sent = JSON.parse(s.p.getProperty('TG_CL') || '{}'); } catch (e) { }
   linked.forEach(function (c) {
-    UrlFetchApp.fetch('https://api.telegram.org/bot' + s.t + '/sendMessage', { method: 'post', payload: { chat_id: c.chat, parse_mode: 'HTML', text: '\u2705 <b>Namaste ' + tgEsc_(cliHello_(c.name)) + ', you are connected to Joshi\u2019s Corner.</b>\nYour personal pre-market report will now arrive here automatically every trading morning (from 8:15 AM IST). Today\u2019s report follows below.' }, muteHttpExceptions: true });
+    UrlFetchApp.fetch('https://api.telegram.org/bot' + s.t + '/sendMessage', { method: 'post', payload: { chat_id: c.chat, parse_mode: 'HTML', text: '\u2705 <b>Namaste ' + tgEsc_(cliGreet_(c)) + ', you are connected to Joshi\u2019s Corner.</b>\nYour personal pre-market report will now arrive here automatically every trading morning (from 8:15 AM IST). Today\u2019s report follows below.' }, muteHttpExceptions: true });
     var ist = new Date(Date.now() + 19800000), mi = ist.getUTCHours() * 60 + ist.getUTCMinutes(), eve = mi >= 990 && cliEveReady_(today);
     var o = tgClientMsg_(s, c, eve); if (o.ok && !eve) sent[c.id] = today;
   });
   s.p.setProperty('TG_CL', JSON.stringify(sent));
 }
 /* the client's greeting name: first name + "ji" (titles like Mr / Shri / Dr dropped, no double "ji") */
+function cliCode_(c) { var m = /^pf_(.+)$/.exec(String(c.listId || '')); return m ? m[1] : ''; }
+/* Address a client: portfolio clients (watchlist pf_<code>) are keyed by their client code. If a separate name is saved (different from the code) greet "<code> · <Name> ji", else just the code. Non-portfolio clients keep the name-only greeting. */
+function cliGreet_(c) {
+  var code = cliCode_(c), nm = String(c.name || '').trim();
+  if (!code) return cliHello_(nm);
+  if (!nm || nm.toUpperCase() === code.toUpperCase() || nm.toUpperCase() === String(c.listName || '').trim().toUpperCase()) return code;
+  return code + ' \u00B7 ' + cliHello_(nm);
+}
 function cliHello_(name) {
   var w = String(name || '').trim().split(/\s+/).filter(function (x) { return !/^(mr|mrs|ms|miss|shri|sri|smt|dr|prof|sh)\.?$/i.test(x); });
   var f = w[0] || 'Investor'; f = f.charAt(0).toUpperCase() + f.slice(1);
@@ -169,7 +177,7 @@ function tgClientMsg_(s, c, eve) {
   var today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd');
   if (eve) return tgClientEveMsg_(s, c, today);
   if (!s.__thumb || s.__thumbD !== today) { s.__thumb = cliThumb_(today); s.__thumbD = today; }
-  var url = CL_PAGE + '?k=' + c.token, txt = '🙏 <b>Namaste ' + tgEsc_(cliHello_(c.name)) + '</b>\n'
+  var url = CL_PAGE + '?k=' + c.token, txt = '🙏 <b>Namaste ' + tgEsc_(cliGreet_(c)) + '</b>\n'
     + 'Your pre-market report for <b>' + Utilities.formatDate(new Date(), 'Asia/Kolkata', 'EEE, d MMM yyyy') + '</b> is ready — today’s outlook, world cues, news, calls and your stocks with levels.\n\n'
     + '<b>📖 How to read your report</b>\n'
     + '🟡 <b>Market mood dial</b> (top): below 40 = Bearish, 40-60 = Neutral, above 60 = Bullish. It decides how aggressive to be today.\n'
@@ -204,7 +212,7 @@ function cliEveReady_(today) {
 }
 function tgClientEveMsg_(s, c, today) {
   var url = CL_PAGE + '?k=' + c.token + '&m=closing', thumb = cliEveReady_(today) ? TG_SITE + 'evening/' + today + '/og.jpg?d=' + today : TG_SITE + 'assets/jc-banner.png';
-  var txt = '🌇 <b>Namaste ' + tgEsc_(cliHello_(c.name)) + '</b>\n'
+  var txt = '🌇 <b>Namaste ' + tgEsc_(cliGreet_(c)) + '</b>\n'
     + 'Your Closing Bell for <b>' + Utilities.formatDate(new Date(), 'Asia/Kolkata', 'EEE, d MMM yyyy') + '</b> is ready — how your stocks did against this morning’s plan, and how today’s calls performed.\n\n'
     + '<b>📖 How to read your Closing Bell</b>\n'
     + '🟡 <b>Mood at the close</b> (top dial): how the market finished the day.\n'

@@ -61,7 +61,7 @@
         <br><button class="ghostBtn" data-a="chats">🔎 Find Telegram users who pressed Start on the bot</button>${S.bot ? ` <small>Bot: <b>@${E(S.bot)}</b> — each client must open it and press Start once.</small>` : ''}</div>
         <datalist id="cdChats">${S.chats.map((c) => `<option value="${E(c.chat)}">${E(c.name)}${c.username ? ' @' + E(c.username) : ''}</option>`).join('')}</datalist>
         ${S.chats.length ? `<div style="font-size:12px;margin:4px 0">Chats that started the bot: ${S.chats.map((c) => `<code>${E(c.chat)}</code> ${E(c.name)}`).join(' · ')}</div>` : ''}
-        <table class="cl"><thead><tr><th>Watchlist</th><th>Client first name</th><th>Telegram chat id</th><th>Status</th><th></th></tr></thead><tbody>${lists().map((l) => row(l, S.clients.find((c) => c.listId === l.id))).join('')}${orphan.map((c) => row({ id: c.listId, name: (c.listName || c.name) + ' (terminal list gone — client kept)', syms: [] }, c)).join('')}</tbody></table>
+        <table class="cl"><thead><tr><th>Watchlist</th><th>Client Name (blank = address by code)</th><th>Telegram chat id</th><th>Status</th><th></th></tr></thead><tbody>${lists().map((l) => row(l, S.clients.find((c) => c.listId === l.id))).join('')}${orphan.map((c) => row({ id: c.listId, name: (c.listName || c.name) + ' (terminal list gone — client kept)', syms: [] }, c)).join('')}</tbody></table>
         ${S.trash ? `<div style="font-size:11px;color:#5a6a8e">${S.trash} removed client(s) are kept in the Drive trash copy of JC_Clients.json and in JC_Backups.</div>` : ''}`;
     }
     if (S.msg) h += `<div style="font-size:12.5px;margin:6px 0">${E(S.msg)}</div>`;

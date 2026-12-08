@@ -4,6 +4,7 @@ Rule: every change gets an entry here, in the same commit as the code. Entries m
 
 Backend = Apps Script, built from `apps-script/*.server.gs` + `Code.base.gs` by `python3 pipeline/build_gs.py` into `apps-script/Code.gs`, then pasted into the Apps Script editor and deployed as a **New version** of the existing web-app deployment (URL stays the same).
 
+| 2026-12-08 | **[Claude]** **Client greeting = code + name.** Portfolio clients (watchlist pf_<code>) are addressed by client code only; if a separate Client Name is saved in Client dashboards the Telegram push (welcome, morning, Closing Bell) and the invite text greet '<code> · <Name> ji'. Non-portfolio clients keep the name-only greeting. Apps Script: cliGreet_ in Clients.server.gs (Code.gs rebuilt, redeploy needed). Terminal: greet() in clientrep.js. |
 | Date (IST) | Backend ver | Change | Files | Why |
 |---|---|---|---|---|
 | 2026-12-01 | **needs New version** | **[Claude]** AP compliance evidence + register: `ap_ev_put` / `ap_ev_get` / `ap_ev_del` (files encrypted in the browser, stored in Drive › AP Compliance › Evidence/<item>/<period> and Submissions/<date>; only .jcenc accepted), `ap_reg` appends Submission_register.csv (no personal data), `ap_mail` returns the generated PDFs when `ret` (kept encrypted as the record), up to 40 attachments. | apps-script/Compliance.server.gs, Code.gs | Owner: broker requirement mail 01-12-2026 - keep datewise submissions and encrypted uploads in Drive, send as attachments |
