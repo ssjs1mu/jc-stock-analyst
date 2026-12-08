@@ -20,9 +20,15 @@
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 var ALLOW = [/^https:\/\/query[12]\.finance\.yahoo\.com\//, /^https:\/\/news\.google\.com\/rss\//];
 
+/* request tally (diagnostics): how many calls per action since the last reset, kept 6 h in the script cache; read with ?action=tally (add &reset=1 to clear). Costs no URL fetch. */
+function actTally_(p) {
+  try { var c = CacheService.getScriptCache(), t = JSON.parse(c.get('ACTT') || '{}'), k = String(p.action || '-').slice(0, 20); t[k] = (t[k] || 0) + 1; t._since = t._since || new Date().toISOString(); c.put('ACTT', JSON.stringify(t), 21600); } catch (e) { }
+}
 function doGet(e) {
   var p = (e && e.parameter) || {}, out;
+  if (p.action !== 'tally') actTally_(p);
   try {
+    if (p.action === 'tally') { var cc = CacheService.getScriptCache(), tv = cc.get('ACTT') || '{}'; if (p.reset) cc.remove('ACTT'); return ContentService.createTextOutput(tv).setMimeType(ContentService.MimeType.TEXT); }
     if (p.action === 'ping') out = JSON.stringify({ ok: true, v: 16, ts: new Date().toISOString() });
     else if (p.action === 'hit') out = vcHit_(p);
     else if (p.action === 'vstats') out = vcStats_(p);
