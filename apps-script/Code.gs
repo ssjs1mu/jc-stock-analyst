@@ -78,9 +78,10 @@ function yahooAuth_(force) {
 function proxyFetch_(url) {
   if (!url || !ALLOW.some(function (re) { return re.test(url); })) throw new Error('host not allowed');
   /* shared response cache so the same chart / news / summary is fetched from Yahoo at most once per TTL, whoever asks (saves the free daily URL-fetch quota) */
-  var ttl = /interval=1d|range=(1mo|3mo|6mo|1y|2y|5y|max)/.test(url) ? 900 : /quoteSummary|fundamentals-timeseries/.test(url) ? 3600 : /news\.google/.test(url) ? 900 : /interval=(1|2|5|15)m/.test(url) ? 45 : 60;
+  var ttl = /interval=1d|range=(1mo|3mo|6mo|1y|2y|5y|max)/.test(url) ? 900 : /quoteSummary|fundamentals-timeseries/.test(url) ? 3600 : /news\.google/.test(url) ? 900 : /interval=(1|2|5|15)m/.test(url) ? 150 : 90;
   var ck = 'pf:' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, url)).slice(0, 40), cc = CacheService.getScriptCache();
   try { var hit = cc.get(ck); if (hit) return hit; } catch (e) {}
+  actTally_({ action: 'miss:' + (/interval=1d|range=(1mo|3mo|6mo|1y|2y|5y|max)/.test(url) ? 'daily' : /quoteSummary|fundamentals/.test(url) ? 'summary' : /news\.google/.test(url) ? 'news' : /interval=/.test(url) ? 'intraday' : 'other') });
   var res = proxyFetchRaw_(url);
   try { if (res && res.length < 95000 && /^[\s]*[\{<\[]/.test(res) && !/"error"\s*:\s*"?Exception/.test(res)) cc.put(ck, res, ttl); } catch (e) {}
   return res;
@@ -187,8 +188,9 @@ function bfUniverse_() {
 /* live quotes for up to ~500 symbols in a handful of Yahoo v7/quote calls (crumb auth): [price, prevClose, open, dayHigh, dayLow, dayVolume, avgVol10d, marketTime, 52wHigh, 52wLow] */
 function liveQ_(symbols) {
   var syms = String(symbols || '').split(',').filter(String).slice(0, 520), out = {}, codes = [];
-  var lk = 'lq:' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, syms.join(','))).slice(0, 40), lc = CacheService.getScriptCache();
+  var lk = 'lq:' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, syms.slice().sort().join(','))).slice(0, 40), lc = CacheService.getScriptCache();
   try { var lh = lc.get(lk); if (lh) return lh; } catch (e) {}
+  actTally_({ action: 'miss:liveq' });
   var res = liveQRaw_(syms); try { if (res.length < 95000 && res.indexOf('"ok":true') > -1) lc.put(lk, res, 25); } catch (e) {}
   return res;
 }
