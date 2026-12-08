@@ -1,0 +1,420 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "08 Dec 2026",
+  "date_iso": "2026-12-08",
+  "mood": {
+   "key": "neutral",
+   "label": "Range-bound close",
+   "sub": "Nifty +0.05% in the session"
+  },
+  "label": "Range-bound close",
+  "headline": "Nifty ends little changed",
+  "summary": "Nifty 50 closed at 25,935.35 (+0.05%) and Sensex at 84,539.02 (+0.07%). Banks: Bank Nifty -0.17%. India VIX 14.43 (-3.53%). Brent crude +0.17%, USD/INR 92.525. 29 of 50 Nifty stocks advanced and 20 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,935.35",
+    "pct": "+0.05%",
+    "pts": "+14.15"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "84,539.02",
+    "pct": "+0.07%",
+    "pts": "+60.89"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "64,155.65",
+    "pct": "-0.17%",
+    "pts": "-109.95"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,287.60",
+    "pct": "+0.21%",
+    "pts": "+50.70"
+   }
+  ],
+  "spark": [
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375
+  ],
+  "flows": {
+   "date": "07 Dec",
+   "fii": 683.64,
+   "dii": 3344.6
+  },
+  "breadth": {
+   "up": 29,
+   "dn": 20
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,716 - 25,826",
+    "r": "26,094 - 26,252",
+    "note": "A close above 26,094 opens up 26,252; a slide below 25,826 would expose 25,716."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,710 - 63,933",
+    "r": "64,544 - 64,932",
+    "note": "A close above 64,544 opens up 64,932; a slide below 63,933 would expose 63,710."
+   }
+  ],
+  "events": [
+   "Next Nifty weekly expiry: Tue 15 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,420.61",
+    "pct": "-0.67%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,222.54",
+    "pct": "-1.02%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "23,826.04",
+    "pct": "-1.49%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,977.93",
+    "pct": "+0.01%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,839.32",
+    "pct": "+0.15%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "60,012.33",
+    "pct": "+0.65%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,552.78",
+    "pct": "+0.90%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,639.59",
+    "pct": "+1.08%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,328.41",
+    "pct": "+2.00%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.04",
+    "pct": "+0.17%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "81.86",
+    "pct": "+0.33%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,807.30",
+    "pct": "+0.59%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.525",
+    "pct": "-0.48%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.75",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.00",
+    "pct": "-0.36%"
+   }
+  ],
+  "vix": {
+   "level": "14.43",
+   "pct": "-3.53%",
+   "gauge": 0.7783750057220459,
+   "text": "India VIX 14.43."
+  },
+  "headlines": [
+   "Sensex Today Ends Flat",
+   "Global markets trade mixed as tech selling pressure eases",
+   "Stock Market Today: Sensex Opens Flat, Nifty Near 25,900 as IT Stocks and Fed Decision Keep Investors Cautious",
+   "Wall Street\u2019s Longer Trading Hours Show Early Promise in Asia",
+   "IHSG Today: Jakarta Composite Slips 0.19% to 5,347.7 as Rupiah Weakens Ahead of the Fed",
+   "How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets",
+   "Liqvd Digital India Nine Monthly results",
+   "Fed set to raise interest rates again as inflation concerns intensify"
+  ],
+  "gainers": [
+   [
+    "TITAN",
+    "4,828.70",
+    "+3.43%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,575.00",
+    "+2.95%"
+   ],
+   [
+    "HCLTECH",
+    "1,555.00",
+    "+2.84%"
+   ],
+   [
+    "BPCL",
+    "299.50",
+    "+2.01%"
+   ],
+   [
+    "ULTRACEMCO",
+    "12,307.00",
+    "+1.96%"
+   ]
+  ],
+  "losers": [
+   [
+    "NTPC",
+    "322.50",
+    "-1.90%"
+   ],
+   [
+    "AXISBANK",
+    "1,427.00",
+    "-1.86%"
+   ],
+   [
+    "ADANIENT",
+    "2,566.80",
+    "-1.80%"
+   ],
+   [
+    "DIVISLAB",
+    "12,705.00",
+    "-1.32%"
+   ],
+   [
+    "BHARTIARTL",
+    "2,033.80",
+    "-1.03%"
+   ]
+  ],
+  "shock": [
+   [
+    "TECHM",
+    "958.45",
+    "2.6x avg vol",
+    "-0.48%"
+   ],
+   [
+    "INFY",
+    "1,228.90",
+    "2.1x avg vol",
+    "+0.57%"
+   ],
+   [
+    "BAJAJFINSV",
+    "1,834.30",
+    "1.9x avg vol",
+    "+1.95%"
+   ],
+   [
+    "HCLTECH",
+    "1,555.00",
+    "1.8x avg vol",
+    "+2.84%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "26,049 - 26,127",
+   "headline": "Positive start likely: Wall Street weak, Asia positive, rupee firmer",
+   "drivers": [
+    "GIFT Nifty 26,087.5 (+152 pts, +0.59% vs Nifty's last close).",
+    "US: S&P 500 -1.02%, Nasdaq -1.49%, Dow -0.67%.",
+    "Asia this morning: Nikkei +0.65%, Hang Seng +0.90%, Kospi +2.00%.",
+    "Currency, crude and volatility: Brent 90.04 (+0.17%); USD/INR 92.525 (-0.48%); India VIX 14.43 (-3.53%)."
+   ],
+   "next": "Wednesday, 09 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "26,087.5",
+    "pct": "+0.32%",
+    "premium": "+152 pts",
+    "vs": "+0.59%",
+    "asof": "08 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Wednesday, 09 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [
+    {
+     "sym": "STEELCITY",
+     "what": "Interim Dividend - Re 1 Per Share"
+    }
+   ],
+   "due": [
+    {
+     "t": "14:40",
+     "ccy": "EUR",
+     "title": "ECB President Lagarde Speaks",
+     "hi": false,
+     "fc": ""
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,883, a gap-down of 0.15% from the previous close of 25,921.",
+   "The index dipped to a low of 25,876 (-0.17%) around 9:15 AM and touched a high of 26,142 (+0.85%) around 11:30 AM.",
+   "It settled at 25,935 (+0.05%), near the bottom of the day's range, a session of two-way trade.",
+   "The final hour shed 38 points.",
+   "29 of the 50 Nifty stocks advanced and 20 declined; Bank Nifty lagged (-0.17%).",
+   "Latest institutional data (07 Dec): FII/FPI net +684 Cr, DII net +3345 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,222.54 (-1.02%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$90.04 (+0.17%); no sharp move so far, but it is a swing factor for inflation and the rupee.",
+   "Currency and yields to track: USD/INR 92.525 (-0.48%), US 10-year yield 5.00% (-0.36%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 26,087.5 (+0.59% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "INFY",
+    "1,228.90",
+    "5.0%",
+    "+0.57%"
+   ],
+   [
+    "HCLTECH",
+    "1,555.00",
+    "4.7%",
+    "+2.84%"
+   ],
+   [
+    "TECHM",
+    "958.45",
+    "3.8%",
+    "-0.48%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,080.50",
+    "3.8%",
+    "-0.68%"
+   ],
+   [
+    "TITAN",
+    "4,828.70",
+    "3.7%",
+    "+3.43%"
+   ],
+   [
+    "BAJAJFINSV",
+    "1,834.30",
+    "3.6%",
+    "+1.95%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "BAJAJFINSV",
+    "1,834.30",
+    "1.9x vol",
+    "+1.95%"
+   ],
+   [
+    "HCLTECH",
+    "1,555.00",
+    "1.8x vol",
+    "+2.84%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,575.00",
+    "1.8x vol",
+    "+2.95%"
+   ],
+   [
+    "TITAN",
+    "4,828.70",
+    "1.7x vol",
+    "+3.43%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "ADANIENT",
+    "2,566.80",
+    "1.6x vol",
+    "-1.80%"
+   ],
+   [
+    "NTPC",
+    "322.50",
+    "1.6x vol",
+    "-1.90%"
+   ]
+  ],
+  "asof": "04:07 PM IST"
+ },
+ "title": "Evening Breeze (08 Dec 2026)",
+ "headline": "Nifty ends little changed",
+ "mood": {
+  "key": "neutral",
+  "label": "Range-bound close",
+  "sub": "Nifty +0.05% in the session"
+ },
+ "mood_score": 0.07642604305386502,
+ "mood_pic": "bull_over_bear",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
