@@ -47,7 +47,7 @@ function cliSyms_(a) {
   var seen = {}, out = []; (a || []).forEach(function (x) { var u = String(x).toUpperCase(), bo = /\.BO$/.test(u); u = u.replace(/\.(NS|BO)$/, '').replace(/[^A-Z0-9&\-]/g, ''); if (u) { u = bo ? u + '.BO' : u; if (!seen[u]) { seen[u] = 1; out.push(u); } } });
   return out.slice(0, 60);
 }
-function cliPub_(c) { return { id: c.id, name: c.name, chat: c.chat, listId: c.listId, listName: c.listName, syms: c.syms, token: c.token, link: CL_PAGE + '?k=' + c.token, created: c.created, updated: c.updated }; }
+function cliPub_(c) { return { id: c.id, name: c.name, code: cliCode_(c), joined: c.joined || 0, chat: c.chat, listId: c.listId, listName: c.listName, syms: c.syms, token: c.token, link: CL_PAGE + '?k=' + c.token, created: c.created, updated: c.updated }; }
 function cliTx_(fn) { var lk = LockService.getScriptLock(); lk.waitLock(20000); try { return fn(); } finally { lk.releaseLock(); } }
 function cliRoute_(a, b) {
   if (a === 'cl_list') { var d = cliRead_(); return JSON.stringify({ ok: true, clients: Object.keys(d.clients).map(function (k) { return cliPub_(d.clients[k]); }), trash: Object.keys(d.trash).length }); }
@@ -58,6 +58,8 @@ function cliRoute_(a, b) {
     var bot = tgBotName_(); if (!bot) throw new Error('Telegram bot not reachable - check TG_TOKEN');
     return JSON.stringify({ ok: true, bot: bot, code: c.inv, link: 'https://t.me/' + bot + '?start=' + c.inv, linked: !!c.chat, name: c.name });
   });
+  if (a === 'cl_push') return clPush_(b);   // robot: Telegram report PDFs to one client's linked chat
+  if (a === 'cl_status') return cliStatus_();   // blackboard: who is connected, when, and the last push of each kind
   if (a === 'cl_send') { var d2 = cliRead_(), c2 = d2.clients[String(b.id)]; if (!c2) throw new Error('client not found'); if (!c2.chat) throw new Error('no Telegram chat id for this client'); var s = tgProps_(); var r = tgClientMsg_(s, c2, b.mode === 'closing'); return JSON.stringify(r); }
   return cliTx_(function () {
     var d = cliRead_(), now = Date.now(), c;
@@ -241,4 +243,34 @@ function tgClients_(s, today) { // once per day per client, weekdays 08:20-10:00
     if (r.ok || r.code === 403 || r.code === 400) { sent[id] = today; changed = true; } if (!r.ok) Logger.log('client ' + c.name + ' ' + r.msg);
   });
   if (changed) s.p.setProperty('TG_CL', JSON.stringify(sent));
+}
+
+/* cl_status - read-only list for the Schedules Blackboard (admin passcode): every client with connected yes/no, the date and time the chat was linked, and the last morning / closing / holdings push. Chat ids are never returned here. */
+function cliStatus_() {
+  var s = PropertiesService.getScriptProperties(), d = cliRead_(), mor = {}, clo = {}, hold = {}, tz = 'Asia/Kolkata';
+  try { mor = JSON.parse(s.getProperty('TG_CL') || '{}'); } catch (e) { }
+  try { clo = JSON.parse(s.getProperty('TG_CLE') || '{}'); } catch (e) { }
+  try { hold = JSON.parse(s.getProperty('CLP_LAST') || '{}'); } catch (e) { }
+  var rows = Object.keys(d.clients).map(function (k) {
+    var c = d.clients[k];
+    return { id: c.id, name: c.name, code: cliCode_(c), list: c.listName || '', stocks: (c.syms || []).length, linked: !!c.chat, invited: !!c.inv,
+      joined: c.joined ? Utilities.formatDate(new Date(c.joined), tz, "yyyy-MM-dd'T'HH:mm:ssXXX") : '', morning: mor[k] || '', closing: clo[k] || '', holdings: (c.chat && hold[c.chat]) ? hold[c.chat].t : '' };
+  });
+  return JSON.stringify({ ok: true, today: Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd'), rows: rows });
+}
+/* cl_push - the JCGG-Sync robot sends the daily holdings report to the chat id given in the call: b = {chat:'<telegram chat id>', caption, files:[{name, b64}]}.
+   Independent of the Client Reports watchlists (no client record is read or changed). The caption goes on the first file. Admin passcode required (routed via cl_). */
+function clPush_(b) {
+  var chat = String(b.chat || '').replace(/[^0-9\-]/g, ''); if (!chat) throw new Error('missing Telegram chat id');
+  var files = b.files || []; if (!files.length || files.length > 6) throw new Error('1 to 6 files expected');
+  var s = tgProps_(), sent = 0, msg = '';
+  files.forEach(function (f, i) {
+    var name = String(f.name || 'report.pdf').replace(/[^A-Za-z0-9 ._-]/g, '').slice(0, 80) || 'report.pdf';
+    var pl = { chat_id: chat, document: Utilities.newBlob(Utilities.base64Decode(String(f.b64 || '')), 'application/pdf', name) };
+    if (i === 0 && b.caption) { pl.caption = String(b.caption).slice(0, 1000); pl.parse_mode = 'HTML'; }
+    var r = UrlFetchApp.fetch('https://api.telegram.org/bot' + s.t + '/sendDocument', { method: 'post', payload: pl, muteHttpExceptions: true });
+    if (r.getResponseCode() === 200) sent++; else { var j = {}; try { j = JSON.parse(r.getContentText() || '{}'); } catch (e) { } msg = j.description || ('HTTP ' + r.getResponseCode()); }
+  });
+  if (sent === files.length) { try { var pr = PropertiesService.getScriptProperties(), m = JSON.parse(pr.getProperty('CLP_LAST') || '{}'); m[chat] = { t: Utilities.formatDate(new Date(), 'Asia/Kolkata', "yyyy-MM-dd'T'HH:mm:ssXXX"), n: sent }; pr.setProperty('CLP_LAST', JSON.stringify(m)); } catch (e) { } }   // last holdings push per chat, shown on the blackboard
+  return JSON.stringify({ ok: sent === files.length, sent: sent, of: files.length, msg: msg || 'sent' });
 }
