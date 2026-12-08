@@ -981,7 +981,7 @@ function tgPostReports() {
     } catch (e) { Logger.log(id + ' ' + e); }
   });
   s.p.setProperty('TG_SENT', JSON.stringify(sent)); s.p.setProperty('TG_DAY', JSON.stringify(dayP));
-  try { tgAutoLink_(s); } catch (e) { Logger.log('autolink ' + e); }
+  try { tgLinkGate_(s, min0, today); } catch (e) { Logger.log('autolink ' + e); }
   try { tgLive_(s); } catch (e) { Logger.log('live ' + e); }
   return n;
 }
@@ -1183,6 +1183,7 @@ function cliRoute_(a, b) {
     return JSON.stringify({ ok: true, bot: bot, code: c.inv, link: 'https://t.me/' + bot + '?start=' + c.inv, linked: !!c.chat, name: c.name });
   });
   if (a === 'cl_push') return clPush_(b);   // robot: Telegram report PDFs to one client's linked chat
+  if (a === 'cl_check') return cliCheck_();   // blackboard: look for Start from the clients whose invite is waiting (only those)
   if (a === 'cl_status') return cliStatus_();   // blackboard: who is connected, when, and the last push of each kind
   if (a === 'cl_send') { var d2 = cliRead_(), c2 = d2.clients[String(b.id)]; if (!c2) throw new Error('client not found'); if (!c2.chat) throw new Error('no Telegram chat id for this client'); var s = tgProps_(); var r = tgClientMsg_(s, c2, b.mode === 'closing'); return JSON.stringify(r); }
   return cliTx_(function () {
@@ -1250,6 +1251,20 @@ function tgBotName_() {
 }
 /* every 5 minutes: a client who opened the invite link and pressed Start sends "/start <code>" - store that chat id on the client, welcome them and send today's dashboard.
    Updates are read from the last processed id onward (Telegram then drops older ones), and every private chat seen is remembered (TG_SEEN) for "Find Telegram users". */
+function cliPending_() { var d = cliRead_(), n = 0; Object.keys(d.clients).forEach(function (k) { var c = d.clients[k]; if (c.inv && !c.chat) n++; }); return n; }
+/* RULE: Telegram connections are NOT polled all day. They are looked up (a) once a day, automatically, at or after 08:45 IST, and (b) on request (Schedules Blackboard > Check Connections, action cl_check).
+   Both only when at least one client has an invite sent and no chat linked yet - and only those invites can link. */
+function tgLinkGate_(s, min0, today) {
+  if (min0 < 525 || s.p.getProperty('TG_LNK_D') === today) return;
+  s.p.setProperty('TG_LNK_D', today);
+  if (cliPending_()) tgAutoLink_(s);
+}
+function cliCheck_() {
+  var s = tgProps_(), n = cliPending_();
+  if (!n) return JSON.stringify({ ok: true, pending: 0, msg: 'No invite is waiting - nothing to check.' });
+  tgAutoLink_(s);
+  return JSON.stringify({ ok: true, pending: n, left: cliPending_(), msg: 'Checked the ' + n + ' client(s) whose invite is waiting.' });
+}
 function tgAutoLink_(s) {
   var last = parseInt(s.p.getProperty('TG_UPD') || '0', 10);
   var r = UrlFetchApp.fetch('https://api.telegram.org/bot' + s.t + '/getUpdates?timeout=0&limit=100' + (last ? '&offset=' + (last + 1) : '') + '&allowed_updates=' + encodeURIComponent('["message"]'), { muteHttpExceptions: true });
