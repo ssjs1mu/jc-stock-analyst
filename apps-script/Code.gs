@@ -1385,7 +1385,13 @@ function cliStatus_() {
 /* cl_push - the JCGG-Sync robot sends the daily holdings report to the chat id given in the call: b = {chat:'<telegram chat id>', caption, files:[{name, b64}]}.
    Independent of the Client Reports watchlists (no client record is read or changed). The caption goes on the first file. Admin passcode required (routed via cl_). */
 function clPush_(b) {
-  var chat = String(b.chat || '').replace(/[^0-9\-]/g, ''); if (!chat) throw new Error('missing Telegram chat id');
+  var chat = String(b.chat || '').replace(/[^0-9\-]/g, '');
+  if (!chat && b.client) {   // resolve the chat from the client's own record (pf_<CODE> watchlist) once the client has linked Telegram
+    var cd = cliRead_(), ck = Object.keys(cd.clients).filter(function (k) { return cliCode_(cd.clients[k]).toUpperCase() === String(b.client).toUpperCase() && cd.clients[k].chat; })[0];
+    if (!ck) return JSON.stringify({ ok: false, sent: 0, of: (b.files || []).length, msg: 'client ' + b.client + ' has not linked Telegram yet' });
+    chat = String(cd.clients[ck].chat).replace(/[^0-9\-]/g, '');
+  }
+  if (!chat) throw new Error('missing Telegram chat id');
   var files = b.files || []; if (!files.length || files.length > 6) throw new Error('1 to 6 files expected');
   var s = tgProps_(), sent = 0, msg = '';
   files.forEach(function (f, i) {
