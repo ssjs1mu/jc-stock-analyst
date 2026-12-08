@@ -1,0 +1,284 @@
+{
+ "report_subtitle": "Joshi's Corner",
+ "report_date": "08 Dec 2026",
+ "report_time": "08:13 IST",
+ "generated_line": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk.",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,976 - 26,053"
+ },
+ "report_title": "JCGG - Morning Updates (Detailed)",
+ "sections": [
+  {
+   "heading": "Opening Outlook",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Positive start likely: Wall Street weak, Asia mixed, rupee firmer. Expected Nifty opening zone: 25,976 - 26,053 (indicative)."
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "GIFT Nifty 26,014.0 (+93 pts, +0.36% vs Nifty's last close).",
+      "US: S&P 500 -1.02%, Nasdaq -1.49%, Dow -0.67%.",
+      "Asia this morning: Nikkei -0.51%, Hang Seng +0.52%, Kospi +0.40%.",
+      "Currency, crude and volatility: Brent 89.51 (-0.42%); USD/INR 92.715 (-0.28%); India VIX 14.96 (-0.66%)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Carry-over from yesterday: Nifty's +0.87% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour."
+    },
+    {
+     "type": "note",
+     "text": "Opening call anchored on GIFT Nifty. Indicative only; the actual opening can differ with domestic news."
+    }
+   ],
+   "style": "framed"
+  },
+  {
+   "heading": "Events Today",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Nifty weekly expiry today (Tue 08 Dec 2026).",
+      "Results today (1 companies): CRYSTALCP."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Stocks to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Stock",
+      "Trigger",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "HCLTECH",
+       "In the news",
+       "Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected re"
+      ],
+      [
+       "GRASIM",
+       "In the news",
+       "Max Healthcare, Apollo Hospital, Grasim Inds, HDFC Life top gainers and losers on Nifty an"
+      ],
+      [
+       "BOSCHLTD",
+       "Setup: BUY (A+)",
+       "Entry 54,127.6, stop 53,626.2, target 54,880.0"
+      ],
+      [
+       "AUROPHARMA",
+       "Setup: BUY (A+)",
+       "Entry 1,903.9, stop 1,886.6, target 1,949.5"
+      ],
+      [
+       "GROWW",
+       "Setup: BUY (A+)",
+       "Entry 242.6, stop 238.3, target 249.1"
+      ],
+      [
+       "GESHIP",
+       "Setup: BUY (A+)",
+       "Entry 1,695.1, stop 1,670.7, target 1,734.6"
+      ],
+      [
+       "DRREDDY",
+       "Volume surge (last session)",
+       "3.0x average volume, +3.86%"
+      ],
+      [
+       "TECHM",
+       "Volume surge (last session)",
+       "2.5x average volume, +5.38%"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.16,
+      0.26,
+      0.58
+     ],
+     "align": [
+      "left",
+      "left",
+      "left"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Headlines to Track",
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Sensex Today in India, 8 December 2026: BSE Sensex Rises 681 Points, Nifty Crosses 25,900",
+      "Stock to watch: Fortis, BEML, AU SFB, Godrej Properties, LG Electronics",
+      "Stock Market Today 8 December 2026: Sensex, Nifty Outlook, Top Gainers and Key Levels",
+      "Wall Street extends the trading day, faces test of overnight liquidity"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Overnight & Asian Cues",
+   "blocks": [
+    {
+     "type": "pair",
+     "left": {
+      "type": "table",
+      "headers": [
+       "Equities",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Dow Jones",
+        "50,420.61",
+        "-0.67%"
+       ],
+       [
+        "S&P 500",
+        "7,222.54",
+        "-1.02%"
+       ],
+       [
+        "Nasdaq Composite",
+        "23,826.04",
+        "-1.49%"
+       ],
+       [
+        "FTSE 100",
+        "10,976.90",
+        "+0.01%"
+       ],
+       [
+        "DAX",
+        "25,799.36",
+        "-0.45%"
+       ],
+       [
+        "Nikkei 225",
+        "59,317.52",
+        "-0.51%"
+       ],
+       [
+        "Hang Seng",
+        "22,468.89",
+        "+0.52%"
+       ],
+       [
+        "Shanghai Composite",
+        "3,601.89",
+        "+0.04%"
+       ],
+       [
+        "Kospi",
+        "5,244.76",
+        "+0.40%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     },
+     "right": {
+      "type": "table",
+      "headers": [
+       "Crude, FX, bonds",
+       "Level",
+       "% Chg"
+      ],
+      "rows": [
+       [
+        "Brent crude (US$/bbl)",
+        "89.51",
+        "-0.42%"
+       ],
+       [
+        "WTI crude (US$/bbl)",
+        "81.14",
+        "-0.55%"
+       ],
+       [
+        "Gold (US$/oz, Comex)",
+        "3,811.10",
+        "+0.69%"
+       ],
+       [
+        "USD/INR",
+        "92.71",
+        "-0.28%"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.72",
+        "+0.08%"
+       ],
+       [
+        "US 10-yr yield (%)",
+        "5.00",
+        "-0.36%"
+       ]
+      ],
+      "trend": false,
+      "col_widths": [
+       0.46,
+       0.27,
+       0.27
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Key Levels for Today",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Index",
+      "Support",
+      "Resistance"
+     ],
+     "rows": [
+      [
+       "Nifty 50 (1st)",
+       "25,921",
+       "26,084"
+      ],
+      [
+       "Nifty 50 (2nd)",
+       "25,840",
+       "26,247"
+      ]
+     ],
+     "trend": false,
+     "col_widths": [
+      0.4,
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Levels are classic pivot points computed from the last session's high, low and close, not a recommendation. Because GIFT Nifty points to an open (25,976 - 26,053) outside yesterday's pivot band, support and resistance are the nearest levels below and above that zone."
+    }
+   ]
+  }
+ ]
+}
