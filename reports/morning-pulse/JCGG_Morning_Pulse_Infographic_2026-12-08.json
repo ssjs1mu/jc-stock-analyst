@@ -1,0 +1,1518 @@
+{
+ "book": {
+  "flows": {
+   "date": "07 Dec",
+   "fii": 683.64,
+   "dii": 3344.6
+  },
+  "pcr": {
+   "pcr": 1.2814969134889116,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "08 Dec 2026",
+  "date_iso": "2026-12-08",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 25,976 - 26,053"
+  },
+  "label": "Positive start likely",
+  "zone": "25,976 - 26,053",
+  "headline": "Positive start likely - Nifty zone 25,976 - 26,053",
+  "open_text": "Wall Street weak, Asia mixed, rupee firmer. Carry-over: Nifty's +0.87% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's +0.87% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   25255.05078125,
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875
+  ],
+  "proj": 26014.5,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,921.20",
+    "pct": "+0.87%",
+    "pts": "+222.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "84,478.13",
+    "pct": "+0.81%",
+    "pts": "+681.20"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,265.60",
+    "pct": "+0.23%",
+    "pts": "+146.85"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,236.90",
+    "pct": "+0.71%",
+    "pts": "+170.65"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,840 - 25,921",
+    "r": "26,084 - 26,247",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 26,084 / R3 26,247; a slide below 25,921 exposes 25,840. (R1 inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "64,080 - 64,277",
+    "r": "64,659 - 65,041",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 64,659 / R3 65,041; a slide below 64,277 exposes 64,080. (R1 inside the open zone.) Estimated from the Nifty gap.",
+    "flag": "Re-anchored to GIFT open zone"
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,420.61",
+    "pct": "-0.67%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,222.54",
+    "pct": "-1.02%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "23,826.04",
+    "pct": "-1.49%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,976.90",
+    "pct": "+0.01%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,799.36",
+    "pct": "-0.45%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "59,320.34",
+    "pct": "-0.51%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,467.52",
+    "pct": "+0.52%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,601.90",
+    "pct": "+0.04%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,243.26",
+    "pct": "+0.37%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "89.51",
+    "pct": "-0.42%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "81.14",
+    "pct": "-0.55%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,811.10",
+    "pct": "+0.69%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.715",
+    "pct": "-0.28%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.72",
+    "pct": "+0.08%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.00",
+    "pct": "-0.36%"
+   }
+  ],
+  "vix": {
+   "level": "14.96",
+   "pct": "-0.66%",
+   "gauge": 0.7519999980926514,
+   "text": "India VIX 14.96 (-0.66%); USD/INR 92.71 (-0.28%); US 10-yr yield 5.00 (-0.36%). India VIX eased 0.7% - volatility expectations cooling."
+  },
+  "events": [
+   "Nifty weekly expiry today (Tue 08 Dec 2026).",
+   "Results today (1 companies): CRYSTALCP."
+  ],
+  "watch": [
+   [
+    "HCLTECH",
+    "In the news",
+    "Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected re"
+   ],
+   [
+    "GRASIM",
+    "In the news",
+    "Max Healthcare, Apollo Hospital, Grasim Inds, HDFC Life top gainers and losers on Nifty an"
+   ],
+   [
+    "BOSCHLTD",
+    "Setup: BUY (A+)",
+    "Entry 54,127.6, stop 53,626.2, target 54,880.0"
+   ],
+   [
+    "AUROPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 1,903.9, stop 1,886.6, target 1,949.5"
+   ],
+   [
+    "GROWW",
+    "Setup: BUY (A+)",
+    "Entry 242.6, stop 238.3, target 249.1"
+   ],
+   [
+    "GESHIP",
+    "Setup: BUY (A+)",
+    "Entry 1,695.1, stop 1,670.7, target 1,734.6"
+   ],
+   [
+    "DRREDDY",
+    "Volume surge (last session)",
+    "3.0x average volume, +3.86%"
+   ],
+   [
+    "TECHM",
+    "Volume surge (last session)",
+    "2.5x average volume, +5.38%"
+   ]
+  ],
+  "headlines": [
+   "Sensex Today in India, 8 December 2026: BSE Sensex Rises 681 Points, Nifty Crosses 25,900",
+   "Stock to watch: Fortis, BEML, AU SFB, Godrej Properties, LG Electronics",
+   "Stock Market Today 8 December 2026: Sensex, Nifty Outlook, Top Gainers and Key Levels",
+   "Wall Street extends the trading day, faces test of overnight liquidity",
+   "Strong start ahead for Indian stocks? GIFT NIFTY futures signal gap-up open on Dec 8; key things to track today",
+   "Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected returns, stop loss, target price",
+   "Sensex Today: Market Rallies 681 Points, Nifty Closes Above 25,900; IT Stocks Lead Gains",
+   "LIVE: GIFT Nifty signals quiet start; Crude below $90/bbl but Nikkei, Kospi down 1%"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "BOSCHLTD",
+     "side": "BUY",
+     "entry": "54,127.60",
+     "sl": "53,626.21",
+     "t1": "54,880.00",
+     "t2": "55,632.09",
+     "rr": "1.5",
+     "risk": "501.39",
+     "riskpct": "0.93%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "side": "BUY",
+     "entry": "1,903.90",
+     "sl": "1,886.55",
+     "t1": "1,949.53",
+     "t2": "1,975.56",
+     "rr": "2.6",
+     "risk": "17.35",
+     "riskpct": "0.91%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "GROWW",
+     "side": "BUY",
+     "entry": "242.61",
+     "sl": "238.30",
+     "t1": "249.14",
+     "t2": "253.80",
+     "rr": "1.5",
+     "risk": "4.31",
+     "riskpct": "1.78%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "GESHIP",
+     "side": "BUY",
+     "entry": "1,695.06",
+     "sl": "1,670.68",
+     "t1": "1,734.57",
+     "t2": "1,775.63",
+     "rr": "1.6",
+     "risk": "24.38",
+     "riskpct": "1.44%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 27: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "MCX",
+     "side": "BUY",
+     "entry": "4,124.19",
+     "sl": "4,068.31",
+     "t1": "4,217.40",
+     "t2": "4,301.22",
+     "rr": "1.7",
+     "risk": "55.88",
+     "riskpct": "1.35%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 36: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [],
+   "watch_buy": [
+    {
+     "sym": "BANKINDIA",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.16 < 1.5)"
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.49 < 1.5)"
+    },
+    {
+     "sym": "ANURAS",
+     "conv": 49,
+     "S": 10.5,
+     "why": "RSI stretched"
+    },
+    {
+     "sym": "HINDUNILVR",
+     "conv": 49,
+     "S": 10,
+     "why": "first target too close for the risk (R:R 1.26 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "26,014.0",
+   "pct": "+0.04%",
+   "premium": "+93 pts",
+   "vs": "+0.36%",
+   "asof": "08 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "TECHM",
+    "963.05",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "+5.09%"
+   ],
+   [
+    "TCS",
+    "2,664.60",
+    "+4.66%"
+   ],
+   [
+    "INFY",
+    "1,221.90",
+    "+4.32%"
+   ],
+   [
+    "DRREDDY",
+    "1,437.00",
+    "+3.86%"
+   ]
+  ],
+  "losers": [
+   [
+    "ULTRACEMCO",
+    "11,869.00",
+    "-2.90%"
+   ],
+   [
+    "KOTAKBANK",
+    "522.40",
+    "-1.42%"
+   ],
+   [
+    "TRENT",
+    "3,321.10",
+    "-0.99%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,553.00",
+    "-0.90%"
+   ],
+   [
+    "EICHERMOT",
+    "8,100.00",
+    "-0.88%"
+   ]
+  ],
+  "shock": [
+   [
+    "DRREDDY",
+    "1,437.00",
+    "3.0x avg vol",
+    "+3.86%"
+   ],
+   [
+    "TECHM",
+    "963.05",
+    "2.5x avg vol",
+    "+5.38%"
+   ],
+   [
+    "HCLTECH",
+    "1,512.00",
+    "2.0x avg vol",
+    "+5.09%"
+   ],
+   [
+    "WIPRO",
+    "200.90",
+    "1.8x avg vol",
+    "+2.77%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,596",
+     "25,758",
+     "25,840",
+     "26,003",
+     "26,084"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,502",
+     "63,884",
+     "64,080",
+     "64,462",
+     "64,659"
+    ]
+   }
+  ],
+  "est": 0.36,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "AUBANK",
+     "name": "AU Small Finance Bank Limited",
+     "headline": "AU Small Finance Bank Launches QIP To Raise Up To Rs 6,000 Crore: Sources",
+     "brief": "The inidicative price of the QIP is expected to at Rs 950, reflecting a discount of 2.24%.",
+     "source": "NDTV Profit",
+     "time": "07 Dec 23:28",
+     "tag": "FUNDS",
+     "tone": "dn",
+     "score": 125.1,
+     "also": [
+      "Mint"
+     ],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/au-small-finance-bank-launches-qip-to-raise-up-to-rs-6-000-crore-sources-12430088#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": -0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.37,
+      "n": 1078,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 48,
+      "rsi_up": true,
+      "vm": 0.8356392681918346,
+      "dp": 37.323262093627726,
+      "pct": 0.4171011470281543,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "JSWSTEEL",
+     "name": "JSW Steel Limited",
+     "headline": "Supreme Court agrees to hear JSW Steel\u2019s plea over iron ore valuation",
+     "brief": "JSW Steel has sought relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in the state",
+     "source": "Mint",
+     "time": "07 Dec 15:49",
+     "tag": "REGULATOR",
+     "tone": "up",
+     "score": 123.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.5,
+      "ctx": 1.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 0.3378885007748599,
+      "dp": 54.29883330522637,
+      "pct": -1.1150724417810853,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "ADANIENT",
+     "name": "Adani Enterprises Limited",
+     "headline": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
+     "brief": "Adani Enterprises is set to open its fourth public issue of non-convertible debentures on December 9. The company aims to raise \u20b91,000 crore with effective annual yields up to 9.25%.",
+     "source": "Economic Times",
+     "time": "08 Dec 07:40",
+     "tag": "FUNDS",
+     "tone": "",
+     "score": 121.7,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 42,
+      "rsi_up": true,
+      "vm": 0.9632387893824294,
+      "dp": 25.55898132564378,
+      "pct": 0.4575163398692845,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "FORTIS",
+     "name": "Fortis Healthcare Limited",
+     "headline": "Fortis Healthcare: Acquisition (including agreement to acquire)",
+     "brief": "FORTIS HEALTHCARE LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)",
+     "source": "NSE filing",
+     "time": "08 Dec 01:02",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 121.3,
+     "also": [],
+     "n": 2,
+     "link": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2587_WebXMLFile_20261208_010257374.xml",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.3,
+      "n": 208,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 62,
+      "rsi_up": false,
+      "vm": 1.0269822183767532,
+      "dp": 33.481319765747934,
+      "pct": -1.403609281008307,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "BHARATFORG",
+     "name": "Bharat Forge Limited",
+     "headline": "Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets; to boost IAF\u2019s AMCA programme | Details",
+     "brief": "The Bharat Forge-led consortium has won the \u20b915,000-crore bid to develop India's fifth-generation fighter jet under the AMCA programme.",
+     "source": "Mint",
+     "time": "08 Dec 07:05",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 116.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.52,
+      "n": 513,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 0.6595591343074291,
+      "dp": 52.74323358217428,
+      "pct": -1.4207650273224044,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "CENTUM",
+     "name": "Centum Electronics Limited",
+     "headline": "Centum Electronics forms defence JV with Israel's Rafael",
+     "brief": "Rafael will own 70% of the joint venture company\u2019s equity, with Centum \u200cholding the remaining 30%",
+     "source": "BusinessLine",
+     "time": "07 Dec 21:17",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 94.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/centum-electronics-forms-defence-jv-with-israels-rafael/article71788041.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 51,
+      "rsi_up": false,
+      "vm": 0.47701525622384805,
+      "dp": 34.63136873920553,
+      "pct": -1.8251771219443573,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "APLAPOLLO",
+     "name": "APL Apollo Tubes Limited",
+     "headline": "APL Apollo eyes 15.5 mt capacity with just \u20b91,500 cr investment",
+     "brief": "Securing upstream steel supplies was a key strategic reason for bringing Tata Steel into the partnership, says Anubhav Gupta, Chief Strategy Officer",
+     "source": "BusinessLine",
+     "time": "07 Dec 18:12",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 69.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/apl-apollo-eyes-155-mt-capacity-with-just-1500-cr-investment/article71786563.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.36,
+      "n": 1364,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 29,
+      "rsi_up": true,
+      "vm": 0.5231649134736486,
+      "dp": 44.667360641470424,
+      "pct": 0.8063492063492093,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "GODREJPROP",
+     "name": "Godrej Properties Limited",
+     "headline": "Godrej Properties: Press Release",
+     "brief": "Godrej Properties Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Press Release\".",
+     "source": "NSE filing",
+     "time": "08 Dec 05:54",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.0,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/GODREJPROP_08122026055433_SEIntimation081226.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 49,
+      "rsi_up": false,
+      "vm": 1.217791587180224,
+      "dp": 26.871237996048457,
+      "pct": -1.6061226689662704,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "NMDC",
+     "name": "NMDC Limited",
+     "headline": "NMDC: General Updates",
+     "brief": "NMDC Limited has informed the Exchange about General Updates",
+     "source": "NSE filing",
+     "time": "08 Dec 00:35",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.0,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/NMDC_08122026003519_NMDCIronoreprices08122026.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 40,
+      "rsi_up": false,
+      "vm": 0.48507481144902753,
+      "dp": 43.99481058590943,
+      "pct": -0.797165633303797,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "BAJFINANCE",
+     "name": "Bajaj Finance Limited",
+     "headline": "Bajaj Finance raises FY27 growth outlook, targets \u20b916 trillion AUM by FY31",
+     "brief": "The lender expects net profit to rise over 30% this fiscal, but warns of a sharper squeeze on margins",
+     "source": "Mint",
+     "time": "07 Dec 21:59",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 41.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.32,
+      "n": 546,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 49,
+      "rsi_up": false,
+      "vm": 1.091531792249518,
+      "dp": 60.89737754626151,
+      "pct": -2.8045092108880865,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today: Check 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru on December 8",
+     "brief": "After a 3.7% weekly gain, bullion prices faced profit booking ahead of the Federal Reserve's policy decision and US inflation data. Check today's city-wise gold and silver rates.",
+     "source": "NDTV Profit",
+     "time": "08 Dec 07:26",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 40.6,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-on-december-8-12431955#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.0,
+      "ctx": 1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.46,
+      "n": 1738,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 32,
+      "rsi_up": true,
+      "vm": 0.3317150806682979,
+      "dp": 27.510178780236966,
+      "pct": 0.19532775998124852,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Maruti Suzuki\u2019s five cars are among India\u2019s top 5 best-selling vehicles in November",
+     "brief": "The company\u2019s only sedan, Dzire has become the country\u2019s top selling PV with around 20,900 units in November, followed by compact cars Swift and WagonR and then Ertiga and Brezza",
+     "source": "BusinessLine",
+     "time": "07 Dec 22:06",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 40.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/maruti-suzukis-five-cars-are-among-indias-top-5-best-selling-vehicles-in-november/article71783359.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.7,
+      "n": 1400,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 0.44618573655438865,
+      "dp": 43.119709794437725,
+      "pct": -0.5077262693156733,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "TECHM",
+     "name": "Tech Mahindra Limited",
+     "headline": "Tech Mahindra rewrites jobs, rewards as AI transforms work",
+     "brief": "Tech Mahindra expects to create new roles based on employees' AI skills, offer bonuses tied to AI outcomes, and eliminate non-billable customer support jobs",
+     "source": "Mint",
+     "time": "07 Dec 21:35",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 39.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/tech-mahindra-rewrites-jobs-rewards-as-ai-transforms-work-11796652979511.html",
+     "trend": null
+    },
+    {
+     "sym": "FEDERALBNK",
+     "name": "The Federal Bank  Limited",
+     "headline": "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
+     "brief": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve\u2019s final policy meeting of the year.",
+     "source": "Mint",
+     "time": "08 Dec 05:37",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path-11796688442235.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 0.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.32,
+      "n": 434,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 7636,
+      "t_avg": -0.02,
+      "edge": -0.0,
+      "rsi": 51,
+      "rsi_up": true,
+      "vm": 1.4704364889964858,
+      "dp": 52.9741027449018,
+      "pct": 1.9770773638968415,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "LICI",
+     "name": "Life Insurance Corporation Of India",
+     "headline": "GIC, Khazanah, LIC among investors looking at Oyo's \u20b91,000 crore anchor book",
+     "brief": "The anchor book typically accounts for about 30% of the total net issue, meaning Oravel's anchor book could be worth about \u20b91,000 crore.",
+     "source": "Mint",
+     "time": "07 Dec 17:19",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/ipo/gic-khazanah-lic-investors-oyo-1-000-crore-anchor-book-11796640754624.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.7,
+      "n": 1400,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 52,
+      "rsi_up": true,
+      "vm": 0.21219381418758076,
+      "dp": 53.34353352790426,
+      "pct": 0.24752475247524752,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "ASHOKLEY",
+     "name": "Ashok Leyland Limited",
+     "headline": "Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January 2027: Here\u2019s how much you will pay",
+     "brief": "Ashok Leyland's price hike of up to 2.5% from January 2027 could make select light commercial vehicles costlier by around \u20b920,000 and heavy-duty trucks by over \u20b91 lakh.",
+     "source": "Mint",
+     "time": "07 Dec 16:34",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/ashok-leyland-to-hike-commercial-vehicle-prices-by-up-to-2-5-from-january-2027-here-s-how-much-you-will-pay-11796638658469.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.7,
+      "n": 765,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 39,
+      "rsi_up": false,
+      "vm": 0.7109847558249642,
+      "dp": 43.96995094622866,
+      "pct": -1.230625956229643,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "NAUKRI",
+     "name": "Info Edge (India) Limited",
+     "headline": "Samay Raina joins Z47, Lightspeed and Info Edge Ventures to back Trackk: Gen Z-focused investing platform raises \u20b974Cr",
+     "brief": "The funding round saw participation from comedian Samay Raina, Scapia founder Anil Goteti, and other founders and senior executives from the consumer fintech and financial services sectors.",
+     "source": "Mint",
+     "time": "07 Dec 17:37",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/samay-raina-joins-z47-lightspeed-and-info-edge-ventures-to-back-trackk-gen-z-focused-investing-platform-raises-rs-74cr-11796643163544.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.77,
+      "n": 782,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 52,
+      "rsi_up": true,
+      "vm": 0.7837131147390898,
+      "dp": 49.61858408301411,
+      "pct": 1.9591285255868978,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "UNITDSPR",
+     "name": "United Spirits Limited",
+     "headline": "United Spirits names Kaleeswaran Arunachalam as CFO; Pradeep Jain moves to global Diageo role",
+     "brief": "Jain will cease to be CFO and a key managerial personnel of the company at the close of business on January 31, 2027",
+     "source": "BusinessLine",
+     "time": "07 Dec 20:35",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/united-spirits-names-kaleeswaran-arunachalam-as-cfo-pradeep-jain-moves-to-global-diageo-role/article71787938.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.77,
+      "n": 782,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 1.0268590417415482,
+      "dp": 57.49444409588186,
+      "pct": 1.2413793103448276,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "LGEINDIA",
+     "name": "LG Electronics India Limited",
+     "headline": "LG Electronics India enters vehicle Solutions Business",
+     "brief": "The company said it will invest in the business in phases as it grows to set up a dedicated VS manufacturing facility at its Sri City plant in Andhra Pradesh",
+     "source": "BusinessLine",
+     "time": "07 Dec 21:58",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 35.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/lg-electronics-india-enters-vehicle-solutions-business/article71788364.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.7,
+      "n": 1400,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 53,
+      "rsi_up": true,
+      "vm": 0.20612049978200878,
+      "dp": 53.01316126097956,
+      "pct": 0.03418413855970311,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    },
+    {
+     "sym": "PHOENIXLTD",
+     "name": "The Phoenix Mills Limited",
+     "headline": "Broker\u2019s Call: Phoenix Mills (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "07 Dec 18:22",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 33.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-phoenix-mills-buy/article71786750.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": 1.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.7,
+      "n": 1400,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20882,
+      "t_avg": -0.17,
+      "edge": -2.1,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 0.5094724671508533,
+      "dp": 62.51119595154392,
+      "pct": 0.5803571428571429,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-04"
+     }
+    }
+   ],
+   "since_txt": "Mon 07 Dec, 15:30",
+   "matched": 20,
+   "model": {
+    "test_from": "2026-06-19",
+    "test_base_up": 46,
+    "test_n": 56043,
+    "asof": "2026-12-04",
+    "from": "2025-12-26",
+    "sessions": 232,
+    "cases": 89659,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": false,
+    "breadth": 48.418972332015805
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (08 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 25,976 - 26,053",
+ "bias_text": "GIFT Nifty 26,014.0 (+93 pts, +0.36% vs Nifty's last close). US: S&P 500 -1.02%, Nasdaq -1.49%, Dow -0.67%. Carry-over: Nifty's +0.87% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia mixed, rupee firmer. Carry-over: Nifty's +0.87% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 26014.5,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,976 - 26,053"
+ },
+ "mood_score": 0.36,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25255.05078125,
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7519999980926514,
+  "headline": "India VIX 14.96 (-0.66%)",
+  "text": "India VIX 14.96 (-0.66%); USD/INR 92.71 (-0.28%); US 10-yr yield 5.00 (-0.36%). India VIX eased 0.7% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,921.20",
+   "pct": "+0.87%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "89.51",
+   "pct": "-0.42%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,811.10",
+   "pct": "+0.69%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.96",
+   "pct": "-0.66%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.715",
+   "pct": "-0.28%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.00",
+   "pct": "-0.36%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,420.61",
+   "pct": "-0.67%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,222.54",
+   "pct": "-1.02%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "23,826.04",
+   "pct": "-1.49%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,976.90",
+   "pct": "+0.01%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,799.36",
+   "pct": "-0.45%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "59,320.34",
+   "pct": "-0.51%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,467.52",
+   "pct": "+0.52%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,601.90",
+   "pct": "+0.04%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,243.26",
+   "pct": "+0.37%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 59,320.34 (-0.51%), Hang Seng 22,467.52 (+0.52%), Shanghai 3,601.90 (+0.04%), Kospi 5,243.26 (+0.37%). Wall Street: Dow 50,420.61 (-0.67%), S&P 500 7,222.54 (-1.02%), Nasdaq 23,826.04 (-1.49%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,840 - 25,921",
+   "r": "26,084 - 26,247",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 26,084 / R3 26,247; a slide below 25,921 exposes 25,840. (R1 inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "64,080 - 64,277",
+   "r": "64,659 - 65,041",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 64,659 / R3 65,041; a slide below 64,277 exposes 64,080. (R1 inside the open zone.) Estimated from the Nifty gap.",
+   "flag": "Re-anchored to GIFT open zone"
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Nifty weekly expiry today (Tue 08 Dec 2026). Results today (1 companies): CRYSTALCP."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "HCLTECH (In the news); GRASIM (In the news); BOSCHLTD (Setup: BUY (A+)); AUROPHARMA (Setup: BUY (A+)); GROWW (Setup: BUY (A+)); GESHIP (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Sensex Today in India, 8 December 2026: BSE Sensex Rises 681 Points, Nifty Cross | Stock to watch: Fortis, BEML, AU SFB, Godrej Properties, LG Electronics"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "TECHM",
+    "pct": "+5.38%"
+   },
+   {
+    "sym": "HCLTECH",
+    "pct": "+5.09%"
+   },
+   {
+    "sym": "TCS",
+    "pct": "+4.66%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "ULTRACEMCO",
+    "pct": "-2.90%"
+   },
+   {
+    "sym": "KOTAKBANK",
+    "pct": "-1.42%"
+   },
+   {
+    "sym": "TRENT",
+    "pct": "-0.99%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
