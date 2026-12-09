@@ -1,0 +1,1163 @@
+{
+ "book": {
+  "flows": {
+   "date": "07 Dec",
+   "fii": 683.64,
+   "dii": 3344.6
+  },
+  "pcr": {
+   "pcr": 0.9046266052172355,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "09 Dec 2026",
+  "date_iso": "2026-12-09",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 26,039 - 26,117"
+  },
+  "label": "Positive start likely",
+  "zone": "26,039 - 26,117",
+  "headline": "Positive start likely - Nifty zone 26,039 - 26,117",
+  "open_text": "Wall Street firm, Asia negative, rupee firmer. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25299.349609375,
+   25144.30078125,
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375
+  ],
+  "proj": 26078.0,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,935.35",
+    "pct": "+0.05%",
+    "pts": "+14.15"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "84,406.94",
+    "pct": "-0.08%",
+    "pts": "-71.20"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,155.65",
+    "pct": "-0.17%",
+    "pts": "-109.95"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,287.60",
+    "pct": "+0.21%",
+    "pts": "+50.70"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,874 - 25,984",
+    "r": "26,142 - 26,252",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 26,142 / R2 26,252; a slide below 25,984 exposes 25,874. (R1 inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "64,098 - 64,321",
+    "r": "64,709 - 64,932",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 64,709 / R2 64,932; a slide below 64,321 exposes 64,098. (R1 inside the open zone.) Estimated from the Nifty gap.",
+    "flag": "Re-anchored to GIFT open zone"
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,738.80",
+    "pct": "+0.63%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,257.08",
+    "pct": "+0.48%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,026.11",
+    "pct": "+0.84%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,951.70",
+    "pct": "-0.23%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,758.99",
+    "pct": "-0.16%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "59,515.09",
+    "pct": "-0.83%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,429.33",
+    "pct": "-0.55%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,631.62",
+    "pct": "-0.22%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,277.10",
+    "pct": "-0.96%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.86",
+    "pct": "+0.12%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "82.40",
+    "pct": "+0.13%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,772.90",
+    "pct": "-0.64%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.525",
+    "pct": "-0.22%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.74",
+    "pct": "-0.00%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.00",
+    "pct": "+0.00%"
+   }
+  ],
+  "vix": {
+   "level": "14.43",
+   "pct": "-3.54%",
+   "gauge": 0.778499984741211,
+   "text": "India VIX 14.43 (-3.54%); USD/INR 92.53 (-0.22%); US 10-yr yield 5.00 (+0.00%). India VIX eased 3.5% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 15 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026.",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "BRITANNIA",
+    "In the news",
+    "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky"
+   ],
+   [
+    "INFY",
+    "In the news",
+    "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, s"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Drivi"
+   ],
+   [
+    "HCLTECH",
+    "In the news",
+    "Titan Company, HCL Tech, BEL, NTPC top gainers and losers on Nifty and Sensex on Tuesday"
+   ],
+   [
+    "DRREDDY",
+    "Volume surge (last session)",
+    "3.0x average volume, +3.86%"
+   ],
+   [
+    "TECHM",
+    "Volume surge (last session)",
+    "2.5x average volume, -0.48%"
+   ]
+  ],
+  "headlines": [
+   "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus",
+   "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+   "Wall Street Closes Higher as Tech Rebounds Before Fed Decision",
+   "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "Stock Market Today: Gift Nifty, FII Selling To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 9",
+   "Asian markets slump ahead of US Federal FOMC meeting",
+   "Asian stocks decline, bonds steady in runup to Fed\u2019s rate announcement",
+   "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [],
+   "watch_buy": []
+  },
+  "gift": {
+   "last": "26,078.0",
+   "pct": "+0.28%",
+   "premium": "+143 pts",
+   "vs": "+0.55%",
+   "asof": "09 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "DRREDDY",
+    "1,437.00",
+    "+3.86%"
+   ],
+   [
+    "TITAN",
+    "4,828.70",
+    "+3.43%"
+   ],
+   [
+    "HCLTECH",
+    "1,555.00",
+    "+2.84%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,087.90",
+    "+2.58%"
+   ],
+   [
+    "SUNPHARMA",
+    "1,915.00",
+    "+2.28%"
+   ]
+  ],
+  "losers": [
+   [
+    "NTPC",
+    "322.50",
+    "-1.90%"
+   ],
+   [
+    "AXISBANK",
+    "1,427.00",
+    "-1.86%"
+   ],
+   [
+    "ADANIENT",
+    "2,566.80",
+    "-1.80%"
+   ],
+   [
+    "DIVISLAB",
+    "12,705.00",
+    "-1.32%"
+   ],
+   [
+    "BHARTIARTL",
+    "2,033.80",
+    "-1.03%"
+   ]
+  ],
+  "shock": [
+   [
+    "DRREDDY",
+    "1,437.00",
+    "3.0x avg vol",
+    "+3.86%"
+   ],
+   [
+    "TECHM",
+    "958.45",
+    "2.5x avg vol",
+    "-0.48%"
+   ],
+   [
+    "INFY",
+    "1,228.90",
+    "2.1x avg vol",
+    "+0.57%"
+   ],
+   [
+    "BAJAJFINSV",
+    "1,834.30",
+    "1.9x avg vol",
+    "+1.95%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,716",
+     "25,826",
+     "25,984",
+     "26,094",
+     "26,252"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,710",
+     "63,933",
+     "64,321",
+     "64,544",
+     "64,932"
+    ]
+   }
+  ],
+  "est": 0.55,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "ADANIPOWER",
+     "name": "Adani Power Limited",
+     "headline": "GQG is said to sell Adani Power shares worth $1.35 billion",
+     "brief": "GQG sold about 694 million shares, representing about 3.6% of Adani Power\u2019s equity on Tuesday in Mumbai",
+     "source": "BusinessLine",
+     "time": "08 Dec 21:41",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 138.1,
+     "also": [
+      "Economic Times",
+      "Mint"
+     ],
+     "n": 6,
+     "link": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.2,
+      "ctx": -1.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.61,
+      "n": 837,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 33,
+      "rsi_up": false,
+      "vm": 73.02605873933771,
+      "dp": 69.76259945441626,
+      "pct": -5.471278317152101,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.54,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "TATASTEEL",
+     "name": "Tata Steel Limited",
+     "headline": "Tata Steel\u2019s open offer for APL Apollo starts on January 15",
+     "brief": "The offer price has been fixed at \u20b92,301.40 a share, representing a premium of approximately 47% over APL Apollo\u2019s prevailing market price",
+     "source": "BusinessLine",
+     "time": "08 Dec 20:18",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 124.2,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/tata-steels-open-offer-for-apl-apollo-starts-on-january-15/article71791783.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.5,
+      "ctx": 0.5,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 1.12,
+      "n": 465,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 16340,
+      "t_avg": 0.12,
+      "edge": 1.9,
+      "rsi": 43,
+      "rsi_up": true,
+      "vm": 0.8348753284279984,
+      "dp": 49.21794451914101,
+      "pct": 1.9076923076923042,
+      "above20": false,
+      "bu": "Short covering",
+      "pcr": 0.46,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "CASTROLIND",
+     "name": "Castrol India Limited",
+     "headline": "Castrol India open offer: Will Sebi intervene in \u20b911.50 dividend deduction case? All about case and who raised it",
+     "brief": "Castrol India open offer: Securities and Exchange Board of India (SEBI) is reportedly considering intervention in Castrol India's open offer over the acquirers' decision to deduct \u20b911.50 per share as dividend from the offer price.",
+     "source": "Mint",
+     "time": "08 Dec 18:37",
+     "tag": "REGULATOR",
+     "tone": "up",
+     "score": 103.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/castrol-india-open-offer-will-sebi-intervene-in-11-50-dividend-deduction-case-all-about-case-and-who-raised-it-11796732764496.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 1.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.68,
+      "n": 1515,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 51,
+      "rsi_up": false,
+      "vm": 0.929721600050896,
+      "dp": 73.0401446353248,
+      "pct": -0.10972933430870935,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Energy",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "APLAPOLLO",
+     "name": "APL Apollo Tubes Limited",
+     "headline": "Tata Steel\u2019s open offer for APL Apollo starts on January 15",
+     "brief": "The offer price has been fixed at \u20b92,301.40 a share, representing a premium of approximately 47% over APL Apollo\u2019s prevailing market price",
+     "source": "BusinessLine",
+     "time": "08 Dec 20:18",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 101.8,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/tata-steels-open-offer-for-apl-apollo-starts-on-january-15/article71791783.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.36,
+      "n": 1371,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 29,
+      "rsi_up": true,
+      "vm": 0.4044936450373108,
+      "dp": 52.94690566396627,
+      "pct": 0.5256410256410285,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.65,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+     "brief": "Infosys ADRs rose 4.3% intraday after announcing a long-term technology partnership with TITAN Group.",
+     "source": "Mint",
+     "time": "08 Dec 21:00",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 82.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.4,
+      "ctx": 1.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.06,
+      "n": 524,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 65,
+      "rsi_up": true,
+      "vm": 2.2293107409292614,
+      "dp": 57.97838961815511,
+      "pct": 0.5728783042802192,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 0.59,
+      "flow": "IN",
+      "sec": "IT",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "LT",
+     "name": "Larsen & Toubro Limited",
+     "headline": "L&T Energy GreenTech, Torrent Power tie up for green hydrogen projects",
+     "brief": "Companies plan a joint venture to develop a 10 KTPA green hydrogen project at IndianOil\u2019s Panipat refinery in Haryana",
+     "source": "BusinessLine",
+     "time": "08 Dec 15:57",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 82.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/lt-torrent-power-join-hands-to-develop-green-hydrogen-ammonia-projects-in-india/article71790784.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.2,
+      "ctx": 1.0,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.68,
+      "n": 1515,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 1.3582396245902297,
+      "dp": 42.106687605898664,
+      "pct": 0.24096385542168677,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.67,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "name": "Apollo Hospitals Enterprise Limited",
+     "headline": "Apollo Hospitals becomes first Indian hospital to collaborate with the Pope\u2019s Global Alliance for children",
+     "brief": "Pope Francis began the Alliance in 2024 to bring medical care to one million children in places where paediatric care is out of reach",
+     "source": "BusinessLine",
+     "time": "08 Dec 21:06",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 74.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/apollo-hospitals-becomes-first-indian-hospital-to-collaborate-with-the-popes-global-alliance-for-children/article71791275.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.11,
+      "n": 879,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 0.5006300366669988,
+      "dp": 44.91964911838685,
+      "pct": 0.02139495079161318,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.66,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "ADANIGREEN",
+     "name": "Adani Green Energy Limited",
+     "headline": "Adani Green doubles down on battery storage at Khavda, takes capacity to 10.14 GWh: What it means for India",
+     "brief": "Adani Green said its Khavda's battery system can store 1 crore units of electricity, equivalent to the battery capacity of 2.5 lakh mid-sized electric cars.",
+     "source": "Mint",
+     "time": "08 Dec 22:52",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 70.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.44,
+      "n": 1864,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 34,
+      "rsi_up": true,
+      "vm": 0.4306856672734826,
+      "dp": 29.486460775320218,
+      "pct": 0.4564315352697096,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.5,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "Who is Rakesh Singh? Meet top executive who has quit HDFC Bank in first major senior management exit under Anup Bagchi",
+     "brief": "Rakesh Singh, HDFC Bank\u2019s group head of private banking, international banking and financial institutions, has resigned to pursue other interests.",
+     "source": "Mint",
+     "time": "08 Dec 22:08",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 45.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/people/who-is-rakesh-singh-meet-top-executive-who-has-quit-hdfc-bank-in-first-major-senior-management-exit-under-anup-bagchi-11796745468874.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.11,
+      "n": 879,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 69,
+      "rsi_up": true,
+      "vm": 0.8675032228908656,
+      "dp": 40.47783497743186,
+      "pct": 0.218642117376292,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.66,
+      "flow": "OUT",
+      "sec": "Financial Services",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "GODREJCP",
+     "name": "Godrej Consumer Products Limited",
+     "headline": "Godrej Consumer names Jubilant FoodWorks finance boss as CFO",
+     "brief": "Hegde will succeed Vishal Kedia, who has filled the role since interim CEO Aasif Malbari was appointed in August",
+     "source": "BusinessLine",
+     "time": "08 Dec 22:03",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 44.9,
+     "also": [
+      "Mint"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/godrej-consumer-names-jubilant-foodworks-finance-boss-as-cfo/article71792093.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.34,
+      "n": 636,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 49,
+      "rsi_up": false,
+      "vm": 1.0080691663409336,
+      "dp": 54.031477687784815,
+      "pct": -2.843243243243238,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.63,
+      "flow": "WEAK",
+      "sec": "FMCG",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "CHOLAFIN",
+     "name": "Cholamandalam Investment and Finance Company Limited",
+     "headline": "Cholamandalam plans $540 million share sale next week",
+     "brief": "The company is working with Kotak Mahindra Capital Co., HSBC Holdings Plc and IIFL Capital Services Ltd. on the transaction",
+     "source": "BusinessLine",
+     "time": "08 Dec 15:51",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/cholamandalam-plans-540-million-share-sale-next-week/article71790792.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.45,
+      "n": 271,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3027,
+      "t_avg": 0.01,
+      "edge": -1.1,
+      "rsi": 49,
+      "rsi_up": true,
+      "vm": 2.206222458490326,
+      "dp": 63.56160063224188,
+      "pct": 2.4871854613233952,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.61,
+      "flow": "OUT",
+      "sec": "Financial Services",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta faces bauxite shortage as OMC cuts Odisha supplies, leaving plant with a day's inventory",
+     "brief": "The supply disruption follows a \u20b95,600 crore demand raised by OMC after the Orissa High Court rejected Vedanta's plea to continue under an earlier bauxite pricing arrangement.",
+     "source": "Mint",
+     "time": "08 Dec 21:27",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/vedanta-faces-bauxite-shortage-as-omc-cuts-odisha-supplies-leaving-plant-with-a-days-inventory-11796735429966.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.34,
+      "n": 636,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9036,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 47,
+      "rsi_up": false,
+      "vm": 1.1699123068784383,
+      "dp": 62.91471625868793,
+      "pct": -1.4837398373983763,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.61,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "SWIGGY",
+     "name": "Swiggy Limited",
+     "headline": "Swiggy Instamart plans to exit 10 smaller cities amid viability review",
+     "brief": "Proposed exits follow rising operating losses, workforce cuts and a broader cost rationalisation exercise",
+     "source": "BusinessLine",
+     "time": "08 Dec 19:36",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 36.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.2,
+      "ctx": 0.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.71,
+      "n": 865,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 38,
+      "rsi_up": false,
+      "vm": 0.6677957715691716,
+      "dp": 33.879063286494784,
+      "pct": -1.299435028248594,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.54,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-08"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold, Silver Rates Today, December 9: Check 24K, 22K, 18K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru",
+     "brief": "Gold prices in India fell while silver rates rose on December nine, driven by global trends and anticipation of a US Fed rate hike.",
+     "source": "NDTV Profit",
+     "time": "09 Dec 07:49",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-silver-price-today-december-9-check-24k-22k-18k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-hyderabad-12437216#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.36,
+      "n": 1371,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20730,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 28,
+      "rsi_up": false,
+      "vm": 0.46717595676991125,
+      "dp": 30.844635049708984,
+      "pct": -0.5883301096067017,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-08"
+     }
+    }
+   ],
+   "since_txt": "Tue 08 Dec, 15:30",
+   "matched": 14,
+   "model": {
+    "test_from": "2026-06-22",
+    "test_base_up": 47,
+    "test_n": 56719,
+    "asof": "2026-12-08",
+    "from": "2025-12-26",
+    "sessions": 234,
+    "cases": 90669,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 53.63457760314342
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (09 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 26,039 - 26,117",
+ "bias_text": "GIFT Nifty 26,078.0 (+143 pts, +0.55% vs Nifty's last close). US: S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia negative, rupee firmer. Opening call anchored on GIFT Nifty.",
+ "proj": 26078.0,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 26,039 - 26,117"
+ },
+ "mood_score": 0.55,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25299.349609375,
+  25144.30078125,
+  25291.099609375,
+  25387.400390625,
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.778499984741211,
+  "headline": "India VIX 14.43 (-3.54%)",
+  "text": "India VIX 14.43 (-3.54%); USD/INR 92.53 (-0.22%); US 10-yr yield 5.00 (+0.00%). India VIX eased 3.5% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,935.35",
+   "pct": "+0.05%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "90.86",
+   "pct": "+0.12%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,772.90",
+   "pct": "-0.64%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.43",
+   "pct": "-3.54%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.525",
+   "pct": "-0.22%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.00",
+   "pct": "+0.00%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,738.80",
+   "pct": "+0.63%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,257.08",
+   "pct": "+0.48%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,026.11",
+   "pct": "+0.84%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,951.70",
+   "pct": "-0.23%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,758.99",
+   "pct": "-0.16%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "59,515.09",
+   "pct": "-0.83%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,429.33",
+   "pct": "-0.55%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,631.62",
+   "pct": "-0.22%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,277.10",
+   "pct": "-0.96%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 59,515.09 (-0.83%), Hang Seng 22,429.33 (-0.55%), Shanghai 3,631.62 (-0.22%), Kospi 5,277.10 (-0.96%). Wall Street: Dow 50,738.80 (+0.63%), S&P 500 7,257.08 (+0.48%), Nasdaq 24,026.11 (+0.84%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,874 - 25,984",
+   "r": "26,142 - 26,252",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 26,142 / R2 26,252; a slide below 25,984 exposes 25,874. (R1 inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "64,098 - 64,321",
+   "r": "64,709 - 64,932",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev high 64,709 / R2 64,932; a slide below 64,321 exposes 64,098. (R1 inside the open zone.) Estimated from the Nifty gap.",
+   "flag": "Re-anchored to GIFT open zone"
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 15 Dec 2026; next Sensex weekly expiry: Thu 10 Dec 2026. No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "BRITANNIA (In the news); INFY (In the news); KOTAKBANK (In the news); HCLTECH (In the news); DRREDDY (Volume surge (last session)); TECHM (Volume surge (last session))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties,  | Asian shares dip on tech losses as Nvidia, Fed jitters weigh"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "DRREDDY",
+    "pct": "+3.86%"
+   },
+   {
+    "sym": "TITAN",
+    "pct": "+3.43%"
+   },
+   {
+    "sym": "HCLTECH",
+    "pct": "+2.84%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "NTPC",
+    "pct": "-1.90%"
+   },
+   {
+    "sym": "AXISBANK",
+    "pct": "-1.86%"
+   },
+   {
+    "sym": "ADANIENT",
+    "pct": "-1.80%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
