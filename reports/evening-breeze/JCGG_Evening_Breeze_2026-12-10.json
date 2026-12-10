@@ -1,0 +1,403 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "10 Dec 2026",
+  "date_iso": "2026-12-10",
+  "mood": {
+   "key": "bear",
+   "label": "Weak close",
+   "sub": "Nifty -0.94% in the session"
+  },
+  "label": "Weak close",
+  "headline": "Nifty slips 0.94%",
+  "summary": "Nifty 50 closed at 25,719.45 (-0.94%) and Sensex at 83,968.29 (-0.64%). Banks: Bank Nifty -0.66%. India VIX 14.52 (+0.48%). Brent crude +0.72%, USD/INR 92.760. 11 of 50 Nifty stocks advanced and 38 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,719.45",
+    "pct": "-0.94%",
+    "pts": "-243.90"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "83,968.29",
+    "pct": "-0.64%",
+    "pts": "-544.16"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "63,869.55",
+    "pct": "-0.66%",
+    "pts": "-426.40"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,111.90",
+    "pct": "-0.81%",
+    "pts": "-195.85"
+   }
+  ],
+  "spark": [
+   25291.099609375,
+   25387.400390625,
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875
+  ],
+  "flows": {
+   "date": "09 Dec",
+   "fii": 3412.23,
+   "dii": -654.44
+  },
+  "breadth": {
+   "up": 11,
+   "dn": 38
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,507 - 25,613",
+    "r": "25,917 - 26,115",
+    "note": "A close above 25,917 opens up 26,115; a slide below 25,613 would expose 25,507."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,406 - 63,638",
+    "r": "64,297 - 64,724",
+    "note": "A close above 64,297 opens up 64,724; a slide below 63,638 would expose 63,406."
+   }
+  ],
+  "events": [
+   "Next Nifty weekly expiry: Tue 15 Dec 2026; next Sensex weekly expiry: Thu 17 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,735.17",
+    "pct": "-0.01%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,258.07",
+    "pct": "+0.01%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,063.38",
+    "pct": "+0.16%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,933.04",
+    "pct": "-0.41%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,829.14",
+    "pct": "-0.56%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "59,814.04",
+    "pct": "+0.77%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,424.43",
+    "pct": "-0.08%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,652.71",
+    "pct": "+0.49%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,351.09",
+    "pct": "+1.71%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.35",
+    "pct": "+0.72%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "82.54",
+    "pct": "+0.65%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,796.30",
+    "pct": "-0.14%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.760",
+    "pct": "+0.24%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "104.76",
+    "pct": "+0.11%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.94",
+    "pct": "-1.34%"
+   }
+  ],
+  "vix": {
+   "level": "14.52",
+   "pct": "+0.48%",
+   "gauge": 0.7739999771118165,
+   "text": "India VIX 14.52."
+  },
+  "headlines": [
+   "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment",
+   "Sensex, Nifty snap 4-day winning streak, fall 1% each as Reliance, IT stocks slide",
+   "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate",
+   "Fed\u2019s hawkish rate outlook raises concerns over FII flows into India; rupee, bond yields in focus",
+   "Why is market falling today? Sensex tumbles over 500 points, Nifty below 25,800. 3 key factors",
+   "IT stocks fall: ten names down over 3% as Nifty IT drops 1.58% after the Fed's rate rise",
+   "NSE Crosses Rs 6 Lakh Crore Market Capitalisation Milestone",
+   "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React"
+  ],
+  "gainers": [
+   [
+    "M&M",
+    "3,406.00",
+    "+1.19%"
+   ],
+   [
+    "MARUTI",
+    "13,659.00",
+    "+1.18%"
+   ],
+   [
+    "GRASIM",
+    "3,171.10",
+    "+1.02%"
+   ],
+   [
+    "TITAN",
+    "4,813.70",
+    "+1.01%"
+   ],
+   [
+    "DIVISLAB",
+    "12,733.00",
+    "+0.83%"
+   ]
+  ],
+  "losers": [
+   [
+    "RELIANCE",
+    "1,278.80",
+    "-3.48%"
+   ],
+   [
+    "JSWSTEEL",
+    "1,315.00",
+    "-3.21%"
+   ],
+   [
+    "HCLTECH",
+    "1,556.50",
+    "-3.00%"
+   ],
+   [
+    "WIPRO",
+    "200.03",
+    "-2.09%"
+   ],
+   [
+    "INFY",
+    "1,228.00",
+    "-1.98%"
+   ]
+  ],
+  "shock": [
+   [
+    "ADANIPORTS",
+    "1,882.80",
+    "2.7x avg vol",
+    "-1.37%"
+   ],
+   [
+    "POWERGRID",
+    "263.90",
+    "1.7x avg vol",
+    "-1.90%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,771 - 25,848",
+   "headline": "Positive start likely: Wall Street steady, Asia positive, rupee softer",
+   "drivers": [
+    "GIFT Nifty 25,810.5 (+91 pts, +0.35% vs Nifty's last close).",
+    "US: S&P 500 +0.01%, Nasdaq +0.16%, Dow -0.01%.",
+    "Asia this morning: Nikkei +0.77%, Hang Seng -0.08%, Kospi +1.71%.",
+    "Currency, crude and volatility: Brent 90.35 (+0.72%); USD/INR 92.760 (+0.24%); India VIX 14.52 (+0.48%)."
+   ],
+   "next": "Friday, 11 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "25,810.5",
+    "pct": "+0.75%",
+    "premium": "+91 pts",
+    "vs": "+0.35%",
+    "asof": "10 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Friday, 11 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [
+    {
+     "sym": "MLKFOOD",
+     "what": "Interim Dividend - Rs 1.25 Per Share"
+    },
+    {
+     "sym": "883GS2041",
+     "what": "Interest Payment"
+    },
+    {
+     "sym": "PATANJALI",
+     "what": "Interim Dividend - Rs 1.25 Per Share"
+    }
+   ],
+   "due": [
+    {
+     "t": "12:30",
+     "ccy": "GBP",
+     "title": "GDP m/m",
+     "hi": true,
+     "fc": "0.1%"
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,891, a gap-down of 0.28% from the previous close of 25,963.",
+   "The index dipped to a low of 25,704 (-1.00%) around 3:25 PM and touched a high of 26,008 (+0.17%) around 9:30 AM.",
+   "It settled at 25,719 (-0.94%), near the bottom of the day's range, so sellers stayed in charge into the close.",
+   "The final hour shed 27 points.",
+   "11 of the 50 Nifty stocks advanced and 38 declined; Bank Nifty outperformed (-0.66%).",
+   "Latest institutional data (09 Dec): FII/FPI net +3412 Cr, DII net -654 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,258.07 (+0.01%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$90.35 (+0.72%); no sharp move so far, but it is a swing factor for inflation and the rupee.",
+   "Currency and yields to track: USD/INR 92.760 (+0.24%), US 10-year yield 4.94% (-1.34%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,810.5 (+0.35% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "RELIANCE",
+    "1,278.80",
+    "3.8%",
+    "-3.48%"
+   ],
+   [
+    "GRASIM",
+    "3,171.10",
+    "3.6%",
+    "+1.02%"
+   ],
+   [
+    "JSWSTEEL",
+    "1,315.00",
+    "3.4%",
+    "-3.21%"
+   ],
+   [
+    "POWERGRID",
+    "263.90",
+    "3.0%",
+    "-1.90%"
+   ],
+   [
+    "SBILIFE",
+    "1,789.50",
+    "2.9%",
+    "-1.54%"
+   ],
+   [
+    "TCS",
+    "2,670.10",
+    "2.7%",
+    "-0.85%"
+   ]
+  ],
+  "pv_up": [],
+  "pv_dn": [
+   [
+    "ADANIPORTS",
+    "1,882.80",
+    "2.7x vol",
+    "-1.37%"
+   ],
+   [
+    "POWERGRID",
+    "263.90",
+    "1.7x vol",
+    "-1.90%"
+   ],
+   [
+    "BHARTIARTL",
+    "2,000.00",
+    "1.3x vol",
+    "-1.52%"
+   ],
+   [
+    "RELIANCE",
+    "1,278.80",
+    "1.3x vol",
+    "-3.48%"
+   ]
+  ],
+  "asof": "04:06 PM IST"
+ },
+ "title": "Evening Breeze (10 Dec 2026)",
+ "headline": "Nifty slips 0.94%",
+ "mood": {
+  "key": "bear",
+  "label": "Weak close",
+  "sub": "Nifty -0.94% in the session"
+ },
+ "mood_score": -1.315163690403427,
+ "mood_pic": "bear_over_bull",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
