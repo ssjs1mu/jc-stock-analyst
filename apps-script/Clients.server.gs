@@ -106,10 +106,15 @@ function postRoute_(b) {
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
     return apRoute_(a, b);
   }
+  if (a === 'fno_live_set') {   // live F&O OI from the office PC robot (NextCalls.server.gs, separate file in the project)
+    if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
+    if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
+    return fnoLiveSet_(b);
+  }
   if (/^(cl_|tg_)/.test(a)) {
     if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
-    return cliRoute_(a, b);
+    var fr = famRoute_(a, b); return fr !== null ? fr : cliRoute_(a, b);   // family / client-code add-on (ClientFamily.server.gs, separate file)
   }
   return JSON.stringify({ error: 'unknown action' });
 }

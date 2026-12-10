@@ -39,6 +39,7 @@ function doGet(e) {
     else if (p.action === 'pcr') out = pcrNifty_();
     else if (p.action === 'wl_load') out = admLocked_() ? JSON.stringify({ error: 'locked', locked: true }) : wlLoad_();
     else if (p.action === 'cl_get') out = clGet_(p.k);
+    else if (p.action === 'fno_live') out = fnoLiveGet_();   // live F&O OI from the office PC (NextCalls.server.gs, separate file)
     else if (p.action === 'calls_load') out = callsLoad_();
     else if (p.action === 'calls_build') out = callsBuild_(p.force === '1');
     else if (p.action === 'calls_reconcile') out = callsReconcile_();
@@ -1238,10 +1239,15 @@ function postRoute_(b) {
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
     return apRoute_(a, b);
   }
+  if (a === 'fno_live_set') {   // live F&O OI from the office PC robot (NextCalls.server.gs, separate file in the project)
+    if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
+    if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
+    return fnoLiveSet_(b);
+  }
   if (/^(cl_|tg_)/.test(a)) {
     if (!admLocked_()) return JSON.stringify({ error: 'set an admin passcode first' });
     if (!admOk_(b.key)) return JSON.stringify({ error: 'bad passcode' });
-    return cliRoute_(a, b);
+    var fr = famRoute_(a, b); return fr !== null ? fr : cliRoute_(a, b);   // family / client-code add-on (ClientFamily.server.gs, separate file)
   }
   return JSON.stringify({ error: 'unknown action' });
 }

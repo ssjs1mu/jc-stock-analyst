@@ -39,6 +39,7 @@ function doGet(e) {
     else if (p.action === 'pcr') out = pcrNifty_();
     else if (p.action === 'wl_load') out = admLocked_() ? JSON.stringify({ error: 'locked', locked: true }) : wlLoad_();
     else if (p.action === 'cl_get') out = clGet_(p.k);
+    else if (p.action === 'fno_live') out = fnoLiveGet_();   // live F&O OI from the office PC (NextCalls.server.gs, separate file)
     else if (p.action === 'calls_load') out = callsLoad_();
     else if (p.action === 'calls_build') out = callsBuild_(p.force === '1');
     else if (p.action === 'calls_reconcile') out = callsReconcile_();
