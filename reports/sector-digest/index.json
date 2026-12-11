@@ -2,6 +2,81 @@
  "schedule_id": "sector-digest",
  "runs": [
   {
+   "generated_at": "2026-12-11T19:06:07+05:30",
+   "date": "2026-12-11",
+   "status": "ok",
+   "caption": "Sector Digest 11 Dec: money in PSU Bank, Realty, Private Bank; out of IT, Pharma, Metal; circuits 42 up / 55 down",
+   "note": "",
+   "files": [
+    {
+     "name": "Sector_Digest_2026-12-11.pdf",
+     "path": "reports/sector-digest/Sector_Digest_2026-12-11.pdf",
+     "type": "pdf",
+     "bytes": 2373130
+    },
+    {
+     "name": "Sector_Digest_2026-12-11.json",
+     "path": "reports/sector-digest/Sector_Digest_2026-12-11.json",
+     "type": "json",
+     "bytes": 111
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_1.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_1.png",
+     "type": "png",
+     "bytes": 279351
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_2.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_2.png",
+     "type": "png",
+     "bytes": 360035
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_3.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_3.png",
+     "type": "png",
+     "bytes": 334829
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_4.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_4.png",
+     "type": "png",
+     "bytes": 350532
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_5.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_5.png",
+     "type": "png",
+     "bytes": 303828
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_6.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_6.png",
+     "type": "png",
+     "bytes": 277499
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_7.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_7.png",
+     "type": "png",
+     "bytes": 435410
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_8.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_8.png",
+     "type": "png",
+     "bytes": 244514
+    },
+    {
+     "name": "Sector_Digest_Mobile_2026-12-11_9.png",
+     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-11_9.png",
+     "type": "png",
+     "bytes": 257504
+    }
+   ]
+  },
+  {
    "generated_at": "2026-12-10T19:02:55+05:30",
    "date": "2026-12-10",
    "status": "ok",
@@ -1046,5 +1121,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-10T19:02:55+05:30"
+ "updated_at": "2026-12-11T19:06:07+05:30"
 }
