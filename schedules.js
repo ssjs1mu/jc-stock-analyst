@@ -168,11 +168,12 @@
   function refreshOptionLabels() {
     const sel = $('viewSel'); if (!sel) return;
     S.list.forEach((s) => {
-      const o = [...sel.options].find((x) => x.value === 'pS_' + s.id); if (!o) return;
+      const o = [...sel.options].find((x) => x.value === 'pS_' + s.id) || (window.JCMenu && window.JCMenu.opt('pS_' + s.id)); if (!o) return;
       const st = todayStatus(s);
       const mark = st.cls === 'ok' ? ' ✓' : st.cls === 'bad' ? ' ✗' : st.cls === 'run' ? ' …' : '';
       o.textContent = `${s.time} · ${s.name}${mark}`;
     });
+    if (window.JCMenu) window.JCMenu.refresh();
   }
 
   // ---- new-report notice ------------------------------------------------------

@@ -45,3 +45,6 @@ Edit the source parts, never `Code.gs` directly: `Code.base.gs` (routes, watchli
 c/index.html: old s2 outlook and dashboard iframe removed (hidden #outlook stub kept). outlook.js detects the client page by #toasts. Mood panel (.olMood) uses the dashboard India map; call cards (.olCall); layer stack (pushLayer/popLayer). Live pill #livePill updated by poll().
 
 - `deep.js` (pure analysis core, Node-testable: `JCDeep.analyse({sym,bars,deliv,intra,news,astronomy})`) and `deep/index.html` (page: fetch layer backend→direct→proxies, static `data/ohlc.json`/`delivery.json` fallback, renderer). Linked from the terminal top bar (🔬 Deep). Astro lib loaded from jsdelivr `astronomy-engine@2.1.19`.
+
+## View menu grouping (added 2026-12-14) [Claude]
+- `menu.js` loads last and regroups `#viewSel` (see `GROUPS` at its top). A new view still adds its own option as before; add its panel id to a group in `GROUPS` to put it under a sub-tab, otherwise it stays as its own entry. `window.JCMenu.opt(id)` returns a grouped option (for label updates). Task book: `docs/tasks/`.

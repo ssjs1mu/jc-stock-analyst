@@ -1613,7 +1613,7 @@ if (IS_BROWSER) { window.__R = null; window.__U = null; window.__curTab = 'pSumm
 const $ = (id) => document.getElementById(id);
 function setStatus(msg, cls) { const el = $('statusLine'); el.className = 'statusline show' + (cls ? ' ' + cls : ''); $('statusText').textContent = msg; }
 function showTab(id) { window.__curTab = id; document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === id)); const s = $('viewSel'); if (s && s.value !== id) s.value = id; if (id === 'pWatch') wlOnShow(); }
-function refreshChips() { $('vchips').innerHTML = window.__R ? htmlVerdictChips(window.__R) : ''; const o = [...$('viewSel').options].find((x) => x.value === 'pUpcoming'); if (o) o.textContent = 'Results week' + (window.__U ? ` (${window.__U.rows.length})` : ''); }
+function refreshChips() { $('vchips').innerHTML = window.__R ? htmlVerdictChips(window.__R) : ''; const o = [...$('viewSel').options].find((x) => x.value === 'pUpcoming'); if (o) o.textContent = 'Results Week' + (window.__U ? ` (${window.__U.rows.length})` : ''); }
 function printPDF() {
   let R = window.__R, U = window.__U, W = null;
   if (window.__curTab === 'pWatch' && WL.store) { const l = wlList(); W = { name: l.name, html: htmlWatchBody(l, WL.data, WL.stamp, false, marketClock(Date.now()).open) }; R = null; U = null; }

@@ -170,6 +170,7 @@
         <option value="summary">⚡ Quick summary</option>
         <option value="xray">🔍 X-ray (live)</option>
         <option value="deep">🔬 Deep research</option>
+        <option value="deliv">📦 Accumulation &amp; Exit (delivery)</option>
       </select>
       <button class="goBtn" id="goBtn" onclick="runSelected()">Generate</button>
       <label>View
@@ -179,7 +180,7 @@
           <option value="pIntraday">Intraday</option>
           <option value="pSwing">Short term</option>
           <option value="pLong">Long term</option>
-          <option value="pUpcoming">Results week</option>
+          <option value="pUpcoming">Results Week</option>
           <option value="pWatch">★ Watchlists</option>
           </optgroup>
         </select></label>
@@ -199,7 +200,7 @@
 
   <div id="setupPanel" style="display:none;margin:10px 0;padding:12px 14px;border:1.5px solid #14306e;border-radius:12px;background:linear-gradient(180deg,#f7f9ff,#f2f5fc)"><div style="font-weight:900;letter-spacing:.6px;color:#14306e;font-size:13px;margin-bottom:6px">SETUP &amp; REASONS — WHAT THE FACTORS SAY NOW</div><div class="pbody"></div></div>
   <div id="projPanel" style="display:none;margin:10px 0;padding:12px 14px;border:1.5px solid #c99a1c;border-radius:12px;background:linear-gradient(180deg,#fffdf5,#f6f8fd)"><div style="font-weight:900;letter-spacing:.6px;color:#14306e;font-size:13px;margin-bottom:6px">5-MINUTE PATH PROJECTION &amp; SELF-CHECK</div><div class="pbody"></div></div>
-  <div class="panel active" id="pSummary"><div class="note">Enter an NSE/BSE symbol and press <b>Generate</b> — the <b>Quick summary</b> shows the verdict, targets with % and time, trade rulers and charts on one screen. Use the <b>View</b> menu for the detailed Intraday, Short-term and Long-term reports.</div></div>
+  <div class="panel active" id="pSummary"><div class="note">Enter an NSE/BSE symbol and press <b>Generate</b> — the <b>Quick summary</b> shows the verdict, targets with % and time, trade rulers and charts on one screen. Use the tabs above (or <b>View › Stock Report</b>) for the detailed Intraday, Short-term and Long-term reports.</div></div>
   <div class="panel" id="pIntraday"><div class="note">Generate a report to see the intraday outlook, levels and plan.</div></div>
   <div class="panel" id="pSwing"><div class="note">Generate a report to see the short-term (swing) outlook with entry, stop, targets and time-to-target.</div></div>
   <div class="panel" id="pLong"><div class="note">Generate a report to see the long-term outlook with recent results, fundamentals and time-to-target.</div></div>
@@ -221,14 +222,14 @@
 <script src="visitors.js?v=3"></script>
 <script src="treegrow.js?v=1"></script>
 <script src="calls_engine.js?v=3"></script>
-<script src="engine.js?v=29"></script>
+<script src="engine.js?v=30"></script>
 <script>/* your Live rows of the Rules tab (master sheet) -> calls engine; backend first, else the saved copy */(function(){if(!window.JCE)return;var ok=function(j){if(j&&Array.isArray(j.rules)){JCE.setRules(j.rules);return 1}};var be=(typeof getBackend==="function"&&getBackend())||"";var gh=function(){return fetch("data/rules.json",{cache:"no-store"}).then(function(r){return r.json()}).then(ok).catch(function(){})};(be?fetch(be+(be.indexOf("?")<0?"?":"&")+"action=rules",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(!ok(j))return gh()}).catch(gh):gh())})()</script>
 <script src="setup.js?v=2"></script>
 <script src="analyzer.js?v=5"></script>
 <script src="rpnl.js?v=1"></script>
 <script src="projection_cal.js?v=1"></script>
 <script src="projection.js?v=4"></script>
-<script src="schedules.js?v=10"></script>
+<script src="schedules.js?v=11"></script>
 <script src="analytics.js?v=3" defer></script>
 <script>if(!window.JC_LEAN)document.write('<script src="dashboard.js?v=40"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="fiidii.js?v=2"><\/script>')</script>
@@ -248,5 +249,6 @@
 <script>if(!window.JC_LEAN)document.write('<script src="deliv.js?v=5"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="kid.js?v=4"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="dashsig.js?v=7"><\/script>')</script>
+<script src="menu.js?v=1"></script>
 </body>
 </html>
