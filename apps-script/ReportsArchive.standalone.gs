@@ -6,7 +6,7 @@
    One-time setup: paste into a new Apps Script project, run setup() once and allow access, then
    Deploy > New deployment > Web app > Execute as Me, Who has access: Anyone. Send the /exec URL. */
 var SITE = 'https://ssjs1mu.github.io/jc-stock-analyst/';
-var SIDS = ['morning-pulse', 'evening-breeze', 'muhurat-special', 'morning-detailed', 'circuit-watch', 'premarket-news', 'morning-brief', 'evening-market-wrap', 'evening-news-wrap'];
+var SIDS = ['morning-pulse', 'evening-breeze', 'muhurat-special', 'morning-detailed', 'circuit-watch', 'premarket-news', 'morning-brief', 'evening-market-wrap', 'evening-news-wrap', 'sector-digest'];
 var ROOT_NAME = 'JC Reports Archive';
 
 function setup() {

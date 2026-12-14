@@ -44,7 +44,7 @@ for ip in glob.glob(os.path.join(ROOT, "reports", "*", "index.json")):
         for f in run.get("files", []):
             if f.get("drive_id"):
                 ids[f.get("site_path") or f["path"]] = f["drive_id"]
-for kind in ("morning", "evening", "muhurat"):
+for kind in ("morning", "evening", "digest", "muhurat"):
     for hp in glob.glob(os.path.join(ROOT, kind, "20*", "index.html")):
         s = open(hp).read()
         n = re.sub(r'(?:\.\./)+(reports/[a-z-]+/[A-Za-z0-9_.\-]+\.png)', lambda m: img(ids[m.group(1)]) if m.group(1) in ids else m.group(0), s)
