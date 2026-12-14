@@ -14,7 +14,7 @@ Public GitHub Pages app `ssjs1mu/jc-stock-analyst` + a Google Apps Script backen
 - `.github/workflows/day-calls.yml`, `auto-reports.yml` (every 15 min in the IST windows, builds whatever is due; no paid API; `render_pulse_board.py` = daily-varying infographic: 3 layouts x 10 themes); scripts in `pipeline/` (`build_calls.js`, `auto_reports.py` with `NSE_HOLIDAYS`, `publish.py`).
 
 ## Backend (`apps-script/`)
-Edit the source parts, never `Code.gs` directly: `Code.base.gs` (routes, watchlists), `Calls.server.gs`, `Telegram.server.gs` (schedule, holidays, posts), `Clients.server.gs` (client store, passcode, backups, Telegram to clients). Run `python3 pipeline/build_gs.py` → `Code.gs` → paste into Apps Script editor → Save → Deploy › Manage deployments › edit › Version: **New version** → Deploy.
+Edit the source parts, never `Code.gs` directly: `Code.base.gs` (routes, watchlists), `Calls.server.gs`, `Telegram.server.gs` (schedule, holidays, posts), `Clients.server.gs` (client store, passcode, backups, Telegram to clients). Add-on files (`*.addon.gs`, e.g. `MorningBoth.addon.gs`) are NOT built into `Code.gs`: each is pasted as its own file in the same Apps Script project and uses Code.gs helpers. Run `python3 pipeline/build_gs.py` → `Code.gs` → paste into Apps Script editor → Save → Deploy › Manage deployments › edit › Version: **New version** → Deploy.
 - Storage: Drive `JC_Clients.json`, `JC_Watchlists.json`, backups in `JC_Backups`. Script properties: TG_TOKEN, TG_CHAT, TG_SENT, TG_NEWS, TG_SIG, TG_ACC, TG_CL, TG_MQ, TG_LT, ADM_H, ADM_S. Never commit their values.
 - Trigger: `tgPostReports` every 5 min.
 - Quota: free Apps Script ≈ 20,000 URL fetches/day, shared by everything.
