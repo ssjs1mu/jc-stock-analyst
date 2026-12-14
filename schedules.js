@@ -117,7 +117,14 @@
         ${pdf ? `<a class="goBtn sclinkbtn" href="${esc(pdf.path)}" download>⬇ Download PDF</a>` : ''}</div>`;
       // Picture first when there is one (renders everywhere); phones can't embed PDFs reliably, so give them a button.
       const pngs = last.files.filter((f) => f.type === 'png' && (!hasL || langOf(f) === 'en'));
-      const body = langPngs.length ? langPngs.map((p) => `<img class="scpng" src="${esc(p.path)}" alt="${esc(s.name)}">`).join('')
+      // Booklet runs (Morning Sunrise): show the 1-page infographic and the booklet pages together, side by side on wide screens.
+      const bookL = hasL ? (langPngs.length ? langPngs : last.files.filter((f) => f.type === 'png' && langOf(f) === 'en' && /_Mobile_/.test(f.name))) : [];
+      const info = last.files.find((f) => f.type === 'png' && /_Infographic_/.test(f.name));
+      const both = bookL.length && (info || pdf) ? `<div class="scboth">
+          <section><h4>Infographic (1 Page)${pdf ? ` <a class="sclink" href="${esc(pdf.path)}" target="_blank" rel="noopener">📄 PDF</a>` : ''}</h4>
+            ${info ? `<img class="scpng" src="${esc(info.path)}" alt="${esc(s.name)} infographic">` : `<iframe class="scpdf" src="${esc(pdf.path)}#view=FitH" title="${esc(s.name)} PDF"></iframe>`}</section>
+          <section><h4>Booklet (${bookL.length} Pages)</h4>${bookL.map((p) => `<img class="scpng" src="${esc(p.path)}" alt="${esc(s.name)} booklet page">`).join('')}</section></div>` : '';
+      const body = both ? both : langPngs.length ? langPngs.map((p) => `<img class="scpng" src="${esc(p.path)}" alt="${esc(s.name)}">`).join('')
         : pdf && png && window.innerWidth >= 700 ? `<iframe class="scpdf" src="${esc(pdf.path)}#view=FitH" title="${esc(s.name)} PDF"></iframe>`
         : png ? pngs.map((p) => `<img class="scpng" src="${esc(p.path)}" alt="${esc(s.name)}">`).join('')
         : pdf && window.innerWidth < 700 ? `<a class="goBtn sclinkbtn scbig" href="${esc(pdf.path)}" target="_blank" rel="noopener">📄 Open ${esc(s.name)} PDF</a>`
