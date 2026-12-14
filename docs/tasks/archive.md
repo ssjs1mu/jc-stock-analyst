@@ -9,4 +9,4 @@ Joshi, 14 Dec 2026: "Anything booklets above 15 days moved to archive by default
 
 ## Status
 - 2026-12-14: Sector Digest added to the archive and prune. Calendar live on Dashboard Reports.
-- Waiting on Joshi's one-time setup: paste the script into a new Apps Script project, run setup(), deploy as web app, send the /exec URL. Then put it in `data/archive.json` ("url") and run the workflow once.
+- 2026-12-14 (afternoon): Apps Script project *JC Reports Archive* made in Joshi's account; setup() run (Drive folder JC Reports Archive, shared view-by-link, hourly copy trigger); web app deployed (Execute as Me, Anyone); /exec link in `data/archive.json`. The first copy to Drive takes several hourly runs; the prune only removes files Drive already holds at the same size, so the site shrinks over the next days.
