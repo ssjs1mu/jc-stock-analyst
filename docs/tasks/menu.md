@@ -14,7 +14,16 @@ Goal (Joshi, 14 Dec 2026): reduce modules and pages; one place per feature; mini
 - `schedules.js` finds grouped entries through `JCMenu.opt()` so today's ✓ / ✗ marks still show.
 - Report window / client embed (`JC_LEAN`) unchanged.
 
-## Step 2 — waits on Joshi's approval (see the plan doc)
-- Calls ▸ into the Dashboard Buzzer; Scheduled Reports ▸ into Dashboard Reports / Schedules; TV tile into the Dashboard header. That brings View to 6 entries (14 in all).
+## Step 2 — done 2026-12-14 (approved: "make the changes with real looks")
+| Before | After |
+| --- | --- |
+| Generate 8 + View 8 = 16 entries | Generate 8 + View 6 = 14 entries |
+
+- Calls ▸ and Scheduled Reports ▸ left the View menu and became sub-tabs of Joshi's Dashboard: 📊 Dashboard | 🎯 Today's Calls · 📒 Our Recommendations · 📊 Radar P&L | 🗓 Schedule Board · each scheduled report (dividers between the three parts).
+- Done only in `menu.js` (dash group: `home: 'pDash'`, `seps`); no page was redrawn or deleted. Picking Joshi's Dashboard in View always opens the Dashboard itself; the Dashboard call tiles, `#schedules` links and ✓ / ✗ marks work as before.
+- Live TV was already in the Dashboard header: no change.
+- Morning Sunrise both-views setup and MorningBoth untouched.
+
+## Still open
 - Data Analyzer: keep or retire.
 - Move booklet editions older than 30 days to Drive (site is over the 1 GB Pages limit).

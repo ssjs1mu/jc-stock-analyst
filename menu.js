@@ -15,16 +15,17 @@
   var $ = function (id) { return document.getElementById(id); };
   /* order = order in the View menu; label = View entry; ids = panels in the group (sub-tabs) */
   var GROUPS = [
-    { key: 'dash', label: "📊 Joshi's Dashboard", ids: ['pDash'], single: true },
+    /* Step 2 (2026-12-14): Calls and Scheduled Reports live inside the Dashboard as sub-tabs.
+       home = the tab the View entry opens; seps = a divider is drawn before these sub-tabs. */
+    { key: 'dash', label: "📊 Joshi's Dashboard", ids: ['pDash', 'pCalls', 'pRecs', 'pRpnl', 'pSchedBoard'], prefix: 'pS_', home: 'pDash', seps: { pCalls: 1, pSchedBoard: 1 } },
     { key: 'rep', label: '📈 Stock Report', ids: ['pSummary', 'pIntraday', 'pSwing', 'pLong'] },
-    { key: 'calls', label: '🎯 Calls', ids: ['pCalls', 'pRecs', 'pRpnl'] },
     { key: 'client', label: '📋 Client Reports', ids: ['pClient', 'pClientView'] },
-    { key: 'sched', label: '🗓 Scheduled Reports', ids: ['pSchedBoard'], prefix: 'pS_' },
     { key: 'up', label: 'Results Week', ids: ['pUpcoming'], single: true },
     { key: 'watch', label: '★ Watchlists', ids: ['pWatch'], single: true },
     { key: 'an', label: '🧮 Data Analyzer', ids: ['pAn'], single: true }
   ];
   var SHORT = {
+    pDash: '📊 Dashboard',
     pSummary: '⚡ Quick Summary', pIntraday: 'Intraday', pSwing: 'Short Term', pLong: 'Long Term',
     pCalls: "🎯 Today's Calls", pRecs: '📒 Our Recommendations', pRpnl: '📊 Radar P&L',
     pClient: '📋 Morning / Closing', pClientView: '📄 Client Stock View', pSchedBoard: '🗓 Schedule Board',
@@ -99,7 +100,7 @@
     var m = g ? members(g) : [];
     if (m.length > 1 || (!g && GEN_ONLY[id])) {
       if (h) h += '<span class="sep"></span>';
-      (m.length > 1 ? m : [id]).forEach(function (x) { h += '<button data-t="' + x + '"' + (x === id ? ' class="on"' : '') + '>' + esc(label(x)) + '</button>'; });
+      (m.length > 1 ? m : [id]).forEach(function (x, i) { if (i && g && g.seps && g.seps[x]) h += '<span class="sep"></span>'; h += '<button data-t="' + x + '"' + (x === id ? ' class="on"' : '') + '>' + esc(label(x)) + '</button>'; });
     }
     b.innerHTML = h;
   }
@@ -113,7 +114,7 @@
   function go(id, fromBack) {
     if (typeof id === 'string' && id.indexOf('g:') === 0) {
       var key = id.slice(2), g = GROUPS.filter(function (x) { return x.key === key; })[0];
-      id = last[key] || (g ? members(g)[0] : null) || 'pSummary';
+      id = (g && g.home) || last[key] || (g ? members(g)[0] : null) || 'pSummary';
     }
     if (!fromBack && cur && cur !== id) { hist.push(cur); if (hist.length > 20) hist.shift(); }
     cur = id; var g2 = groupOf(id); if (g2) last[g2.key] = id;
@@ -157,7 +158,7 @@
   function wrapOuter(outer) {
     /* a later wrapper replaced ours: route group ids through it so their extras still run */
     var w = function (id) {
-      if (typeof id === 'string' && id.indexOf('g:') === 0) { var key = id.slice(2), g = GROUPS.filter(function (x) { return x.key === key; })[0]; id = last[key] || (g ? members(g)[0] : 'pSummary'); }
+      if (typeof id === 'string' && id.indexOf('g:') === 0) { var key = id.slice(2), g = GROUPS.filter(function (x) { return x.key === key; })[0]; id = (g && g.home) || last[key] || (g ? members(g)[0] : 'pSummary'); }
       outer(id);
     };
     w.__jcm = 1; window.showTab = w;
