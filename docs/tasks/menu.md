@@ -27,3 +27,9 @@ Goal (Joshi, 14 Dec 2026): reduce modules and pages; one place per feature; mini
 ## Still open
 - Data Analyzer: keep or retire.
 - Move booklet editions older than 30 days to Drive (site is over the 1 GB Pages limit).
+
+## Cross-app merge with jcgg-dashboard (14 Dec 2026)
+Plan and steps live in jcgg-dashboard `docs/tasks/merge.md`. What touches this repo:
+- Choice 1: Today's Calls, Our Recommendations, Radar P&L also open as Buzzer tabs (frame of `?embed=1#calls|#recs|#rpnl`). Keep `embed=1`, `showTab()` and the pCalls / pRecs / pRpnl ids working.
+- Choice 2 (done): board Live TV tile hidden (`SHOW_TV = false` in dashboard.js v41). TV plays in the Dashboard header only.
+- Schedule Board: Dashboard Reports reads `schedules.json` and `reports/<id>/index.json`. Keep both files and their shape.

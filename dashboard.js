@@ -396,7 +396,11 @@
   const tvYt = (t) => 'https://www.youtube.com/' + (t.h ? '@' + t.h : 'channel/' + t.c) + '/live';
   const tvCur = () => { try { return window.__jdtv && window.__jdtv.cur; } catch (e) { return null; } };
   const tvStat = (t) => { const c = tvVid[t.k]; return c && c.live === true ? '● LIVE' : c && c.live === false ? '○ OFFLINE?' : '▶ WATCH'; };
+  // Merge choice 2 (14 Dec 2026): Live TV plays only in the Dashboard (jcgg-dashboard) header.
+  // The Analyst board keeps its market-session lines; set SHOW_TV = true to bring the 4-channel tile back.
+  const SHOW_TV = false;
   function tvTiles() {
+    if (!SHOW_TV) return '';
     const cur = tvCur();
     return '<div class="jd-tvh">LIVE TV <small>tap to watch · keeps playing on every tab</small></div><div class="jd-tvg">' + TV.map((t) => `<button type="button" class="jd-tvb${cur === t.k ? ' on' : ''}" data-jdtv="${t.k}" style="--tc:${t.col}" title="Watch ${esc(t.n)} live"><i class="jd-tvd"></i><b>${esc(t.n)}</b><span>${cur === t.k ? 'NOW PLAYING' : tvStat(t)}</span></button>`).join('') + '</div>';
   }
