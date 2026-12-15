@@ -1,0 +1,1374 @@
+{
+ "book": {
+  "flows": {
+   "date": "10 Dec",
+   "fii": 4985.56,
+   "dii": 3944.39
+  },
+  "pcr": null,
+  "date_txt": "15 Dec 2026",
+  "date_iso": "2026-12-15",
+  "mood": {
+   "key": "bull",
+   "label": "Gap-up opening likely",
+   "sub": "Indicative Nifty opening zone 26,053 - 26,131"
+  },
+  "label": "Gap-up opening likely",
+  "zone": "26,053 - 26,131",
+  "headline": "Gap-up opening likely - Nifty zone 26,053 - 26,131",
+  "open_text": "Wall Street weak, Asia negative, rupee firmer. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5
+  ],
+  "proj": 26092.3,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,931.50",
+    "pct": "+0.04%",
+    "pts": "+9.70"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "84,602.55",
+    "pct": "-0.00%",
+    "pts": "-2.64"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,391.65",
+    "pct": "-0.25%",
+    "pts": "-161.25"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,223.10",
+    "pct": "-0.02%",
+    "pts": "-4.15"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,925 - 26,053",
+    "r": "26,174 - 26,301",
+    "note": "Gap up expected: yesterday's resistance levels now act as support. Support R1 26,053 / P 25,925; a hold above 26,174 targets 26,301.",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "64,325 - 64,683",
+    "r": "65,108 - 65,533",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 65,108 / R3 65,533; a slide below 64,683 exposes 64,325. (R1 inside the open zone.) Estimated from the Nifty gap.",
+    "flag": "Re-anchored to GIFT open zone"
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "48,499.55",
+    "pct": "-1.01%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "6,984.58",
+    "pct": "-1.15%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "23,308.75",
+    "pct": "-1.18%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,757.70",
+    "pct": "-0.31%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,358.32",
+    "pct": "+0.17%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "58,295.38",
+    "pct": "-0.66%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,087.06",
+    "pct": "-1.10%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,627.85",
+    "pct": "-0.13%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "4,966.15",
+    "pct": "-3.22%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "84.67",
+    "pct": "-0.13%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "77.55",
+    "pct": "+0.04%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,712.60",
+    "pct": "+0.62%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.170",
+    "pct": "-0.23%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.94",
+    "pct": "+0.02%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.86",
+    "pct": "-0.49%"
+   }
+  ],
+  "vix": {
+   "level": "14.97",
+   "pct": "+0.81%",
+   "gauge": 0.7514999866485595,
+   "text": "India VIX 14.97 (+0.81%); USD/INR 92.17 (-0.23%); US 10-yr yield 4.86 (-0.49%). India VIX rose 0.8% - hedging demand up."
+  },
+  "events": [
+   "Nifty weekly expiry today (Tue 15 Dec 2026).",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "LT",
+    "In the news",
+    "Top stocks to watch today: UltraTech Cement, L&T, M&M shares in focus on Tuesday, December"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Gold Rate Today in India, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices"
+   ],
+   [
+    "PPLPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 261.5, stop 257.7, target 267.5"
+   ],
+   [
+    "RKFORGE",
+    "Setup: BUY (A+)",
+    "Entry 846.4, stop 834.6, target 874.6"
+   ],
+   [
+    "RBLBANK",
+    "Setup: BUY (A+)",
+    "Entry 416.7, stop 411.9, target 425.9"
+   ],
+   [
+    "INDUSINDBK",
+    "Setup: BUY (A+)",
+    "Entry 980.5, stop 969.6, target 1,000.8"
+   ],
+   [
+    "HEROMOTOCO",
+    "Volume surge (last session)",
+    "2.8x average volume, -4.45%"
+   ],
+   [
+    "SUNPHARMA",
+    "Volume surge (last session)",
+    "2.6x average volume, +3.32%"
+   ]
+  ],
+  "headlines": [
+   "Asian Stocks Track Wall St Losses On Persistent AI Worries",
+   "India-US trade deal: 17% tariff on Indian exports",
+   "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+   "South Korea Leads Asian Stock Declines After Wall Street Reversal",
+   "Top stocks to watch today: UltraTech Cement, L&T, M&M shares in focus on Tuesday, December 15",
+   "Asia First Look: Santa Delivers Another Lump of Coal as Wall Street Topples Into Correction",
+   "Stock recommendations for 15 December from MarketSmith India",
+   "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "PPLPHARMA",
+     "side": "BUY",
+     "entry": "261.51",
+     "sl": "257.74",
+     "t1": "267.54",
+     "t2": "273.83",
+     "rr": "1.6",
+     "risk": "3.77",
+     "riskpct": "1.44%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 33: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "side": "BUY",
+     "entry": "846.42",
+     "sl": "834.55",
+     "t1": "874.63",
+     "t2": "891.01",
+     "rr": "2.4",
+     "risk": "11.87",
+     "riskpct": "1.40%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 25: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "RBLBANK",
+     "side": "BUY",
+     "entry": "416.66",
+     "sl": "411.85",
+     "t1": "425.90",
+     "t2": "433.11",
+     "rr": "1.9",
+     "risk": "4.81",
+     "riskpct": "1.15%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 29: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "INDUSINDBK",
+     "side": "BUY",
+     "entry": "980.52",
+     "sl": "969.63",
+     "t1": "1,000.80",
+     "t2": "1,017.13",
+     "rr": "1.9",
+     "risk": "10.89",
+     "riskpct": "1.11%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 36: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "ETERNAL",
+     "side": "BUY",
+     "entry": "408.51",
+     "sl": "404.33",
+     "t1": "419.53",
+     "t2": "425.82",
+     "rr": "2.6",
+     "risk": "4.18",
+     "riskpct": "1.02%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 38: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [],
+   "watch_buy": [
+    {
+     "sym": "GAIL",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.24 < 1.5)"
+    },
+    {
+     "sym": "CRAFTSMAN",
+     "conv": 49,
+     "S": 11,
+     "why": "RSI stretched"
+    },
+    {
+     "sym": "DATAPATTNS",
+     "conv": 49,
+     "S": 10.5,
+     "why": "first target too close for the risk (R:R 1.13 < 1.5)"
+    },
+    {
+     "sym": "ASTERDM",
+     "conv": 49,
+     "S": 10,
+     "why": "first target too close for the risk (R:R 1.42 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "26,091.5",
+   "pct": "+0.37%",
+   "premium": "+160 pts",
+   "vs": "+0.62%",
+   "asof": "15 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "SUNPHARMA",
+    "1,991.00",
+    "+3.32%"
+   ],
+   [
+    "HINDALCO",
+    "924.70",
+    "+2.13%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,633.00",
+    "+1.75%"
+   ],
+   [
+    "HDFCLIFE",
+    "602.20",
+    "+1.75%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,616.60",
+    "+1.71%"
+   ]
+  ],
+  "losers": [
+   [
+    "HEROMOTOCO",
+    "5,257.50",
+    "-4.45%"
+   ],
+   [
+    "DRREDDY",
+    "1,367.80",
+    "-3.47%"
+   ],
+   [
+    "TRENT",
+    "3,164.00",
+    "-1.89%"
+   ],
+   [
+    "ITC",
+    "300.60",
+    "-1.60%"
+   ],
+   [
+    "ADANIENT",
+    "2,475.40",
+    "-1.48%"
+   ]
+  ],
+  "shock": [
+   [
+    "HEROMOTOCO",
+    "5,257.50",
+    "2.8x avg vol",
+    "-4.45%"
+   ],
+   [
+    "SUNPHARMA",
+    "1,991.00",
+    "2.6x avg vol",
+    "+3.32%"
+   ],
+   [
+    "ADANIENT",
+    "2,475.40",
+    "1.8x avg vol",
+    "-1.48%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,677",
+     "25,804",
+     "25,925",
+     "26,053",
+     "26,174"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,541",
+     "63,967",
+     "64,325",
+     "64,750",
+     "65,108"
+    ]
+   }
+  ],
+  "est": 0.62,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "LT",
+     "name": "Larsen & Toubro Limited",
+     "headline": "Nvidia buys 14% stake in L&T Group\u2019s AI and data centre firm",
+     "brief": "LTN Compute, valued at about \u20b91,557 crore by Nvidia, plans to build and operate AI data centres, including a Chennai facility equipped with Nvidia GPUs.",
+     "source": "Mint",
+     "time": "14 Dec 22:47",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 134.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/nvidia-buys-stake-l-t-group-ai-data-centre-firm-ltn-compute-vyoma-ai-savills-11797262993072.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.66,
+      "n": 914,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20293,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 0.9614286687394319,
+      "dp": 57.72786803554658,
+      "pct": 1.227814247507902,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "INDIGO",
+     "name": "InterGlobe Aviation Limited",
+     "headline": "InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations",
+     "brief": "IndiGo\u2019s parent, InterGlobe Aviation, closed down 1.4% after a Microsoft Azure outage led to hundreds of flight cancellations.",
+     "source": "Mint",
+     "time": "14 Dec 16:08",
+     "tag": "OPERATIONS",
+     "tone": "",
+     "score": 131.7,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 3,
+     "link": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.07,
+      "n": 881,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 1.6242600069288249,
+      "dp": 49.85661228525025,
+      "pct": 2.754237288135593,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "name": "Apollo Hospitals Enterprise Limited",
+     "headline": "Apollo Hospitals makes Coimbatore foray with land acquisition of \u20b9172 crore",
+     "brief": "With the addition of this proposed 500-bed facility, Apollo\u2019s total bed capacity In Tamil Nadu will increase to approximately 2,650 beds",
+     "source": "BusinessLine",
+     "time": "14 Dec 20:10",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 121.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/apollo-hospitals-makes-coimbatore-foray-with-land-acquisition-of-172-crore/article71814742.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.18,
+      "n": 1020,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 65,
+      "rsi_up": true,
+      "vm": 0.5246782745715466,
+      "dp": 44.000917265892454,
+      "pct": 0.9164420485175202,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "PETRONET",
+     "name": "Petronet LNG Limited",
+     "headline": "Petronet LNG's Qatar supply contract faces 33% volume reduction for 2027",
+     "brief": "QatarEnergy has reduced Petronet LNG's contracted volumes for 2027 by a third, citing damage to production facilities amid regional hostilities and shipping disruptions",
+     "source": "Business Standard",
+     "time": "14 Dec 17:41",
+     "tag": "ORDER",
+     "tone": "",
+     "score": 119.3,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/petronet-lng-s-qatar-supply-contract-faces-33-volume-reduction-for-2027-126121400968_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.18,
+      "n": 1020,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 65,
+      "rsi_up": false,
+      "vm": 0.7761808626132366,
+      "dp": 67.42043461399304,
+      "pct": -0.1447178002894356,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "ULTRACEMCO",
+     "name": "UltraTech Cement Limited",
+     "headline": "UltraTech Cement to invest \u20b913,779 crore in 30 mtpa of new capacity",
+     "brief": "The company\u2019s cement capacity to reach 273 mtpa by FY31",
+     "source": "BusinessLine",
+     "time": "14 Dec 20:28",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 92.3,
+     "also": [
+      "Business Standard",
+      "Mint"
+     ],
+     "n": 4,
+     "link": "https://www.thehindubusinessline.com/companies/ultratech-cement-to-invest-13779-crore-in-30-mtpa-of-new-capacity/article71814559.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.29,
+      "n": 1356,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 50,
+      "rsi_up": false,
+      "vm": 1.4005372839661252,
+      "dp": 54.063885717320304,
+      "pct": -0.12279983626688497,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "BHARATFORG",
+     "name": "Bharat Forge Limited",
+     "headline": "India-Canada trade pact: Why auto component makers Motherson, Bharat Forge could emerge as key beneficiaries",
+     "brief": "India-Canada trade pact could benefit Motherson, Bharat Forge through zero-duty access to Canada, improving export competitiveness and opening opportunities with global automakers.",
+     "source": "Mint",
+     "time": "15 Dec 00:00",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 53.8,
+     "also": [
+      "BusinessLine",
+      "Economic Times"
+     ],
+     "n": 4,
+     "link": "https://www.livemint.com/companies/news/indiacanada-trade-pact-why-auto-component-makers-motherson-bharat-forge-could-emerge-as-key-beneficiaries-explained-11797271229255.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.18,
+      "n": 1020,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 0.3462129856522567,
+      "dp": 36.03417823356976,
+      "pct": 0.395882818685669,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "ADANIPOWER",
+     "name": "Adani Power Limited",
+     "headline": "Adani Power arm incorporates subsidiary Progressive-Gujarat Atomic Energy",
+     "brief": "PGAEL will generate, transmit, and distribute power derived from nuclear and/ or atomic energy",
+     "source": "BusinessLine",
+     "time": "14 Dec 17:00",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 47.5,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/adani-power-arm-incorporates-subsidiary-progressive-gujarat-atomic-energy/article71813714.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.4,
+      "n": 2115,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 37,
+      "rsi_up": false,
+      "vm": 0.3006500039152942,
+      "dp": 37.34056101765901,
+      "pct": -0.5329815303430031,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "BAJFINANCE",
+     "name": "Bajaj Finance Limited",
+     "headline": "Bajaj Finance invests $1 mn in Vaani AI to scale multilingual voice tech",
+     "brief": "The investment complements Bajaj Finance's FinAI strategy, which seeks to embed artificial intelligence across customer acquisition, engagement and servicing through voice AI",
+     "source": "Business Standard",
+     "time": "14 Dec 19:02",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 41.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/bajaj-finance-invests-1-mn-in-vaani-ai-to-scale-multilingual-voice-tech-126121401136_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": 0.5,
+      "p_up": 52,
+      "p_dn": 48,
+      "avg": 0.66,
+      "n": 914,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20293,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 55,
+      "rsi_up": true,
+      "vm": 0.716858610887138,
+      "dp": 53.20032573971455,
+      "pct": 2.1054592882429577,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "TCS",
+     "name": "Tata Consultancy Services Limited",
+     "headline": "TCS leases 4 lakh sq ft office space at Pune's AP4 Tech Park for \u20b9550 cr",
+     "brief": "The 15-year lease covers four floors at AP4 Tech Park in Pune's Wagholi, with a monthly rent of \u20b92.81 crore and a rental escalation of 14.85 per cent every five years",
+     "source": "Business Standard",
+     "time": "14 Dec 18:38",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 41.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/tcs-leases-4-lakh-sq-ft-office-space-at-pune-s-ap4-tech-park-for-550-cr-126121401086_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.18,
+      "n": 1020,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 61,
+      "rsi_up": false,
+      "vm": 0.7186240363433274,
+      "dp": 45.268156387208414,
+      "pct": -0.8801168495561964,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "Here's why Kotak Neo has 'Buy' rating on Tata Motors CV; 'ADD' on CAMS",
+     "brief": "Kotak Neo has a 'Buy' rating on Tata Motors CV with a target price of \u20b9500; the brokerage says price hikes should help offset commodity-led margin pressures for the auto maker.",
+     "source": "Business Standard",
+     "time": "15 Dec 08:04",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 39.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/markets/news/here-s-why-kotak-neo-has-buy-rating-on-tata-motors-cv-add-on-cams-126121500127_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.8,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 53,
+      "avg": 0.32,
+      "n": 495,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 50,
+      "rsi_up": true,
+      "vm": 0.5256410145714556,
+      "dp": 43.282202204096784,
+      "pct": 2.352376380220824,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "WIPRO",
+     "name": "Wipro Limited",
+     "headline": "Wipro incorporates new subsidiary in Hungary",
+     "brief": "The new entity will provide finance services spanning Procure-to-Pay, Order-to-Cash and Record-to-Report, along with supply chain business operations",
+     "source": "BusinessLine",
+     "time": "14 Dec 19:10",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 38.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/wipro-incorporates-new-subsidiary-in-hungary/article71814404.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.2,
+      "ctx": 1.0,
+      "p_up": 52,
+      "p_dn": 47,
+      "avg": 0.44,
+      "n": 669,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20293,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 56,
+      "rsi_up": false,
+      "vm": 0.477700199184935,
+      "dp": 45.36220294973957,
+      "pct": -1.1448282757586323,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "TATAPOWER",
+     "name": "Tata Power Company Limited",
+     "headline": "Tata Power sets up first power sector GCC in Odisha",
+     "brief": "Operational in Bhubaneswar, the GCC has an initial team of 40 professionals",
+     "source": "BusinessLine",
+     "time": "14 Dec 16:17",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/tata-power-sets-up-first-power-sector-gcc-in-odisha/article71813653.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.4,
+      "n": 2115,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 43,
+      "rsi_up": true,
+      "vm": 0.392274793263062,
+      "dp": 38.51825007715932,
+      "pct": 0.7828089025326205,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "IOC",
+     "name": "Indian Oil Corporation Limited",
+     "headline": "IOC, Akasa Air partner to explore sustainable aviation fuel supply in India",
+     "brief": "The agreement comes as India prepares for the phased introduction of SAF in line with international aviation decarbonisation efforts",
+     "source": "BusinessLine",
+     "time": "14 Dec 18:18",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/economy/logistics/ioc-akasa-air-partner-to-explore-sustainable-aviation-fuel-supply-in-india/article71813854.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": 0.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.59,
+      "n": 1696,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 55,
+      "t_n": 20293,
+      "t_avg": -0.17,
+      "edge": -2.4,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 1.219736144266637,
+      "dp": 34.177097580031194,
+      "pct": 0.6855419208884623,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "BEL",
+     "name": "Bharat Electronics Limited",
+     "headline": "Broker\u2019s Call: Bharat Electronics (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "14 Dec 19:03",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 36.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-bharat-electronics-buy/article71813712.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.8,
+      "ctx": 1.0,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.18,
+      "n": 1020,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 9314,
+      "t_avg": 0.02,
+      "edge": -0.3,
+      "rsi": 62,
+      "rsi_up": true,
+      "vm": 0.7170446474313485,
+      "dp": 46.32819812149091,
+      "pct": 0.4054376341521556,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold, Silver Rates Today December 15 Live Updates: Check City-Wise Gold, Silver Prices In Mumbai, Delhi, Chennai And Other Cities",
+     "brief": "In the domestic market, 24-carat gold was priced at Rs 1,25,820 per 10 grams, down Rs 2,190, or 1.71%, from December 13",
+     "source": "NDTV Profit",
+     "time": "15 Dec 06:36",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-15-live-check-city-wise-prices-in-mumbai-delhi-chennai-and-other-cities-gold-silver-prices-comex-commodity-prices-12464798#publisher=newsstand",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.5,
+      "ctx": 0.5,
+      "p_up": 58,
+      "p_dn": 42,
+      "avg": 0.67,
+      "n": 266,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 17056,
+      "t_avg": 0.14,
+      "edge": 2.0,
+      "rsi": 23,
+      "rsi_up": false,
+      "vm": 2.067564732895114,
+      "dp": 22.95611395673914,
+      "pct": -1.6245185061128864,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    },
+    {
+     "sym": "BATAINDIA",
+     "name": "Bata India Limited",
+     "headline": "Aspirations and discretionary spending of the youth have gone up significantly : Bata India MD & CEO Sanjay Rao",
+     "brief": "Bata India aims to double revenues by 2030, bullish on sneaker segment",
+     "source": "BusinessLine",
+     "time": "14 Dec 21:07",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 31.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/aspirations-and-discretionary-spending-of-the-youth-have-gone-up-significantly-bata-india-md-ceo-sanjay-rao/article71812833.ece",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.5,
+      "ctx": 0.5,
+      "p_up": 57,
+      "p_dn": 43,
+      "avg": 0.99,
+      "n": 497,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 17056,
+      "t_avg": 0.14,
+      "edge": 2.0,
+      "rsi": 41,
+      "rsi_up": true,
+      "vm": 1.4129044011273402,
+      "dp": 48.17122747406104,
+      "pct": 1.2772351615326785,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-11"
+     }
+    }
+   ],
+   "since_txt": "Mon 14 Dec, 15:30",
+   "matched": 16,
+   "model": {
+    "test_from": "2026-06-23",
+    "test_base_up": 47,
+    "test_n": 57745,
+    "asof": "2026-12-11",
+    "from": "2025-12-26",
+    "sessions": 237,
+    "cases": 92193,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": false,
+    "breadth": 46.16895874263262
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (15 Dec 2026)",
+ "headline": "Gap-up opening likely - Nifty zone 26,053 - 26,131",
+ "bias_text": "GIFT Nifty 26,091.5 (+160 pts, +0.62% vs Nifty's last close). US: S&P 500 -1.15%, Nasdaq -1.18%, Dow -1.01%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia negative, rupee firmer. Opening call anchored on GIFT Nifty.",
+ "proj": 26092.3,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Gap-up opening likely",
+  "sub": "Indicative Nifty opening zone 26,053 - 26,131"
+ },
+ "mood_score": 0.62,
+ "mood_pic": "bull_roar",
+ "spark": [
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7514999866485595,
+  "headline": "India VIX 14.97 (+0.81%)",
+  "text": "India VIX 14.97 (+0.81%); USD/INR 92.17 (-0.23%); US 10-yr yield 4.86 (-0.49%). India VIX rose 0.8% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,931.50",
+   "pct": "+0.04%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "84.67",
+   "pct": "-0.13%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,712.60",
+   "pct": "+0.62%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.97",
+   "pct": "+0.81%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.170",
+   "pct": "-0.23%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.86",
+   "pct": "-0.49%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "48,499.55",
+   "pct": "-1.01%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "6,984.58",
+   "pct": "-1.15%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "23,308.75",
+   "pct": "-1.18%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,757.70",
+   "pct": "-0.31%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,358.32",
+   "pct": "+0.17%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "58,295.38",
+   "pct": "-0.66%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,087.06",
+   "pct": "-1.10%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,627.85",
+   "pct": "-0.13%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "4,966.15",
+   "pct": "-3.22%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 58,295.38 (-0.66%), Hang Seng 22,087.06 (-1.10%), Shanghai 3,627.85 (-0.13%), Kospi 4,966.15 (-3.22%). Wall Street: Dow 48,499.55 (-1.01%), S&P 500 6,984.58 (-1.15%), Nasdaq 23,308.75 (-1.18%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,925 - 26,053",
+   "r": "26,174 - 26,301",
+   "note": "Gap up expected: yesterday's resistance levels now act as support. Support R1 26,053 / P 25,925; a hold above 26,174 targets 26,301.",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "64,325 - 64,683",
+   "r": "65,108 - 65,533",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 65,108 / R3 65,533; a slide below 64,683 exposes 64,325. (R1 inside the open zone.) Estimated from the Nifty gap.",
+   "flag": "Re-anchored to GIFT open zone"
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Nifty weekly expiry today (Tue 15 Dec 2026). No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "LT (In the news); KOTAKBANK (In the news); PPLPHARMA (Setup: BUY (A+)); RKFORGE (Setup: BUY (A+)); RBLBANK (Setup: BUY (A+)); INDUSINDBK (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Asian Stocks Track Wall St Losses On Persistent AI Worries | India-US trade deal: 17% tariff on Indian exports"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "SUNPHARMA",
+    "pct": "+3.32%"
+   },
+   {
+    "sym": "HINDALCO",
+    "pct": "+2.13%"
+   },
+   {
+    "sym": "BAJAJ-AUTO",
+    "pct": "+1.75%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "HEROMOTOCO",
+    "pct": "-4.45%"
+   },
+   {
+    "sym": "DRREDDY",
+    "pct": "-3.47%"
+   },
+   {
+    "sym": "TRENT",
+    "pct": "-1.89%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
