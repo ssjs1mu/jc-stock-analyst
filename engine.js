@@ -678,7 +678,9 @@ function buildMatrix(R) {
     review: 'Re-assess in 5–20 sessions or on a close beyond the stop.', notes: [].concat(wp.earnings ? ['Results due in ' + wp.earnings.days + ' days — gap risk inside the window'] : [], res.weak ? ['Recent business results are weak — treat as a momentum trade only, keep the stop tight and do not average down'] : []) });
   // 3-5 horizon-weighted
   const zs = (a) => (a.length ? a.map((z) => '₹' + fmt(z.v)).join(' / ') : '—');
-  const risk = Lg.plan.weeklyRisk != null ? 'Weekly close < ₹' + fmt(Lg.plan.weeklyRisk) : 'Price already below both trend lines', riskSub = Lg.plan.weeklyRisk != null ? pc(Lg.plan.weeklyRisk) + ' from CMP' : '';
+  /* the risk line must sit below the lowest accumulate zone (fix 15 Dec 2026: TFCILTD showed zone = risk = ₹115.61) */
+  const zMin = Lg.plan.zones && Lg.plan.zones.length ? Math.min(...Lg.plan.zones.map((z) => z.v)) : null, wRisk = Lg.plan.weeklyRisk != null && zMin != null && Lg.plan.weeklyRisk >= zMin * 0.99 ? zMin * 0.95 : Lg.plan.weeklyRisk;
+  const risk = wRisk != null ? 'Weekly close < ₹' + fmt(wRisk) : 'Price already below both trend lines', riskSub = wRisk != null ? pc(wRisk) + ' from CMP' : '';
   const cov = Math.min(1, Lg.ft.cnt / 12);
   const zoneChips = (k) => Lg.plan.zones.slice(0, k).map((z) => lv('Accumulate · ' + z.label, z.v, pc(z.v) + ' from CMP'));
   [
@@ -1623,9 +1625,11 @@ function printPDF() {
   const d = f.contentWindow.document; d.open(); d.write(html); d.close();
   const t0 = document.title; setTimeout(() => { try { document.title = f.contentDocument.title; f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { alert('Print failed: ' + e.message); } setTimeout(() => { document.title = t0; }, 1500); }, 600);
 }
-function runSelected() { const v = ($('rptSel') || {}).value || 'summary'; if (v === 'xray') { const s = $('symbolInput').value.trim(); if (!s) { alert('Type a symbol first.'); return; } const ex = $('exchangeInput').value; window.jcXray(/\.(NS|BO)$/.test(s.toUpperCase()) || /^[\^]/.test(s) ? s : (ex === 'BO' ? 'BSE:' : '') + s); return; } if (v === 'deep') { window.open('deep/?sym=' + encodeURIComponent(($('symbolInput').value || '').trim()) + '&ex=' + $('exchangeInput').value, '_blank'); return; } runAnalysis(v); }
+/* one place for stock reports (Joshi, 15 Dec 2026): every stock report opens the Pivot Calculator's Stock Research Report in jcgg-dashboard */
+function openCalcReport(sym, ex) { sym = String(sym || '').trim().toUpperCase().replace(/\.(NS|BO)$/, ''); if (!sym) { alert('Type a symbol first.'); return; } location.href = '../jcgg-dashboard/calculator.html#' + encodeURIComponent(sym) + ':' + (ex === 'BO' ? 'BO' : 'NS'); }
+function runSelected() { const v = ($('rptSel') || {}).value || 'calc'; if (v === 'calc' || RPT[v]) { openCalcReport($('symbolInput').value, $('exchangeInput').value); return; } if (v === 'xray') { const s = $('symbolInput').value.trim(); if (!s) { alert('Type a symbol first.'); return; } const ex = $('exchangeInput').value; window.jcXray(/\.(NS|BO)$/.test(s.toUpperCase()) || /^[\^]/.test(s) ? s : (ex === 'BO' ? 'BSE:' : '') + s); return; } if (v === 'deep') { window.open('deep/?sym=' + encodeURIComponent(($('symbolInput').value || '').trim()) + '&ex=' + $('exchangeInput').value, '_blank'); return; } runAnalysis(v); }
 window.runSelected = runSelected;
-function loadSymbol(sym) { $('symbolInput').value = symBase(sym); $('exchangeInput').value = symEx(sym); showTab('pSummary'); window.scrollTo({ top: 0, behavior: 'smooth' }); runAnalysis(); }
+function loadSymbol(sym) { if (!/^\^/.test(String(sym))) { openCalcReport(symBase(sym), symEx(sym)); return; } $('symbolInput').value = symBase(sym); $('exchangeInput').value = symEx(sym); showTab('pSummary'); window.scrollTo({ top: 0, behavior: 'smooth' }); runAnalysis(); }
 async function feed(name, fn) { const tr = {}; try { const d = await fn(tr); return { name, ok: d != null, data: d, via: tr.via }; } catch (e) { return { name, ok: false, data: null, err: (e && e.message) || String(e) }; } }
 function upProgress(msg, label, d, t) {
   const pc = t ? Math.min(100, Math.round(d * 100 / t)) : 0;

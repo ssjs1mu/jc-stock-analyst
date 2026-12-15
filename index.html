@@ -164,11 +164,7 @@
       <input id="symbolInput" type="text" placeholder="Symbol e.g. RELIANCE" autocomplete="off">
       <select id="exchangeInput"><option value="NS">NSE</option><option value="BO">BSE</option></select>
       <select id="rptSel" title="Which report to generate — one at a time, to save data quota">
-        <option value="master">📑 Master report (3-page PDF)</option>
-        <option value="intraday">Intraday report</option>
-        <option value="swing">Short-term report</option>
-        <option value="long">Long-term report</option>
-        <option value="summary">⚡ Quick summary</option>
+        <option value="calc">📑 Stock Research Report (Pivot Calculator)</option>
         <option value="xray">🔍 X-ray (live)</option>
         <option value="deep">🔬 Deep research</option>
         <option value="deliv">📦 Accumulation &amp; Exit (delivery)</option>
@@ -223,7 +219,7 @@
 <script src="visitors.js?v=3"></script>
 <script src="treegrow.js?v=1"></script>
 <script src="calls_engine.js?v=3"></script>
-<script src="engine.js?v=30"></script>
+<script src="engine.js?v=31"></script>
 <script>/* your Live rows of the Rules tab (master sheet) -> calls engine; backend first, else the saved copy */(function(){if(!window.JCE)return;var ok=function(j){if(j&&Array.isArray(j.rules)){JCE.setRules(j.rules);return 1}};var be=(typeof getBackend==="function"&&getBackend())||"";var gh=function(){return fetch("data/rules.json",{cache:"no-store"}).then(function(r){return r.json()}).then(ok).catch(function(){})};(be?fetch(be+(be.indexOf("?")<0?"?":"&")+"action=rules",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(!ok(j))return gh()}).catch(gh):gh())})()</script>
 <script src="setup.js?v=2"></script>
 <script src="analyzer.js?v=5"></script>
@@ -236,7 +232,7 @@
 <script>if(!window.JC_LEAN)document.write('<script src="fiidii.js?v=2"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="calls.js?v=15"><\/script>')</script>
 <script src="xray.js?v=12"></script>
-<script src="master.js?v=13"></script>
+<script src="master.js?v=14"></script>
 <script>if(!window.JC_LEAN)document.write('<script src="bigfish.js?v=4"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="radarcore.js?v=1"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="radar.js?v=9"><\/script>')</script>

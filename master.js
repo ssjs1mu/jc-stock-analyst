@@ -24,6 +24,8 @@
     const spl = Object.values(ev.splits || {}).map((s) => ({ ts: s.date * 1000, num: s.numerator, den: s.denominator, txt: s.splitRatio })).filter((s) => s.ts >= cutoff).sort((a, b) => b.ts - a.ts);
     return { div, spl };
   }
+  /* F&O membership for the options table (data/fno_oi.json, NSE option chains) - a cash-only stock gets no option structures */
+  let FNO_SET = null; fetch('data/fno_oi.json?x=' + Math.floor(Date.now() / 864e5)).then((r) => r.json()).then((j) => { if (j && j.stocks && Object.keys(j.stocks).length > 50) FNO_SET = new Set(Object.keys(j.stocks)); }).catch(() => {});
   async function fetchPeers(ySym) {
     const suf = ySym.slice(ySym.lastIndexOf('.')), r = (o) => (o && o.raw != null ? o.raw : null);
     let myInd = null, mySec = null; try { const me = await fetchSummary(ySym); myInd = me.assetProfile && me.assetProfile.industry; mySec = me.assetProfile && me.assetProfile.sector; } catch (e) {}
@@ -39,7 +41,7 @@
     const ok = rows.filter(Boolean);
     let pick = myInd ? ok.filter((x) => x.ind === myInd) : [], basis = 'same industry (' + myInd + ')';
     if (pick.length < 3 && mySec) { const more = ok.filter((x) => x.sec === mySec && !pick.includes(x)); if (pick.length + more.length >= 2) { pick = pick.concat(more); basis = pick.length ? 'same industry first, then same sector (' + mySec + ')' : 'same sector (' + mySec + ')'; } }
-    if (!pick.length) pick = ok.slice(0, 5), basis = 'nearest similar names (industry not confirmed)';
+    if (!pick.length) return null;   /* no confirmed same-industry / same-sector names: show no peer table rather than unrelated stocks (fix 15 Dec 2026) */
     return pick.length ? { rows: pick.slice(0, 6), basis } : null;
   }
 
@@ -284,6 +286,7 @@
     return tbl(['Plan', 'Entry zone', 'Stop', 'Target 1', 'Target 2', 'Target 3', 'Reward : risk (T1 · T2 · T3)', 'Review'], rows, 'grid', ['9%', '15%', '13%', '12%', '12%', '13%', '14%', '12%']) + test;
   }
   function optionsTable(R) {
+    if (FNO_SET && !FNO_SET.has(String(R.sym || '').toUpperCase())) return note(E(R.sym) + ' is not in the F&amp;O segment — no option structures (cash only).');
     const T = ticket(R); if (!T) return '';
     const st = stepFor(R.cmp), rd = (v) => Math.round(v / st) * st, atm = rd(R.cmp), up = rd(T.T2 > R.cmp + st ? T.T2 : T.T3 || T.T2), dn = rd(T.S), dn2 = dn - st * 2;
     const rows = [['<b>Bull call spread</b>', `Buy ${atm} CE / Sell ${up} CE`, 'Swing long toward Target 2', `Risk = net debit; profit capped at ₹${f0(Math.max(0, up - atm))} less debit`],
