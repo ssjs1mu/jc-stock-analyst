@@ -1,0 +1,1080 @@
+{
+ "book": {
+  "flows": {
+   "date": "14 Dec",
+   "fii": 1741.99,
+   "dii": 812.33
+  },
+  "pcr": {
+   "pcr": 0.8154621585532713,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "16 Dec 2026",
+  "date_iso": "2026-12-16",
+  "mood": {
+   "key": "bear",
+   "label": "Weak start likely",
+   "sub": "Indicative Nifty opening zone 25,807 - 25,885"
+  },
+  "label": "Weak start likely",
+  "zone": "25,807 - 25,885",
+  "headline": "Weak start likely - Nifty zone 25,807 - 25,885",
+  "open_text": "Wall Street weak, Asia negative, crude easing. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25227.94921875,
+   25514.30078125,
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5
+  ],
+  "proj": 25845.9,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,931.50",
+    "pct": "+0.04%",
+    "pts": "+9.70"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "84,602.55",
+    "pct": "-0.00%",
+    "pts": "-2.64"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "64,391.65",
+    "pct": "-0.25%",
+    "pts": "-161.25"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,223.10",
+    "pct": "-0.02%",
+    "pts": "-4.15"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,677 - 25,804",
+    "r": "26,053 - 26,174",
+    "note": "A sustained move above 26,053 opens up 26,174; a slide below 25,804 would expose 25,677.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "63,541 - 63,967",
+    "r": "64,750 - 65,108",
+    "note": "A sustained move above 64,750 opens up 65,108; a slide below 63,967 would expose 63,541.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "47,713.51",
+    "pct": "-1.62%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "6,893.46",
+    "pct": "-1.30%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "23,106.43",
+    "pct": "-0.87%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,757.70",
+    "pct": "-0.31%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,358.32",
+    "pct": "+0.17%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "57,484.78",
+    "pct": "-2.04%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "21,805.34",
+    "pct": "-2.36%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,615.43",
+    "pct": "-0.47%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "4,984.55",
+    "pct": "-2.86%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "82.20",
+    "pct": "-3.04%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "76.42",
+    "pct": "-1.42%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,702.20",
+    "pct": "+0.34%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "91.980",
+    "pct": "-0.22%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.94",
+    "pct": "+0.02%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.84",
+    "pct": "-0.41%"
+   }
+  ],
+  "vix": {
+   "level": "14.97",
+   "pct": "+0.81%",
+   "gauge": 0.7514999866485595,
+   "text": "India VIX 14.97 (+0.81%); USD/INR 91.98 (-0.22%); US 10-yr yield 4.84 (-0.41%). India VIX rose 0.8% - hedging demand up."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 17 Dec 2026.",
+   "Results today (1 companies): OSIAHYPER."
+  ],
+  "watch": [
+   [
+    "HDFCBANK",
+    "In the news",
+    "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, D"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Forget P/E Rerating. Kotak Neo Says Earnings Will Decide India's Next Stock Market Rally"
+   ],
+   [
+    "ICICIBANK",
+    "In the news",
+    "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, "
+   ],
+   [
+    "SUNPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 1,997.1, stop 1,980.1, target 2,025.4"
+   ],
+   [
+    "MINDACORP",
+    "Setup: BUY (A+)",
+    "Entry 798.8, stop 778.0, target 838.0"
+   ],
+   [
+    "NEULANDLAB",
+    "Setup: BUY (A+)",
+    "Entry 23,421.5, stop 22,910.1, target 24,203.3"
+   ],
+   [
+    "PPLPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 266.2, stop 262.7, target 273.9"
+   ],
+   [
+    "LT",
+    "Volume surge (last session)",
+    "2.1x average volume, +2.05%"
+   ]
+  ],
+  "headlines": [
+   "Asian Stocks Slide 1.9% as AI Jitters, Fed Rate-Hike Bets Lift Dollar to 2025 High",
+   "GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns...",
+   "Asian Stocks Fall on AI Jitters, Inflation Worries",
+   "D-Street braces for gap-down opening on negative GIFT Nifty cues",
+   "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+   "Dow wipes out 2026 gains, KOSPI sinks below 4,900: Nvidia\u2019s slide spooks global markets",
+   "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16",
+   "Two Straight Losses on Wall Street Trigger Selloff; Taiwan Stocks Open Lower and Slide, at One Point Dropping Nearly 700 Points..."
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "SUNPHARMA",
+     "side": "BUY",
+     "entry": "1,997.07",
+     "sl": "1,980.09",
+     "t1": "2,025.40",
+     "t2": "2,055.00",
+     "rr": "1.7",
+     "risk": "16.98",
+     "riskpct": "0.85%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 35: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "MINDACORP",
+     "side": "BUY",
+     "entry": "798.83",
+     "sl": "777.97",
+     "t1": "838.03",
+     "t2": "878.07",
+     "rr": "1.9",
+     "risk": "20.86",
+     "riskpct": "2.61%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "NEULANDLAB",
+     "side": "BUY",
+     "entry": "23,421.46",
+     "sl": "22,910.12",
+     "t1": "24,203.33",
+     "t2": "25,006.67",
+     "rr": "1.5",
+     "risk": "511.34",
+     "riskpct": "2.18%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 31: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "PPLPHARMA",
+     "side": "BUY",
+     "entry": "266.16",
+     "sl": "262.75",
+     "t1": "273.94",
+     "t2": "279.05",
+     "rr": "2.3",
+     "risk": "3.41",
+     "riskpct": "1.28%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "TATACOMM",
+     "side": "BUY",
+     "entry": "1,904.62",
+     "sl": "1,864.20",
+     "t1": "1,973.40",
+     "t2": "2,004.77",
+     "rr": "1.7",
+     "risk": "40.42",
+     "riskpct": "2.12%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 23: developing trend"
+     ]
+    }
+   ],
+   "sell": [],
+   "watch_buy": [
+    {
+     "sym": "ASTERDM",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.49 < 1.5)"
+    },
+    {
+     "sym": "360ONE",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.25 < 1.5)"
+    },
+    {
+     "sym": "FORCEMOT",
+     "conv": 49,
+     "S": 11,
+     "why": "RSI stretched"
+    },
+    {
+     "sym": "DOMS",
+     "conv": 49,
+     "S": 10,
+     "why": "first target too close for the risk (R:R 1.34 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,847.0",
+   "pct": "+0.18%",
+   "premium": "-84 pts",
+   "vs": "-0.33%",
+   "asof": "16 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "SUNPHARMA",
+    "2,042.60",
+    "+2.59%"
+   ],
+   [
+    "LT",
+    "4,261.00",
+    "+2.05%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,352.00",
+    "+1.80%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,633.00",
+    "+1.75%"
+   ],
+   [
+    "EICHERMOT",
+    "8,460.00",
+    "+1.59%"
+   ]
+  ],
+  "losers": [
+   [
+    "INFY",
+    "1,164.10",
+    "-2.11%"
+   ],
+   [
+    "POWERGRID",
+    "263.50",
+    "-1.77%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,837.90",
+    "-1.32%"
+   ],
+   [
+    "BRITANNIA",
+    "4,898.00",
+    "-1.23%"
+   ],
+   [
+    "KOTAKBANK",
+    "516.20",
+    "-1.19%"
+   ]
+  ],
+  "shock": [
+   [
+    "LT",
+    "4,261.00",
+    "2.1x avg vol",
+    "+2.05%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,042.60",
+    "1.8x avg vol",
+    "+2.59%"
+   ],
+   [
+    "TECHM",
+    "958.35",
+    "1.6x avg vol",
+    "+0.99%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,677",
+     "25,804",
+     "25,925",
+     "26,053",
+     "26,174"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "63,541",
+     "63,967",
+     "64,325",
+     "64,750",
+     "65,108"
+    ]
+   }
+  ],
+  "est": -0.33,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "HDFC Bank appoints Anshula Kant, two others as new independent directors",
+     "brief": "The appointments come ahead of the completion of the tenures of existing independent directors Sandeep Parekh and M D Ranganath in January and are subject to shareholders' approval",
+     "source": "Business Standard",
+     "time": "15 Dec 19:38",
+     "tag": "MANAGEMENT",
+     "tone": "",
+     "score": 142.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 8978,
+      "t_avg": 0.02,
+      "edge": -0.2,
+      "rsi": 66,
+      "rsi_up": false,
+      "vm": 0.9518301712870133,
+      "dp": 43.06261032530505,
+      "pct": -0.09142857142856624,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.63,
+      "flow": "OUT",
+      "sec": "Financial Services",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD",
+     "brief": "Infosys Q3 results date 2027: Infosys has announced that a board meeting will take place on January 12 and 13 to approve the financial results for the December quarter.",
+     "source": "Mint",
+     "time": "15 Dec 18:54",
+     "tag": "RESULTS",
+     "tone": "",
+     "score": 133.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.14,
+      "n": 1946,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 8978,
+      "t_avg": 0.02,
+      "edge": -0.2,
+      "rsi": 49,
+      "rsi_up": false,
+      "vm": 0.7156323266795309,
+      "dp": 48.565126063945286,
+      "pct": -2.1106626303397356,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.5,
+      "flow": "MIXED",
+      "sec": "Digital",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "NYKAA",
+     "name": "FSN E-Commerce Ventures Limited",
+     "headline": "Nykaa to acquire 55% stake in Deepika Padukone\u2019s skincare brand 82\u00b0E for \u20b940.4 crore",
+     "brief": "The acquisition will bring the skincare label into Nykaa\u2019s House of Nykaa portfolio, with Padukone collaborating on its relaunch",
+     "source": "BusinessLine",
+     "time": "16 Dec 05:30",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 123.9,
+     "also": [
+      "Mint"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/nykaa-to-acquire-55-stake-in-deepika-padukones-skincare-brand-82e-for-404-crore/article71820046.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.5,
+      "ctx": -1.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.07,
+      "n": 1944,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3017,
+      "t_avg": 0.02,
+      "edge": -1.0,
+      "rsi": 59,
+      "rsi_up": true,
+      "vm": 0.4967623230077773,
+      "dp": 57.89043987917274,
+      "pct": 1.8653690186536995,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.56,
+      "flow": "MIXED",
+      "sec": "Digital",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "name": "Wockhardt Limited",
+     "headline": "Wockhardt launches USFDA-approved Zaynich antibiotic in India at 80% discount to US price",
+     "brief": "Zaynich is an intravenous antibiotic recommended for treatment of complicated urinary tract infections in adults, and the company is looking to take the product to other international markets",
+     "source": "BusinessLine",
+     "time": "15 Dec 19:19",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 116.8,
+     "also": [
+      "Mint"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/wockhardt-launches-usfda-approved-zaynich-antibiotic-in-india-at-80-discount-to-us-price/article71816916.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.07,
+      "n": 1944,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3017,
+      "t_avg": 0.02,
+      "edge": -1.0,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.5808434938696875,
+      "dp": 35.721226040102465,
+      "pct": 1.215871230150141,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Pharma",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Maruti Suzuki hikes prices up to \u20b930,000 effective January 2027",
+     "brief": "This is the fifth such price hike within the current financial year due to sustained increases in input costs",
+     "source": "BusinessLine",
+     "time": "15 Dec 20:20",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 56.5,
+     "also": [
+      "Business Standard",
+      "Mint"
+     ],
+     "n": 3,
+     "link": "https://www.thehindubusinessline.com/companies/maruti-suzuki-hikes-prices-up-to-30000-effective-january-2027/article71818672.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.0,
+      "ctx": -0.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3017,
+      "t_avg": 0.02,
+      "edge": -1.0,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 0.8585110371147475,
+      "dp": 54.115301229605485,
+      "pct": -0.014646649578908825,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 0.42,
+      "flow": "MIXED",
+      "sec": "Auto",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "BHARTIARTL",
+     "name": "Bharti Airtel Limited",
+     "headline": "Delhi HC asks Airtel to preserve call records of Sunjay Kapur, Priya Kapur in will dispute",
+     "brief": "The court directed Airtel to retain the records for 21 March 2025 after Sunjay Kapur\u2019s children sought them to establish whether he and Priya were present at the Gurugram office where the disputed will was allegedly signed.",
+     "source": "Mint",
+     "time": "15 Dec 20:28",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 43.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/delhi-hc-asks-airtel-to-preserve-call-records-of-sunjay-kapur-priya-kapur-in-will-dispute-11797339290230.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 3428,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 8978,
+      "t_avg": 0.02,
+      "edge": -0.2,
+      "rsi": 46,
+      "rsi_up": true,
+      "vm": 1.0135674483088748,
+      "dp": 53.94841005286405,
+      "pct": 0.2430193919555667,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.47,
+      "flow": "MIXED",
+      "sec": "Digital",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "TVSMOTOR",
+     "name": "TVS Motor Company Limited",
+     "headline": "TVS Motor Company to invest \u20b9500 crore in Times Cricket LLP, the vehicle set to buy RCB",
+     "brief": "Strategic investment in one of India\u2019s most celebrated sporting franchises",
+     "source": "BusinessLine",
+     "time": "15 Dec 18:33",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 39.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/tvs-motor-company-to-invest-500-crore-in-royal-challenges-bengaluru-through-times-cricket-llp/article71817415.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.07,
+      "n": 1944,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3017,
+      "t_avg": 0.02,
+      "edge": -1.0,
+      "rsi": 54,
+      "rsi_up": true,
+      "vm": 0.835709843941117,
+      "dp": 33.300015274498826,
+      "pct": 1.940774487471522,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.78,
+      "flow": "MIXED",
+      "sec": "Auto",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "VOLTAS",
+     "name": "Voltas Limited",
+     "headline": "Broker\u2019s call: Voltas (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "15 Dec 17:08",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 32.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-voltas-buy/article71817766.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 8978,
+      "t_avg": 0.02,
+      "edge": -0.2,
+      "rsi": 61,
+      "rsi_up": false,
+      "vm": 0.6922944721616681,
+      "dp": 44.277159156072074,
+      "pct": -0.0889751678395138,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.63,
+      "flow": "MIXED",
+      "sec": "Consumer Durables",
+      "asof": "2026-12-15"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 16: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Bengaluru, Chennai And Hyderabad",
+     "brief": "Gold prices declined on December 16 due to concerns over potential Federal Reserve rate hikes.",
+     "source": "NDTV Profit",
+     "time": "16 Dec 07:06",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 32.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-16-check-24k-22k-and-18k-gold-prices-in-mumbai-delhi-bengaluru-chennai-and-hyderabad-12470153#publisher=newsstand",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.6,
+      "ctx": -1.5,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.57,
+      "n": 189,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 21712,
+      "t_avg": -0.16,
+      "edge": -2.2,
+      "rsi": 24,
+      "rsi_up": true,
+      "vm": 1.3647099146179686,
+      "dp": 21.295079103887627,
+      "pct": 1.5543121058708587,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-15"
+     }
+    }
+   ],
+   "since_txt": "Tue 15 Dec, 15:30",
+   "matched": 9,
+   "model": {
+    "test_from": "2026-06-24",
+    "test_base_up": 47,
+    "test_n": 58263,
+    "asof": "2026-12-15",
+    "from": "2025-12-26",
+    "sessions": 239,
+    "cases": 93211,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 43.614931237721024
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (16 Dec 2026)",
+ "headline": "Weak start likely - Nifty zone 25,807 - 25,885",
+ "bias_text": "GIFT Nifty 25,847.0 (-84 pts, -0.33% vs Nifty's last close). US: S&P 500 -1.30%, Nasdaq -0.87%, Dow -1.62%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia negative, crude easing. Opening call anchored on GIFT Nifty.",
+ "proj": 25845.9,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 25,807 - 25,885"
+ },
+ "mood_score": -0.33,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  25227.94921875,
+  25514.30078125,
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7514999866485595,
+  "headline": "India VIX 14.97 (+0.81%)",
+  "text": "India VIX 14.97 (+0.81%); USD/INR 91.98 (-0.22%); US 10-yr yield 4.84 (-0.41%). India VIX rose 0.8% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,931.50",
+   "pct": "+0.04%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "82.20",
+   "pct": "-3.04%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,702.20",
+   "pct": "+0.34%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.97",
+   "pct": "+0.81%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "91.980",
+   "pct": "-0.22%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.84",
+   "pct": "-0.41%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "47,713.51",
+   "pct": "-1.62%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "6,893.46",
+   "pct": "-1.30%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "23,106.43",
+   "pct": "-0.87%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,757.70",
+   "pct": "-0.31%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,358.32",
+   "pct": "+0.17%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "57,484.78",
+   "pct": "-2.04%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "21,805.34",
+   "pct": "-2.36%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,615.43",
+   "pct": "-0.47%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "4,984.55",
+   "pct": "-2.86%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 57,484.78 (-2.04%), Hang Seng 21,805.34 (-2.36%), Shanghai 3,615.43 (-0.47%), Kospi 4,984.55 (-2.86%). Wall Street: Dow 47,713.51 (-1.62%), S&P 500 6,893.46 (-1.30%), Nasdaq 23,106.43 (-0.87%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,677 - 25,804",
+   "r": "26,053 - 26,174",
+   "note": "A sustained move above 26,053 opens up 26,174; a slide below 25,804 would expose 25,677.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "63,541 - 63,967",
+   "r": "64,750 - 65,108",
+   "note": "A sustained move above 64,750 opens up 65,108; a slide below 63,967 would expose 63,541.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 17 Dec 2026. Results today (1 companies): OSIAHYPER."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "HDFCBANK (In the news); KOTAKBANK (In the news); ICICIBANK (In the news); SUNPHARMA (Setup: BUY (A+)); MINDACORP (Setup: BUY (A+)); NEULANDLAB (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Asian Stocks Slide 1.9% as AI Jitters, Fed Rate | GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plu"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "SUNPHARMA",
+    "pct": "+2.59%"
+   },
+   {
+    "sym": "LT",
+    "pct": "+2.05%"
+   },
+   {
+    "sym": "HEROMOTOCO",
+    "pct": "+1.80%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "INFY",
+    "pct": "-2.11%"
+   },
+   {
+    "sym": "POWERGRID",
+    "pct": "-1.77%"
+   },
+   {
+    "sym": "ADANIPORTS",
+    "pct": "-1.32%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
