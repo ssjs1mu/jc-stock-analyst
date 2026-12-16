@@ -10,9 +10,12 @@
    "files": [
     {
      "name": "Market_News_2026-11-05.pdf",
-     "path": "reports/premarket-news/Market_News_2026-11-05.pdf",
+     "path": "https://drive.google.com/file/d/1eEgRkuoO_ivMJcIYbwqoP0p4fVv3T6VI/view",
      "type": "pdf",
-     "bytes": 367197
+     "bytes": 367197,
+     "drive": "https://drive.google.com/file/d/1eEgRkuoO_ivMJcIYbwqoP0p4fVv3T6VI/view",
+     "drive_id": "1eEgRkuoO_ivMJcIYbwqoP0p4fVv3T6VI",
+     "site_path": "reports/premarket-news/Market_News_2026-11-05.pdf"
     },
     {
      "name": "Market_News_2026-11-05.json",
@@ -31,9 +34,12 @@
    "files": [
     {
      "name": "Market_News_2026-11-04.pdf",
-     "path": "reports/premarket-news/Market_News_2026-11-04.pdf",
+     "path": "https://drive.google.com/file/d/1n5MfmTJ4NlZUsyt-bC_qaj_pqIcIWjy6/view",
      "type": "pdf",
-     "bytes": 368195
+     "bytes": 368195,
+     "drive": "https://drive.google.com/file/d/1n5MfmTJ4NlZUsyt-bC_qaj_pqIcIWjy6/view",
+     "drive_id": "1n5MfmTJ4NlZUsyt-bC_qaj_pqIcIWjy6",
+     "site_path": "reports/premarket-news/Market_News_2026-11-04.pdf"
     },
     {
      "name": "Market_News_2026-11-04.json",
