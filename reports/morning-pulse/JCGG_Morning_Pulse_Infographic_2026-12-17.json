@@ -1,0 +1,1383 @@
+{
+ "book": {
+  "flows": {
+   "date": "16 Dec",
+   "fii": 1984.41,
+   "dii": -426.36
+  },
+  "pcr": {
+   "pcr": 0.5957728473622906,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "17 Dec 2026",
+  "date_iso": "2026-12-17",
+  "mood": {
+   "key": "bear",
+   "label": "Weak start likely",
+   "sub": "Indicative Nifty opening zone 25,567 - 25,644"
+  },
+  "label": "Weak start likely",
+  "zone": "25,567 - 25,644",
+  "headline": "Weak start likely - Nifty zone 25,567 - 25,644",
+  "open_text": "Wall Street firm, Asia positive. Carry-over: Nifty's -0.90% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's -0.90% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   25800.599609375,
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875
+  ],
+  "proj": 25605.1,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,666.70",
+    "pct": "-0.90%",
+    "pts": "-233.90"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,537.32",
+    "pct": "-1.09%",
+    "pts": "-922.59"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,250.95",
+    "pct": "-1.30%",
+    "pts": "-830.80"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,001.40",
+    "pct": "-0.82%",
+    "pts": "-199.10"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,332 - 25,485",
+    "r": "25,728 - 25,819",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance P 25,728 / R1 25,819; a slide below 25,485 exposes 25,332. (S1, Prev low inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,505 - 62,878",
+    "r": "63,816 - 64,382",
+    "note": "A sustained move above 63,816 opens up 64,382; a slide below 62,878 would expose 62,505.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "47,916.42",
+    "pct": "+0.43%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "6,974.08",
+    "pct": "+1.17%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "23,448.50",
+    "pct": "+1.48%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,496.60",
+    "pct": "-1.02%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "24,823.37",
+    "pct": "-1.27%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "59,513.43",
+    "pct": "+2.55%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "21,886.10",
+    "pct": "-0.32%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,625.79",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,149.71",
+    "pct": "+2.18%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "85.91",
+    "pct": "-0.31%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "79.58",
+    "pct": "+1.58%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,696.20",
+    "pct": "+1.58%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.080",
+    "pct": "+0.08%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.47",
+    "pct": "-0.14%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.89",
+    "pct": "+1.16%"
+   }
+  ],
+  "vix": {
+   "level": "14.58",
+   "pct": "+2.32%",
+   "gauge": 0.7710000038146972,
+   "text": "India VIX 14.58 (+2.32%); USD/INR 92.08 (+0.08%); US 10-yr yield 4.89 (+1.16%). India VIX rose 2.3% - hedging demand up."
+  },
+  "events": [
+   "Sensex weekly expiry today (Thu 17 Dec 2026).",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "MARUTI",
+    "In the news",
+    "Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thurs"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade"
+   ],
+   [
+    "SUNPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 2,049.2, stop 2,028.2, target 2,081.3"
+   ],
+   [
+    "NEULANDLAB",
+    "Setup: BUY (A+)",
+    "Entry 23,546.2, stop 23,196.7, target 24,175.0"
+   ],
+   [
+    "CUPID",
+    "Setup: BUY (A+)",
+    "Entry 445.3, stop 435.0, target 462.1"
+   ],
+   [
+    "INOXINDIA",
+    "Setup: BUY (A+)",
+    "Entry 2,407.7, stop 2,371.8, target 2,509.2"
+   ],
+   [
+    "LT",
+    "Volume surge (last session)",
+    "2.3x average volume, +0.68%"
+   ]
+  ],
+  "headlines": [
+   "Stocks to watch: Kwality Walls, Patanjali, Dodla Dairy, HG Infra & more",
+   "GIFT Nifty Falls 115 Points As Indian Stock Market Likely To Open Lower Amid Mixed Global Cues",
+   "Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thursday, Dec 17",
+   "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gol Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17",
+   "Stocks rally ahead on cues from Wall Street, central banks loom",
+   "Markets slide nearly 1% as farm-loan relief, US rate worries hit sentiment",
+   "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Stock Market Prediction for Tomorrow: Why It Fell, 17 Dec 2026"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "SUNPHARMA",
+     "side": "BUY",
+     "entry": "2,049.23",
+     "sl": "2,028.19",
+     "t1": "2,081.32",
+     "t2": "2,107.99",
+     "rr": "1.5",
+     "risk": "21.04",
+     "riskpct": "1.03%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "NEULANDLAB",
+     "side": "BUY",
+     "entry": "23,546.23",
+     "sl": "23,196.75",
+     "t1": "24,175.00",
+     "t2": "24,599.52",
+     "rr": "1.8",
+     "risk": "349.48",
+     "riskpct": "1.48%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 33: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "side": "BUY",
+     "entry": "445.30",
+     "sl": "435.05",
+     "t1": "462.11",
+     "t2": "474.13",
+     "rr": "1.6",
+     "risk": "10.25",
+     "riskpct": "2.30%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 35: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "side": "BUY",
+     "entry": "2,407.70",
+     "sl": "2,371.75",
+     "t1": "2,509.20",
+     "t2": "2,563.12",
+     "rr": "2.8",
+     "risk": "35.95",
+     "riskpct": "1.49%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "side": "BUY",
+     "entry": "9,645.51",
+     "sl": "9,547.81",
+     "t1": "9,849.67",
+     "t2": "9,959.81",
+     "rr": "2.1",
+     "risk": "97.70",
+     "riskpct": "1.01%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 40: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [
+    {
+     "sym": "MANAPPURAM",
+     "side": "SELL",
+     "entry": "254.40",
+     "sl": "258.35",
+     "t1": "246.60",
+     "t2": "240.67",
+     "rr": "2.0",
+     "risk": "3.95",
+     "riskpct": "1.55%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 29: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "PATANJALI",
+     "side": "SELL",
+     "entry": "318.06",
+     "sl": "331.45",
+     "t1": "296.83",
+     "t2": "275.07",
+     "rr": "1.6",
+     "risk": "13.39",
+     "riskpct": "4.21%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 25: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "PREMIERENE",
+     "side": "SELL",
+     "entry": "781.53",
+     "sl": "792.86",
+     "t1": "754.92",
+     "t2": "740.55",
+     "rr": "2.4",
+     "risk": "11.33",
+     "riskpct": "1.45%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 19: developing trend"
+     ]
+    },
+    {
+     "sym": "SUPREMEIND",
+     "side": "SELL",
+     "entry": "2,992.62",
+     "sl": "3,024.38",
+     "t1": "2,911.53",
+     "t2": "2,863.90",
+     "rr": "2.5",
+     "risk": "31.76",
+     "riskpct": "1.06%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 20: developing trend"
+     ]
+    },
+    {
+     "sym": "USHAMART",
+     "side": "SELL",
+     "entry": "427.30",
+     "sl": "431.97",
+     "t1": "419.50",
+     "t2": "411.35",
+     "rr": "1.7",
+     "risk": "4.67",
+     "riskpct": "1.09%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 26: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "GLENMARK",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.20 < 1.5)"
+    },
+    {
+     "sym": "EICHERMOT",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.22 < 1.5)"
+    },
+    {
+     "sym": "ASTERDM",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.31 < 1.5)"
+    },
+    {
+     "sym": "RKFORGE",
+     "conv": 49,
+     "S": 11,
+     "why": "first target too close for the risk (R:R 1.49 < 1.5)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,605.0",
+   "pct": "+0.32%",
+   "premium": "-62 pts",
+   "vs": "-0.24%",
+   "asof": "17 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "SBILIFE",
+    "1,813.00",
+    "+2.20%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,084.30",
+    "+2.04%"
+   ],
+   [
+    "INDUSINDBK",
+    "981.85",
+    "+1.88%"
+   ],
+   [
+    "TATASTEEL",
+    "162.26",
+    "+1.41%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,763.00",
+    "+1.22%"
+   ]
+  ],
+  "losers": [
+   [
+    "HCLTECH",
+    "1,462.00",
+    "-4.37%"
+   ],
+   [
+    "SBIN",
+    "1,074.00",
+    "-4.06%"
+   ],
+   [
+    "INFY",
+    "1,127.80",
+    "-3.12%"
+   ],
+   [
+    "WIPRO",
+    "188.67",
+    "-2.84%"
+   ],
+   [
+    "TCS",
+    "2,562.10",
+    "-2.58%"
+   ]
+  ],
+  "shock": [
+   [
+    "LT",
+    "4,290.00",
+    "2.3x avg vol",
+    "+0.68%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,084.30",
+    "2.1x avg vol",
+    "+2.04%"
+   ],
+   [
+    "SBIN",
+    "1,074.00",
+    "1.7x avg vol",
+    "-4.06%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,485",
+     "25,576",
+     "25,728",
+     "25,819",
+     "25,971"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,505",
+     "62,878",
+     "63,444",
+     "63,816",
+     "64,382"
+    ]
+   }
+  ],
+  "est": -0.24,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "INDUSINDBK",
+     "name": "IndusInd Bank Limited",
+     "headline": "IndusInd Bank targets 65% retail assets share by FY30 to boost margins",
+     "brief": "Private lender IndusInd Bank is focusing on its retail business expansion under new top management and has announced a target to increase the share of retail assets to 65 per cent by FY30 from the present 58 per cent to push...",
+     "source": "Business Standard",
+     "time": "16 Dec 17:08",
+     "tag": "RESULTS",
+     "tone": "dn",
+     "score": 126.3,
+     "also": [
+      "Mint"
+     ],
+     "n": 3,
+     "link": "https://www.business-standard.com/companies/news/indusind-bank-targets-65-retail-assets-share-by-fy30-to-boost-margins-126121600897_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.9,
+      "ctx": -1.5,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.07,
+      "n": 1944,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.9,
+      "rsi": 59,
+      "rsi_up": true,
+      "vm": 0.9388933654879555,
+      "dp": 45.50408010979329,
+      "pct": 1.8833661927985863,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 0.7,
+      "flow": "OUT",
+      "sec": "Private Bank",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "HINDALCO",
+     "name": "Hindalco Industries Limited",
+     "headline": "Hindalco and miner Rio Tinto explore aluminium smelting joint venture",
+     "brief": "Rio Tinto will hold a minority stake in the joint venture, which \u2060will add about 375,000 tonnes per year of primary \u200baluminium \u200csmelting capacity at the Mahan plant in MP",
+     "source": "BusinessLine",
+     "time": "16 Dec 16:52",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 124.1,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/hindalco-and-miner-rio-tinto-explore-aluminium-smelting-joint-venture/article71822286.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.4,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.9,
+      "rsi": 52,
+      "rsi_up": true,
+      "vm": 0.7404622911695989,
+      "dp": 48.46622168014781,
+      "pct": 0.11364251312299956,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.46,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "CESC",
+     "name": "CESC Limited",
+     "headline": "CESC: Updates",
+     "brief": "CESC Limited has informed the Exchange regarding 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 '.",
+     "source": "NSE filing",
+     "time": "17 Dec 00:39",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 108.7,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/CESC_17122026003923_1.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.4,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.9,
+      "rsi": 54,
+      "rsi_up": true,
+      "vm": 0.9919838898814911,
+      "dp": 39.8137008291346,
+      "pct": 0.13272954403496837,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Energy",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "PATANJALI",
+     "name": "Patanjali Foods Limited",
+     "headline": "Patanjali Foods shares in focus: What investors need to know about the \u20b9965 crore buyback at \u20b9400 per share",
+     "brief": "Patanjali Foods board approved a share buyback of up to \u20b9965 crore at a maximum price of \u20b9400 per share through the open market. Promoters and related parties are excluded.",
+     "source": "Mint",
+     "time": "16 Dec 23:43",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 105.0,
+     "also": [],
+     "n": 2,
+     "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-what-investors-need-to-know-about-the-rs-965-crore-buyback-at-rs-400-per-share-11797443288839.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.6,
+      "ctx": 1.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.2,
+      "n": 618,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.9,
+      "rsi": 30,
+      "rsi_up": true,
+      "vm": 3.6779277156056622,
+      "dp": 15.965803623003355,
+      "pct": 0.15174506828528073,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.66,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "LT",
+     "name": "Larsen & Toubro Limited",
+     "headline": "AM Naik dies at 84: L&T shares surged over 1270% during his leadership; how much wealth did investors make?",
+     "brief": "Anil Manibhai Naik, the longtime leader and chairman emeritus of Larsen & Toubro, has died in Mumbai at 84.",
+     "source": "Mint",
+     "time": "16 Dec 23:04",
+     "tag": "SHARES",
+     "tone": "up",
+     "score": 98.3,
+     "also": [
+      "Business Standard",
+      "BusinessLine"
+     ],
+     "n": 8,
+     "link": "https://www.livemint.com/market/stock-market-news/am-naik-dies-at-84-l-t-shares-surged-over-1270-during-his-leadership-how-much-wealth-did-investors-make-11797438816020.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.05,
+      "n": 536,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 2.327418140183846,
+      "dp": 55.818801036569596,
+      "pct": 0.6805914104670265,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.61,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "Tata Motors PV shares in focus as company to invest \u20b94,000 crore in new plant; stock down 30% in 2026",
+     "brief": "Tata Motors Passenger Vehicles signed an MoU with Gujarat to invest about \u20b94,000 crore in a new vehicle plant at Sanand, expected to begin operations in 2028.",
+     "source": "Mint",
+     "time": "16 Dec 16:07",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 82.0,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7889,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 45,
+      "rsi_up": true,
+      "vm": 0.5998302416256335,
+      "dp": 56.88243169953105,
+      "pct": 0.8530343650987083,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "MAXHEALTH",
+     "name": "Max Healthcare Institute Limited",
+     "headline": "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
+     "brief": "Jefferies is bullish on Max Healthcare's expansion plan. Notably, the hospital aims to increase bed capacity to 14,000 by FY32 from around 6,000 currently.",
+     "source": "Mint",
+     "time": "16 Dec 15:37",
+     "tag": "BROKERAGE",
+     "tone": "up",
+     "score": 73.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/why-jefferies-is-bullish-on-max-healthcares-plan-to-double-bed-capacity-recommends-buy-rating-target-price-11797414796108.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 66,
+      "rsi_up": true,
+      "vm": 0.8537566059641355,
+      "dp": 36.397636899966216,
+      "pct": 0.9211966435607359,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.59,
+      "flow": "WEAK",
+      "sec": "Healthcare",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "SAIL",
+     "name": "Steel Authority of India Limited",
+     "headline": "INOXAP expands SAIL partnership with new gas supply deal for Bhilai plant",
+     "brief": "Under the agreement, INOXAP will build, own and operate a cryogenic air separation unit to meet the industrial gas requirements of SAIL's Bhilai facility",
+     "source": "Business Standard",
+     "time": "16 Dec 15:35",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 67.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7889,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 34,
+      "rsi_up": false,
+      "vm": 0.7809901492020463,
+      "dp": 54.823218171362385,
+      "pct": -0.9616001025706776,
+      "above20": false,
+      "bu": null,
+      "pcr": 1.23,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "COCHINSHIP",
+     "name": "Cochin Shipyard Limited",
+     "headline": "Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship",
+     "brief": "The launches underline CSL's growing capabilities in building specialised vessels for the global offshore wind energy and sustainable shipping industries",
+     "source": "Mint",
+     "time": "16 Dec 22:15",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 64.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.1,
+      "ctx": -2.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.15,
+      "n": 5632,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 36,
+      "rsi_up": false,
+      "vm": 0.5853177672090075,
+      "dp": 41.77290427049465,
+      "pct": -1.7953321364452424,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.34,
+      "flow": "WEAK",
+      "sec": "Defence",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "UNIMECH",
+     "name": "Unimech Aerospace and Manufacturing Limited",
+     "headline": "Unimech Aerospace Has Rallied Nearly 100% In A Year, Yet Nuvama Initiates 'Buy' With 24% Upside. What's Still Unpriced?",
+     "brief": "Nuvama forecasts precision components revenue to grow at a compound annual rate of 100.4% to Rs 1.68 billion by FY29, supported by these contracts and a growing pipeline of qualified components.",
+     "source": "NDTV Profit",
+     "time": "17 Dec 07:42",
+     "tag": "BROKERAGE",
+     "tone": "up",
+     "score": 56.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/unimech-aerospace-share-price-has-rallied-nearly-100-percent-in-a-year-yet-nuvama-initiates-buy-with-24-percent-upside-whats-still-unpriced-sensex-tod-12475677#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.14,
+      "n": 1946,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 46,
+      "rsi_up": false,
+      "vm": 0.7601924448719157,
+      "dp": 43.34795122526989,
+      "pct": -2.172014843920551,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Defence",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "RELIANCE",
+     "name": "Reliance Industries Limited",
+     "headline": "Reliance Industries set to join Repsol and ONGC in Venezuela oil project, sources say",
+     "brief": "Agreement for Petrocarabobo development in Orinoco Belt expected to be signed as soon as Wednesday, sources say",
+     "source": "BusinessLine",
+     "time": "16 Dec 21:40",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 44.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/reliance-industries-set-to-join-repsol-and-ongc-in-venezuela-oil-project-sources-say/article71824086.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.6,
+      "ctx": -1.5,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.15,
+      "n": 5632,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9182,
+      "t_avg": 0.01,
+      "edge": -0.2,
+      "rsi": 31,
+      "rsi_up": false,
+      "vm": 0.6557914885051012,
+      "dp": 56.687055713156134,
+      "pct": -2.4390243902439024,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.41,
+      "flow": "OUT",
+      "sec": "Infrastructure",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027",
+     "brief": "Infosys will raise minimum daily office hours from 3.5 to six from 1 January 2027, retaining its 10-day monthly attendance mandate.",
+     "source": "Mint",
+     "time": "16 Dec 18:31",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -2.0,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 1.18,
+      "n": 2232,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 17115,
+      "t_avg": 0.12,
+      "edge": 1.9,
+      "rsi": 43,
+      "rsi_up": false,
+      "vm": 0.9636843239834398,
+      "dp": 49.839468501080844,
+      "pct": -3.1182888068035353,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.48,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
+     "brief": "Gold and silver recovered in early trade on December 17 after a sharp decline in the previous session. Check the latest prices in Mumbai, Delhi, Chennai, Bengaluru, and Hyderabad.",
+     "source": "NDTV Profit",
+     "time": "17 Dec 07:13",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 40.4,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-17-check-24k-22k-and-18k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-hyderabad-12475601#publisher=newsstand",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.5,
+      "ctx": -1.5,
+      "p_up": 55,
+      "p_dn": 45,
+      "avg": 0.66,
+      "n": 1179,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 22024,
+      "t_avg": -0.16,
+      "edge": -2.0,
+      "rsi": 23,
+      "rsi_up": false,
+      "vm": 0.5592790698233574,
+      "dp": 30.409247137827418,
+      "pct": -1.1457057897498806,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-16"
+     }
+    },
+    {
+     "sym": "LTF",
+     "name": "L&T Finance Limited",
+     "headline": "L&T Finance eyes returns on AI investments through cross-selling, cost cuts",
+     "brief": "The lender expects its Hercules AI platform to enable a 3-5 per cent first-year conversion rate among 7.6 million pre-approved customers and cut acquisition costs by 70 per cent.",
+     "source": "Business Standard",
+     "time": "16 Dec 21:55",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 35.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/l-t-finance-eyes-returns-on-ai-investments-through-cross-selling-cost-cuts-126121601315_1.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Moderate",
+      "bars": 2,
+      "view": -2.4,
+      "ctx": -2.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.38,
+      "n": 158,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.9,
+      "rsi": 45,
+      "rsi_up": false,
+      "vm": 2.1317627942195676,
+      "dp": 48.66426156905984,
+      "pct": -0.5801983904173516,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.53,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-16"
+     }
+    }
+   ],
+   "since_txt": "Wed 16 Dec, 15:30",
+   "matched": 14,
+   "model": {
+    "test_from": "2026-06-25",
+    "test_base_up": 47,
+    "test_n": 58274,
+    "asof": "2026-12-16",
+    "from": "2025-12-26",
+    "sessions": 240,
+    "cases": 93720,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 38.50687622789784
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (17 Dec 2026)",
+ "headline": "Weak start likely - Nifty zone 25,567 - 25,644",
+ "bias_text": "GIFT Nifty 25,605.0 (-62 pts, -0.24% vs Nifty's last close). US: S&P 500 +1.17%, Nasdaq +1.48%, Dow +0.43%. Carry-over: Nifty's -0.90% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive. Carry-over: Nifty's -0.90% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 25605.1,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 25,567 - 25,644"
+ },
+ "mood_score": -0.24,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  25800.599609375,
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7710000038146972,
+  "headline": "India VIX 14.58 (+2.32%)",
+  "text": "India VIX 14.58 (+2.32%); USD/INR 92.08 (+0.08%); US 10-yr yield 4.89 (+1.16%). India VIX rose 2.3% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,666.70",
+   "pct": "-0.90%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "85.91",
+   "pct": "-0.31%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,696.20",
+   "pct": "+1.58%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.58",
+   "pct": "+2.32%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.080",
+   "pct": "+0.08%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.89",
+   "pct": "+1.16%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "47,916.42",
+   "pct": "+0.43%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "6,974.08",
+   "pct": "+1.17%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "23,448.50",
+   "pct": "+1.48%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,496.60",
+   "pct": "-1.02%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "24,823.37",
+   "pct": "-1.27%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "59,513.43",
+   "pct": "+2.55%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "21,886.10",
+   "pct": "-0.32%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,625.79",
+   "pct": "+0.10%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,149.71",
+   "pct": "+2.18%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 59,513.43 (+2.55%), Hang Seng 21,886.10 (-0.32%), Shanghai 3,625.79 (+0.10%), Kospi 5,149.71 (+2.18%). Wall Street: Dow 47,916.42 (+0.43%), S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,332 - 25,485",
+   "r": "25,728 - 25,819",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance P 25,728 / R1 25,819; a slide below 25,485 exposes 25,332. (S1, Prev low inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,505 - 62,878",
+   "r": "63,816 - 64,382",
+   "note": "A sustained move above 63,816 opens up 64,382; a slide below 62,878 would expose 62,505.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Sensex weekly expiry today (Thu 17 Dec 2026). No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "MARUTI (In the news); KOTAKBANK (In the news); SUNPHARMA (Setup: BUY (A+)); NEULANDLAB (Setup: BUY (A+)); CUPID (Setup: BUY (A+)); INOXINDIA (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stocks to watch: Kwality Walls, Patanjali, Dodla Dairy, HG Infra & more | GIFT Nifty Falls 115 Points As Indian Stock Market Likely To Open Lower Amid Mix"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "SBILIFE",
+    "pct": "+2.20%"
+   },
+   {
+    "sym": "SUNPHARMA",
+    "pct": "+2.04%"
+   },
+   {
+    "sym": "INDUSINDBK",
+    "pct": "+1.88%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "HCLTECH",
+    "pct": "-4.37%"
+   },
+   {
+    "sym": "SBIN",
+    "pct": "-4.06%"
+   },
+   {
+    "sym": "INFY",
+    "pct": "-3.12%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
