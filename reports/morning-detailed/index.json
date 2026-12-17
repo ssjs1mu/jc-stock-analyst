@@ -115,9 +115,12 @@
    "files": [
     {
      "name": "JCGG_Morning_Updates_Detailed_2026-12-01.pdf",
-     "path": "reports/morning-detailed/JCGG_Morning_Updates_Detailed_2026-12-01.pdf",
+     "path": "https://drive.google.com/file/d/1ANej7dLYFph7lp0UZ3YMlf65EOAtFYGl/view",
      "type": "pdf",
-     "bytes": 373236
+     "bytes": 373236,
+     "drive": "https://drive.google.com/file/d/1ANej7dLYFph7lp0UZ3YMlf65EOAtFYGl/view",
+     "drive_id": "1ANej7dLYFph7lp0UZ3YMlf65EOAtFYGl",
+     "site_path": "reports/morning-detailed/JCGG_Morning_Updates_Detailed_2026-12-01.pdf"
     },
     {
      "name": "JCGG_Morning_Updates_Detailed_2026-12-01.json",
