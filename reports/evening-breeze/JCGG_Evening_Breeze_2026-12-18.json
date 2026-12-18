@@ -1,0 +1,409 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "18 Dec 2026",
+  "date_iso": "2026-12-18",
+  "mood": {
+   "key": "neutral",
+   "label": "Range-bound close",
+   "sub": "Nifty +0.27% in the session"
+  },
+  "label": "Range-bound close",
+  "headline": "Nifty gains 0.27%",
+  "summary": "Nifty 50 closed at 25,728.55 (+0.27%) and Sensex at 83,912.12 (+0.39%). Banks: Bank Nifty +0.52%. India VIX 13.39 (-5.42%). Brent crude -2.72%, USD/INR 92.310. 33 of 50 Nifty stocks advanced and 16 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,728.55",
+    "pct": "+0.27%",
+    "pts": "+68.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "83,912.12",
+    "pct": "+0.39%",
+    "pts": "+325.57"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "63,909.60",
+    "pct": "+0.52%",
+    "pts": "+329.85"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "24,122.05",
+    "pct": "+0.38%",
+    "pts": "+92.45"
+   }
+  ],
+  "spark": [
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125
+  ],
+  "flows": {
+   "date": "17 Dec",
+   "fii": 1472.66,
+   "dii": 1350.49
+  },
+  "breadth": {
+   "up": 33,
+   "dn": 16
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,421 - 25,575",
+    "r": "25,851 - 25,973",
+    "note": "A close above 25,851 opens up 25,973; a slide below 25,575 would expose 25,421."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,917 - 63,413",
+    "r": "64,221 - 64,533",
+    "note": "A close above 64,221 opens up 64,533; a slide below 63,413 would expose 62,917."
+   }
+  ],
+  "events": [
+   "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "48,973.79",
+    "pct": "+2.21%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,196.60",
+    "pct": "+3.19%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,420.18",
+    "pct": "+4.14%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,624.22",
+    "pct": "+0.26%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,270.32",
+    "pct": "+0.38%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "60,482.35",
+    "pct": "+1.20%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,006.64",
+    "pct": "+0.61%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,619.74",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,150.48",
+    "pct": "-0.06%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "87.22",
+    "pct": "-2.72%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.34",
+    "pct": "-1.44%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,662.80",
+    "pct": "-1.92%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.310",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.10",
+    "pct": "+0.05%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.97",
+    "pct": "+1.55%"
+   }
+  ],
+  "vix": {
+   "level": "13.39",
+   "pct": "-5.42%",
+   "gauge": 0.8303750038146973,
+   "text": "India VIX 13.39."
+  },
+  "headlines": [
+   "Sensex, Nifty end higher as PSU banks rally; IT stocks snap six-day losing streak",
+   "Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers",
+   "OYO shares settle 7% higher after listing at 4% premium",
+   "Stock Market Today: Dow, S&P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU",
+   "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+   "Jakarta Stocks Surge 2.57% After Five-Day Losing Streak",
+   "Moneyview Ltd. Share Price Today",
+   "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target"
+  ],
+  "gainers": [
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "+4.62%"
+   ],
+   [
+    "CIPLA",
+    "1,589.50",
+    "+4.54%"
+   ],
+   [
+    "TECHM",
+    "960.80",
+    "+3.15%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.45",
+    "+3.02%"
+   ],
+   [
+    "SBIN",
+    "1,112.00",
+    "+2.70%"
+   ]
+  ],
+  "losers": [
+   [
+    "BHARTIARTL",
+    "2,002.40",
+    "-1.75%"
+   ],
+   [
+    "AXISBANK",
+    "1,405.40",
+    "-1.70%"
+   ],
+   [
+    "ICICIBANK",
+    "1,636.30",
+    "-1.40%"
+   ],
+   [
+    "HDFCLIFE",
+    "596.70",
+    "-1.21%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,536.70",
+    "-0.89%"
+   ]
+  ],
+  "shock": [
+   [
+    "TRENT",
+    "3,195.90",
+    "22.0x avg vol",
+    "-0.78%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "889.00",
+    "8.5x avg vol",
+    "+2.00%"
+   ],
+   [
+    "CIPLA",
+    "1,589.50",
+    "4.7x avg vol",
+    "+4.54%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "3.8x avg vol",
+    "+4.62%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,752 - 25,829",
+   "headline": "Positive start likely: Wall Street firm, Asia positive, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,791.5 (+63 pts, +0.24% vs Nifty's last close).",
+    "US: S&P 500 +3.19%, Nasdaq +4.14%, Dow +2.21%.",
+    "Asia this morning: Nikkei +1.20%, Hang Seng +0.61%, Kospi -0.06%.",
+    "Currency, crude and volatility: Brent 87.22 (-2.72%); USD/INR 92.310 (+0.23%); India VIX 13.39 (-5.42%)."
+   ],
+   "next": "Monday, 21 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "25,791.5",
+    "pct": "+0.06%",
+    "premium": "+63 pts",
+    "vs": "+0.24%",
+    "asof": "18 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Monday, 21 December 2026",
+   "results": [
+    "TRAVELPLUS"
+   ],
+   "results_n": 1,
+   "actions": [
+    {
+     "sym": "813GS2045",
+     "what": "Interest Payment"
+    }
+   ],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,710, a gap-up of 0.19% from the previous close of 25,660.",
+   "The index dipped to a low of 25,543 (-0.46%) around 9:35 AM and touched a high of 25,819 (+0.62%) around 3:25 PM.",
+   "It settled at 25,729 (+0.27%), in the middle of the day's range, a session of two-way trade.",
+   "The final hour shed 59 points.",
+   "33 of the 50 Nifty stocks advanced and 16 declined; Bank Nifty outperformed (+0.52%).",
+   "Latest institutional data (17 Dec): FII/FPI net +1473 Cr, DII net +1350 Cr."
+  ],
+  "risks": [
+   "Markets stay shut until Monday (3 days): weekend news, geopolitics and any Wall Street or Asian moves will all be priced in at the open.",
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,196.60 (+3.19%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$87.22 (-2.72%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.310 (+0.23%), US 10-year yield 4.97% (+1.55%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,791.5 (+0.24% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "CIPLA",
+    "1,589.50",
+    "4.9%",
+    "+4.54%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "4.9%",
+    "+4.62%"
+   ],
+   [
+    "TRENT",
+    "3,195.90",
+    "4.4%",
+    "-0.78%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "889.00",
+    "3.7%",
+    "+2.00%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.45",
+    "3.7%",
+    "+3.02%"
+   ],
+   [
+    "SBIN",
+    "1,112.00",
+    "3.3%",
+    "+2.70%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "SHRIRAMFIN",
+    "889.00",
+    "8.5x vol",
+    "+2.00%"
+   ],
+   [
+    "CIPLA",
+    "1,589.50",
+    "4.7x vol",
+    "+4.54%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "3.8x vol",
+    "+4.62%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.45",
+    "2.5x vol",
+    "+3.02%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "BHARTIARTL",
+    "2,002.40",
+    "3.0x vol",
+    "-1.75%"
+   ]
+  ],
+  "asof": "04:06 PM IST"
+ },
+ "title": "Evening Breeze (18 Dec 2026)",
+ "headline": "Nifty gains 0.27%",
+ "mood": {
+  "key": "neutral",
+  "label": "Range-bound close",
+  "sub": "Nifty +0.27% in the session"
+ },
+ "mood_score": 0.37264287662824797,
+ "mood_pic": "bull_over_bear",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
