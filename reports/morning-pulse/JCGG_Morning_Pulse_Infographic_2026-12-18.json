@@ -1,0 +1,1433 @@
+{
+ "book": {
+  "flows": {
+   "date": "17 Dec",
+   "fii": 1472.66,
+   "dii": 1350.49
+  },
+  "pcr": {
+   "pcr": 0.6817282482626872,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "18 Dec 2026",
+  "date_iso": "2026-12-18",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 25,709 - 25,786"
+  },
+  "label": "Positive start likely",
+  "zone": "25,709 - 25,786",
+  "headline": "Positive start likely - Nifty zone 25,709 - 25,786",
+  "open_text": "Wall Street firm, Asia positive, crude easing. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25349.650390625,
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25
+  ],
+  "proj": 25747.5,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,660.25",
+    "pct": "-0.03%",
+    "pts": "-6.45"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,586.55",
+    "pct": "+0.06%",
+    "pts": "+49.23"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,579.75",
+    "pct": "+0.52%",
+    "pts": "+328.80"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,029.60",
+    "pct": "+0.12%",
+    "pts": "+28.20"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,599 - 25,680",
+    "r": "25,822 - 25,965",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 25,822 / R3 25,965; a slide below 25,680 exposes 25,599. (R1 inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,538 - 63,059",
+    "r": "63,902 - 64,223",
+    "note": "A sustained move above 63,902 opens up 64,223; a slide below 63,059 would expose 62,538.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "48,973.79",
+    "pct": "+2.21%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,196.60",
+    "pct": "+3.19%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,420.18",
+    "pct": "+4.14%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,596.30",
+    "pct": "+0.95%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,175.51",
+    "pct": "+1.42%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "60,334.76",
+    "pct": "+0.95%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,112.17",
+    "pct": "+1.09%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,633.32",
+    "pct": "+0.48%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,150.41",
+    "pct": "-0.06%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "87.47",
+    "pct": "-2.44%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.63",
+    "pct": "-1.08%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,703.10",
+    "pct": "-0.84%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.188",
+    "pct": "+0.10%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "105.96",
+    "pct": "-0.09%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.97",
+    "pct": "+1.55%"
+   }
+  ],
+  "vix": {
+   "level": "14.58",
+   "pct": "+2.32%",
+   "gauge": 0.7710000038146972,
+   "text": "India VIX 14.58 (+2.32%); USD/INR 92.19 (+0.10%); US 10-yr yield 4.97 (+1.55%). India VIX rose 2.3% - hedging demand up."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026.",
+   "Results today (1 companies): ANSALAPI."
+  ],
+  "watch": [
+   [
+    "ADANIENT",
+    "In the news",
+    "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises"
+   ],
+   [
+    "TATASTEEL",
+    "In the news",
+    "GIFT Nifty up 35 pts; IndiGo, OYO, Tata Steel, BSE, Atomberg, TMPV, Paytm among top stocks"
+   ],
+   [
+    "SBIN",
+    "In the news",
+    "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar"
+   ],
+   [
+    "BANDHANBNK",
+    "Setup: SELL (A+)",
+    "Entry 149.8, stop 152.0, target 144.5"
+   ],
+   [
+    "JBMA",
+    "Setup: SELL (A+)",
+    "Entry 435.7, stop 441.8, target 425.6"
+   ],
+   [
+    "NMDC",
+    "Setup: SELL (A+)",
+    "Entry 65.7, stop 66.2, target 64.3"
+   ],
+   [
+    "PIIND",
+    "Setup: SELL (A+)",
+    "Entry 1,298.0, stop 1,324.4, target 1,229.1"
+   ]
+  ],
+  "headlines": [
+   "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+   "Top stocks to watch today: Adani Ent, BSE, Paytm, Tata Motors PV, Shalimar Paints, Brigade Ent, and 8 others in focus",
+   "OYO IPO listing today: Shares to make D-Street debut after healthy subscription",
+   "Atomberg Technologies IPO listing today: Shares to make D-Street debut after 133x subscription",
+   "GIFT Nifty up 35 pts; IndiGo, OYO, Tata Steel, BSE, Atomberg, TMPV, Paytm among top stocks in focus",
+   "Asian stocks rise after US tech rally, yen frail before BOJ",
+   "Stock Market Today: Gift Nifty, Chip Stocks Rally To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 18",
+   "Gold Rate Today, December 18: Check 24K, 22K And 18K Gold Prices In Chennai, Bengaluru, Mumbai, Delhi, Kochi And Hyderabad"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [
+    {
+     "sym": "BANDHANBNK",
+     "side": "SELL",
+     "entry": "149.81",
+     "sl": "152.01",
+     "t1": "144.52",
+     "t2": "141.29",
+     "rr": "2.4",
+     "risk": "2.20",
+     "riskpct": "1.47%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 19: developing trend"
+     ]
+    },
+    {
+     "sym": "JBMA",
+     "side": "SELL",
+     "entry": "435.71",
+     "sl": "441.82",
+     "t1": "425.63",
+     "t2": "417.91",
+     "rr": "1.6",
+     "risk": "6.11",
+     "riskpct": "1.40%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 30: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "NMDC",
+     "side": "SELL",
+     "entry": "65.66",
+     "sl": "66.18",
+     "t1": "64.31",
+     "t2": "63.53",
+     "rr": "2.6",
+     "risk": "0.52",
+     "riskpct": "0.79%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 25: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "PIIND",
+     "side": "SELL",
+     "entry": "1,298.03",
+     "sl": "1,324.42",
+     "t1": "1,229.07",
+     "t2": "1,189.76",
+     "rr": "2.6",
+     "risk": "26.39",
+     "riskpct": "2.03%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 44: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "PATANJALI",
+     "side": "SELL",
+     "entry": "326.22",
+     "sl": "333.28",
+     "t1": "308.85",
+     "t2": "298.26",
+     "rr": "2.5",
+     "risk": "7.06",
+     "riskpct": "2.16%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 28: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "DATAPATTNS",
+     "conv": 49,
+     "S": 12,
+     "why": "against today's market mood (BEARISH 24/100)"
+    },
+    {
+     "sym": "GLENMARK",
+     "conv": 49,
+     "S": 12,
+     "why": "against today's market mood (BEARISH 24/100)"
+    },
+    {
+     "sym": "SUNPHARMA",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 24/100)"
+    },
+    {
+     "sym": "INDUSINDBK",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 24/100)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,747.0",
+   "pct": "+0.24%",
+   "premium": "+87 pts",
+   "vs": "+0.34%",
+   "asof": "18 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "TRENT",
+    "3,221.00",
+    "+2.08%"
+   ],
+   [
+    "NESTLEIND",
+    "1,315.00",
+    "+2.03%"
+   ],
+   [
+    "ITC",
+    "304.40",
+    "+1.91%"
+   ],
+   [
+    "DRREDDY",
+    "1,395.10",
+    "+1.76%"
+   ],
+   [
+    "ICICIBANK",
+    "1,659.50",
+    "+1.60%"
+   ]
+  ],
+  "losers": [
+   [
+    "HCLTECH",
+    "1,462.00",
+    "-4.37%"
+   ],
+   [
+    "INFY",
+    "1,095.20",
+    "-2.89%"
+   ],
+   [
+    "TCS",
+    "2,495.00",
+    "-2.62%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "871.60",
+    "-1.84%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,311.00",
+    "-1.61%"
+   ]
+  ],
+  "shock": [],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,375",
+     "25,518",
+     "25,599",
+     "25,741",
+     "25,822"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,538",
+     "63,059",
+     "63,381",
+     "63,902",
+     "64,223"
+    ]
+   }
+  ],
+  "est": 0.34,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "PAYTM",
+     "name": "One 97 Communications Limited",
+     "headline": "Paytm shares in focus: Allahabad HC stays \u20b9704 crore GST demand against subsidiary; here's what investors should know",
+     "brief": "Paytm said the Allahabad High Court stayed a \u20b9703.66 crore GST demand against its joint venture, First Games Technology.",
+     "source": "Mint",
+     "time": "18 Dec 00:14",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 121.0,
+     "also": [],
+     "n": 2,
+     "link": "https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7889,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 41,
+      "rsi_up": true,
+      "vm": 0.5488064439420204,
+      "dp": 50.436669113574794,
+      "pct": 0.6301502666020276,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.48,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "NYKAA",
+     "name": "FSN E-Commerce Ventures Limited",
+     "headline": "Nykaa shares rise 1.3% as it buys majority stake in Deepika Padukone\u2019s 82 East",
+     "brief": "Stock opened at \u20b9376.95 and traded between \u20b9370.30 and \u20b9382.25, near its 52-week high of \u20b9384.55 (Dec 10)",
+     "source": "BusinessLine",
+     "time": "17 Dec 18:36",
+     "tag": "DEAL",
+     "tone": "up",
+     "score": 116.0,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/nykaa-shares-rise-13-as-it-buys-majority-stake-in-deepika-padukones-82-east/article71826149.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 0.9324380209614268,
+      "dp": 55.30431904445609,
+      "pct": 0.7976601967561818,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.59,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "BBOX",
+     "name": "Black Box Limited",
+     "headline": "Black Box: Press Release",
+     "brief": "Black Box Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Press Release on receipt of large customer order\".",
+     "source": "NSE filing",
+     "time": "18 Dec 07:46",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 103.7,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/BBOX_18122026074552_SE_PR_Signed.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.9,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 1577,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 58,
+      "rsi_up": false,
+      "vm": 0.2093637700187859,
+      "dp": 22.246848219228255,
+      "pct": -1.3468661311270382,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "CENTRALBK",
+     "name": "Central Bank of India",
+     "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+     "brief": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain.",
+     "source": "Economic Times",
+     "time": "17 Dec 21:18",
+     "tag": "RESULTS",
+     "tone": "dn",
+     "score": 88.5,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.14,
+      "n": 1946,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 46,
+      "rsi_up": false,
+      "vm": 0.5829594121463575,
+      "dp": 42.55347680602499,
+      "pct": -1.0073260073260022,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "PSU Bank",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "HINDUNILVR",
+     "name": "Hindustan Unilever Limited",
+     "headline": "HUL Shareholders Approve Raising Annual Commission Cap For Non-Executive Directors To Rs 15 Crore From Rs 4 Crore",
+     "brief": "This commission is in addition to the sitting fee for attending the meetings of the Board of Directors or Committees.",
+     "source": "NDTV Profit",
+     "time": "17 Dec 22:10",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 77.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/business/hul-shareholders-approve-raising-annual-commission-cap-for-non-executive-directors-to-rs-15-crore-from-rs-4-crore-12479817#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.4,
+      "ctx": 0.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.8,
+      "rsi": 58,
+      "rsi_up": false,
+      "vm": 0.34320083489957737,
+      "dp": 48.63719423825787,
+      "pct": -0.367816091954023,
+      "above20": true,
+      "bu": "Long unwinding",
+      "pcr": 0.54,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "HINDALCO",
+     "name": "Hindalco Industries Limited",
+     "headline": "Hindalco Industries, Rio Tinto sign pact to expand aluminium smelting capacity in MP plant",
+     "brief": "Under the proposal, Rio Tinto will hold a minority stake in the JV and license its smelting technology",
+     "source": "BusinessLine",
+     "time": "17 Dec 18:55",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 76.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/hindalco-industries-rio-tinto-sign-pact-to-expand-aluminium-smelting-capacity-in-mp-plant/article71822866.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.14,
+      "n": 1946,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 0.8588550087822917,
+      "dp": 55.76949969624473,
+      "pct": -1.1729729729729754,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.44,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "FORTIS",
+     "name": "Fortis Healthcare Limited",
+     "headline": "Fortis Healthcare to add 400 beds in Mohali, eyes expansion across Punjab",
+     "brief": ": The expansion will take the Mohali hospital's capacity to 800 beds, strengthening access to specialised tertiary and quaternary care across Punjab and neighbouring states",
+     "source": "Business Standard",
+     "time": "17 Dec 17:42",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 70.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/fortis-healthcare-to-add-400-beds-in-mohali-eyes-expansion-across-punjab-126121700936_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.9,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 64,
+      "rsi_up": true,
+      "vm": 0.43041660781994345,
+      "dp": 36.618198738596256,
+      "pct": 0.7261469180973876,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.46,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "HYUNDAI",
+     "name": "Hyundai Motor India Limited",
+     "headline": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
+     "brief": "Hyundai Motor India faces intensifying competition and lost market share, but Motilal Oswal expects future launches to help turn performance around.",
+     "source": "Mint",
+     "time": "17 Dec 21:55",
+     "tag": "BROKERAGE",
+     "tone": "",
+     "score": 68.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.15,
+      "n": 5632,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 36,
+      "rsi_up": false,
+      "vm": 0.5126563712673682,
+      "dp": 49.48027411229803,
+      "pct": -1.605385810460901,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.41,
+      "flow": "WEAK",
+      "sec": "Auto",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "UNIMECH",
+     "name": "Unimech Aerospace and Manufacturing Limited",
+     "headline": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
+     "brief": "Unimech Aerospace shares rose about 10% after Nuvama initiated coverage with a Buy rating and a \u20b92,282 target, implying 24.4% upside.",
+     "source": "Mint",
+     "time": "17 Dec 15:59",
+     "tag": "BROKERAGE",
+     "tone": "up",
+     "score": 64.5,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.6,
+      "ctx": 1.0,
+      "p_up": 41,
+      "p_dn": 59,
+      "avg": -0.38,
+      "n": 510,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.8,
+      "rsi": 59,
+      "rsi_up": true,
+      "vm": 4.621496550822301,
+      "dp": 33.76090592313793,
+      "pct": 9.918554055561765,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Defence",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "HDFCAMC",
+     "name": "HDFC Asset Management Company Limited",
+     "headline": "HDFC AMC joins institutional rush to tap India's private credit market",
+     "brief": "India\u2019s expanding credit needs and the financing requirements of mid-market companies are driving the opportunity, HDFC AMC CEO Navneet Munot says.",
+     "source": "Mint",
+     "time": "18 Dec 06:20",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 52.0,
+     "also": [
+      "NSE filing"
+     ],
+     "n": 2,
+     "link": "https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.1,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.8,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.7170596298908936,
+      "dp": 46.737163401216094,
+      "pct": 0.33805119060886024,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.55,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "TMCV",
+     "name": "Tata Motors Limited",
+     "headline": "Tata Motors PV raises vehicle prices by up to \u20b935,000 from January 2027",
+     "brief": "This would be the fifth round of price hikes the company has announced in this financial year",
+     "source": "Business Standard",
+     "time": "17 Dec 16:35",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 47.0,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.27,
+      "n": 1570,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 48,
+      "rsi_up": true,
+      "vm": 0.6929717201870321,
+      "dp": 56.235243279933236,
+      "pct": 1.4137264378926935,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "INDIGO",
+     "name": "InterGlobe Aviation Limited",
+     "headline": "Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say",
+     "brief": "Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for its planned airline venture.",
+     "source": "Economic Times",
+     "time": "17 Dec 19:01",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 39.8,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/articleshow/136823606.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 1577,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 58,
+      "rsi_up": false,
+      "vm": 1.071385437634925,
+      "dp": 42.710900834231154,
+      "pct": -1.5517241379310345,
+      "above20": true,
+      "bu": "Long unwinding",
+      "pcr": 0.48,
+      "flow": "IN",
+      "sec": "Infrastructure",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "LT",
+     "name": "Larsen & Toubro Limited",
+     "headline": "AM Naik, who rose from junior engineer to L&T chairman, dies at 84",
+     "brief": "",
+     "source": "Economic Times",
+     "time": "17 Dec 19:54",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 39.1,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/am-naik-who-rose-from-junior-engineer-to-lt-chairman-dies-at-84/videoshow/136825210.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 67,
+      "rsi_up": false,
+      "vm": 0.8496596843538219,
+      "dp": 56.28872154600116,
+      "pct": 0.0,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.6,
+      "flow": "IN",
+      "sec": "Infrastructure",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "TATAPOWER",
+     "name": "Tata Power Company Limited",
+     "headline": "Tata Power takes village-level rooftop solar initiative to 100 villages",
+     "brief": "The initiative seeks to promote collective adoption of rooftop solar through local leadership and community participation, rather than relying on individual household adoption",
+     "source": "BusinessLine",
+     "time": "17 Dec 20:10",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/tata-power-takes-village-level-rooftop-solar-initiative-to-100-villages/article71827441.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7889,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 43,
+      "rsi_up": true,
+      "vm": 0.49540720720667136,
+      "dp": 45.27329286506683,
+      "pct": 0.5999077065066878,
+      "above20": false,
+      "bu": "Short covering",
+      "pcr": 0.6,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta in talks with Odisha for fresh bauxite supplies at current rates",
+     "brief": "The Supreme Court has allowed Vedanta and the Odisha government time to negotiate fresh bauxite supplies at prevailing rates amid a dispute over past differential payments",
+     "source": "Business Standard",
+     "time": "17 Dec 19:35",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/vedanta-in-talks-with-odisha-for-fresh-bauxite-supplies-at-current-rates-126121701163_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7889,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 34,
+      "rsi_up": false,
+      "vm": 0.8868407295794426,
+      "dp": 47.42897328424643,
+      "pct": -0.185201516888609,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.52,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "SWIGGY",
+     "name": "Swiggy Limited",
+     "headline": "Laid Off At Town Hall, Paid Rs 10 Lakh: What Swiggy Instamart Allegedly Offered One Ex-Manager",
+     "brief": "A former Swiggy Instamart senior manager says he received nearly Rs 10 lakh in severance, including two months' salary, pending dues and job-hunt assistance, after being laid off.",
+     "source": "NDTV Profit",
+     "time": "17 Dec 22:25",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 37.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/business/laid-off-at-town-hall-paid-rs-10-lakh-what-swiggy-instamart-allegedly-offered-one-ex-manager-12479892#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.0,
+      "ctx": -1.0,
+      "p_up": 56,
+      "p_dn": 44,
+      "avg": 0.34,
+      "n": 224,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 17285,
+      "t_avg": 0.12,
+      "edge": 1.9,
+      "rsi": 57,
+      "rsi_up": false,
+      "vm": 1.7043328899707662,
+      "dp": 18.033980224340176,
+      "pct": -4.669828529733678,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.69,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "COFORGE",
+     "name": "Coforge Limited",
+     "headline": "Broker\u2019s Call: Coforge (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "17 Dec 19:46",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 34.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-coforge-buy/article71826699.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.13,
+      "n": 1333,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 53,
+      "t_n": 9254,
+      "t_avg": 0.01,
+      "edge": -0.1,
+      "rsi": 64,
+      "rsi_up": false,
+      "vm": 0.30892367072712307,
+      "dp": 46.920019377690245,
+      "pct": 0.0,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.74,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-17"
+     }
+    },
+    {
+     "sym": "UBL",
+     "name": "United Breweries Limited",
+     "headline": "Vijay Mallya case: SC stays Diageo\u2019s win in \u20b92,700-crore UBL share dispute",
+     "brief": "The State Bank of India-led consortium of banks maintains that more than \u20b98,000 crore in dues owed by the defunct Kingfisher Airlines remained outstanding.",
+     "source": "Mint",
+     "time": "17 Dec 16:23",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 33.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.1,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3246,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3012,
+      "t_avg": 0.02,
+      "edge": -0.8,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 1.2086114717052079,
+      "dp": 71.56654281749407,
+      "pct": -0.7841328413284169,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-17"
+     }
+    }
+   ],
+   "since_txt": "Thu 17 Dec, 15:30",
+   "matched": 18,
+   "model": {
+    "test_from": "2026-06-25",
+    "test_base_up": 47,
+    "test_n": 58783,
+    "asof": "2026-12-17",
+    "from": "2025-12-26",
+    "sessions": 241,
+    "cases": 94229,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 41.06090373280943
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (18 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 25,709 - 25,786",
+ "bias_text": "GIFT Nifty 25,747.0 (+87 pts, +0.34% vs Nifty's last close). US: S&P 500 +3.19%, Nasdaq +4.14%, Dow +2.21%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive, crude easing. Opening call anchored on GIFT Nifty.",
+ "proj": 25747.5,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,709 - 25,786"
+ },
+ "mood_score": 0.34,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25349.650390625,
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.7710000038146972,
+  "headline": "India VIX 14.58 (+2.32%)",
+  "text": "India VIX 14.58 (+2.32%); USD/INR 92.19 (+0.10%); US 10-yr yield 4.97 (+1.55%). India VIX rose 2.3% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,660.25",
+   "pct": "-0.03%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "87.47",
+   "pct": "-2.44%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,703.10",
+   "pct": "-0.84%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "14.58",
+   "pct": "+2.32%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.188",
+   "pct": "+0.10%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.97",
+   "pct": "+1.55%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "48,973.79",
+   "pct": "+2.21%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,196.60",
+   "pct": "+3.19%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,420.18",
+   "pct": "+4.14%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,596.30",
+   "pct": "+0.95%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,175.51",
+   "pct": "+1.42%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "60,334.76",
+   "pct": "+0.95%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,112.17",
+   "pct": "+1.09%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,633.32",
+   "pct": "+0.48%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,150.41",
+   "pct": "-0.06%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 60,334.76 (+0.95%), Hang Seng 22,112.17 (+1.09%), Shanghai 3,633.32 (+0.48%), Kospi 5,150.41 (-0.06%). Wall Street: Dow 48,973.79 (+2.21%), S&P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,599 - 25,680",
+   "r": "25,822 - 25,965",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance R2 25,822 / R3 25,965; a slide below 25,680 exposes 25,599. (R1 inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,538 - 63,059",
+   "r": "63,902 - 64,223",
+   "note": "A sustained move above 63,902 opens up 64,223; a slide below 63,059 would expose 62,538.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026. Results today (1 companies): ANSALAPI."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "ADANIENT (In the news); TATASTEEL (In the news); SBIN (In the news); BANDHANBNK (Setup: SELL (A+)); JBMA (Setup: SELL (A+)); NMDC (Setup: SELL (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises | Top stocks to watch today: Adani Ent, BSE, Paytm, Tata Motors PV, Shalimar Paint"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "TRENT",
+    "pct": "+2.08%"
+   },
+   {
+    "sym": "NESTLEIND",
+    "pct": "+2.03%"
+   },
+   {
+    "sym": "ITC",
+    "pct": "+1.91%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "HCLTECH",
+    "pct": "-4.37%"
+   },
+   {
+    "sym": "INFY",
+    "pct": "-2.89%"
+   },
+   {
+    "sym": "TCS",
+    "pct": "-2.62%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}

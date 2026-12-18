@@ -2,6 +2,201 @@
  "schedule_id": "morning-pulse",
  "runs": [
   {
+   "generated_at": "2026-12-18T08:14:43+05:30",
+   "date": "2026-12-18",
+   "status": "ok",
+   "caption": "Morning Pulse 18 Dec",
+   "note": "",
+   "files": [
+    {
+     "name": "JCGG_Morning_Pulse_Infographic_2026-12-18.pdf",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Infographic_2026-12-18.pdf",
+     "type": "pdf",
+     "bytes": 821782
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Infographic_2026-12-18.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Infographic_2026-12-18.png",
+     "type": "png",
+     "bytes": 1385048
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_1.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_1.png",
+     "type": "png",
+     "bytes": 809277
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_2.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_2.png",
+     "type": "png",
+     "bytes": 284308
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_3.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_3.png",
+     "type": "png",
+     "bytes": 525945
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_4.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_4.png",
+     "type": "png",
+     "bytes": 322766
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_5.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_5.png",
+     "type": "png",
+     "bytes": 408620
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_6.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_6.png",
+     "type": "png",
+     "bytes": 399448
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_7.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_7.png",
+     "type": "png",
+     "bytes": 371699
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_8.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_8.png",
+     "type": "png",
+     "bytes": 237612
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_2026-12-18_9.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_2026-12-18_9.png",
+     "type": "png",
+     "bytes": 1346416
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_1.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_1.png",
+     "type": "png",
+     "bytes": 817408
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_2.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_2.png",
+     "type": "png",
+     "bytes": 276059
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_3.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_3.png",
+     "type": "png",
+     "bytes": 522866
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_4.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_4.png",
+     "type": "png",
+     "bytes": 308993
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_5.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_5.png",
+     "type": "png",
+     "bytes": 408791
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_6.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_6.png",
+     "type": "png",
+     "bytes": 420899
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_7.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_7.png",
+     "type": "png",
+     "bytes": 375151
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_8.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_8.png",
+     "type": "png",
+     "bytes": 249010
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_HI_2026-12-18_9.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_HI_2026-12-18_9.png",
+     "type": "png",
+     "bytes": 1346326
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_1.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_1.png",
+     "type": "png",
+     "bytes": 829008
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_2.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_2.png",
+     "type": "png",
+     "bytes": 311015
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_3.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_3.png",
+     "type": "png",
+     "bytes": 530431
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_4.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_4.png",
+     "type": "png",
+     "bytes": 362230
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_5.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_5.png",
+     "type": "png",
+     "bytes": 495712
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_6.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_6.png",
+     "type": "png",
+     "bytes": 485170
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_7.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_7.png",
+     "type": "png",
+     "bytes": 421296
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_8.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_8.png",
+     "type": "png",
+     "bytes": 293560
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Mobile_BN_2026-12-18_9.png",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Mobile_BN_2026-12-18_9.png",
+     "type": "png",
+     "bytes": 1348718
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Infographic_2026-12-18.json",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Infographic_2026-12-18.json",
+     "type": "json",
+     "bytes": 36182
+    },
+    {
+     "name": "JCGG_Morning_Pulse_Clip_2026-12-18.mp4",
+     "path": "reports/morning-pulse/JCGG_Morning_Pulse_Clip_2026-12-18.mp4",
+     "type": "mp4",
+     "bytes": 348512
+    }
+   ]
+  },
+  {
    "generated_at": "2026-12-17T08:12:57+05:30",
    "date": "2026-12-17",
    "status": "ok",
@@ -7559,5 +7754,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-17T08:12:57+05:30"
+ "updated_at": "2026-12-18T08:14:43+05:30"
 }
