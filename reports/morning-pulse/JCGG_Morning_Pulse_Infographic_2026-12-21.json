@@ -1,0 +1,1535 @@
+{
+ "book": {
+  "flows": {
+   "date": "18 Dec",
+   "fii": 4126.17,
+   "dii": -150.79
+  },
+  "pcr": {
+   "pcr": 0.9274513058875603,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "21 Dec 2026",
+  "date_iso": "2026-12-21",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 25,772 - 25,849"
+  },
+  "label": "Positive start likely",
+  "zone": "25,772 - 25,849",
+  "headline": "Positive start likely - Nifty zone 25,772 - 25,849",
+  "open_text": "Wall Street firm, Asia positive, crude easing. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25819.25,
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125
+  ],
+  "proj": 25810.9,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,728.55",
+    "pct": "+0.27%",
+    "pts": "+68.30"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,654.40",
+    "pct": "+0.08%",
+    "pts": "+67.85"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,909.60",
+    "pct": "+0.52%",
+    "pts": "+329.85"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "24,122.05",
+    "pct": "+0.38%",
+    "pts": "+92.45"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,421 - 25,575",
+    "r": "25,851 - 25,973",
+    "note": "A sustained move above 25,851 opens up 25,973; a slide below 25,575 would expose 25,421.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,917 - 63,413",
+    "r": "64,221 - 64,533",
+    "note": "A sustained move above 64,221 opens up 64,533; a slide below 63,413 would expose 62,917.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "49,574.63",
+    "pct": "+1.23%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,301.33",
+    "pct": "+1.46%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,888.18",
+    "pct": "+1.92%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,684.80",
+    "pct": "+0.84%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,464.88",
+    "pct": "+1.15%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "61,198.27",
+    "pct": "+1.18%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,168.48",
+    "pct": "+0.74%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,625.99",
+    "pct": "+0.17%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,203.47",
+    "pct": "+1.03%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "88.40",
+    "pct": "-1.80%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "81.40",
+    "pct": "+0.18%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,670.90",
+    "pct": "-0.19%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.295",
+    "pct": "-0.00%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.29",
+    "pct": "+0.00%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.98",
+    "pct": "+0.16%"
+   }
+  ],
+  "vix": {
+   "level": "13.39",
+   "pct": "-5.44%",
+   "gauge": 0.8304999828338623,
+   "text": "India VIX 13.39 (-5.44%); USD/INR 92.29 (-0.00%); US 10-yr yield 4.98 (+0.16%). India VIX eased 5.4% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026.",
+   "Results today (1 companies): TRAVELPLUS."
+  ],
+  "watch": [
+   [
+    "DRREDDY",
+    "In the news",
+    "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday,"
+   ],
+   [
+    "INDUSINDBK",
+    "Setup: BUY (A+)",
+    "Entry 1,016.3, stop 1,004.8, target 1,036.1"
+   ],
+   [
+    "NYKAA",
+    "Setup: BUY (A+)",
+    "Entry 387.3, stop 383.1, target 398.3"
+   ],
+   [
+    "MAXHEALTH",
+    "Setup: BUY (A+)",
+    "Entry 1,143.8, stop 1,131.7, target 1,162.5"
+   ],
+   [
+    "PPLPHARMA",
+    "Setup: BUY (A+)",
+    "Entry 275.5, stop 272.0, target 285.2"
+   ],
+   [
+    "TRENT",
+    "Volume surge (last session)",
+    "12.0x average volume, -0.78%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "Volume surge (last session)",
+    "7.3x average volume, +2.00%"
+   ]
+  ],
+  "headlines": [
+   "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin",
+   "LIVE: GIFT Nifty signals cautious start; Nikkei, Kospi up 1% each",
+   "Asian Stocks Rise After Wall Street Rally as US Inflation Data Looms",
+   "Stock Market LIVE: GIFT Nifty signals muted open; Asia mrkts rise on renewed optimism over AI-trade",
+   "Sillverton Industries IPO allotment today: How to check status on BSE, NSE and registrar",
+   "Svatantra Microfin IPO allotment today: How to check if you got shares on BSE, NSE and registrar",
+   "Stocks in news: NSE, IndiGo, Bank of Maharashtra and Zen Tech",
+   "GIFT Nifty rises, signals mildly positive start for Sensex, Nifty; Asian markets gain, Brent above $90"
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "INDUSINDBK",
+     "side": "BUY",
+     "entry": "1,016.31",
+     "sl": "1,004.85",
+     "t1": "1,036.10",
+     "t2": "1,053.29",
+     "rr": "1.7",
+     "risk": "11.46",
+     "riskpct": "1.13%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 36: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "side": "BUY",
+     "entry": "387.30",
+     "sl": "383.10",
+     "t1": "398.27",
+     "t2": "404.24",
+     "rr": "2.6",
+     "risk": "4.20",
+     "riskpct": "1.08%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 12,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 39: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "BUY",
+     "entry": "1,143.81",
+     "sl": "1,131.66",
+     "t1": "1,162.50",
+     "t2": "1,182.10",
+     "rr": "1.5",
+     "risk": "12.15",
+     "riskpct": "1.06%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 40: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "PPLPHARMA",
+     "side": "BUY",
+     "entry": "275.51",
+     "sl": "272.03",
+     "t1": "285.20",
+     "t2": "290.39",
+     "rr": "2.8",
+     "risk": "3.48",
+     "riskpct": "1.26%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "POONAWALLA",
+     "side": "BUY",
+     "entry": "544.97",
+     "sl": "538.75",
+     "t1": "555.57",
+     "t2": "564.90",
+     "rr": "1.7",
+     "risk": "6.22",
+     "riskpct": "1.14%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 33: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [],
+   "watch_buy": [
+    {
+     "sym": "AEGISLOG",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.35 < 1.5)"
+    },
+    {
+     "sym": "URBANCO",
+     "conv": 49,
+     "S": 12,
+     "why": "first target too close for the risk (R:R 1.46 < 1.5)"
+    },
+    {
+     "sym": "SUNPHARMA",
+     "conv": 49,
+     "S": 11,
+     "why": "RSI stretched"
+    },
+    {
+     "sym": "CIPLA",
+     "conv": 49,
+     "S": 11,
+     "why": "RSI stretched"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,810.5",
+   "pct": "+0.06%",
+   "premium": "+82 pts",
+   "vs": "+0.32%",
+   "asof": "21 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "+4.62%"
+   ],
+   [
+    "CIPLA",
+    "1,589.50",
+    "+4.54%"
+   ],
+   [
+    "TECHM",
+    "960.80",
+    "+3.15%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.45",
+    "+3.02%"
+   ],
+   [
+    "SBIN",
+    "1,112.00",
+    "+2.70%"
+   ]
+  ],
+  "losers": [
+   [
+    "BHARTIARTL",
+    "2,002.40",
+    "-1.75%"
+   ],
+   [
+    "AXISBANK",
+    "1,405.40",
+    "-1.70%"
+   ],
+   [
+    "ICICIBANK",
+    "1,636.30",
+    "-1.40%"
+   ],
+   [
+    "HDFCLIFE",
+    "596.70",
+    "-1.21%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,536.70",
+    "-0.89%"
+   ]
+  ],
+  "shock": [
+   [
+    "TRENT",
+    "3,195.90",
+    "12.0x avg vol",
+    "-0.78%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "889.00",
+    "7.3x avg vol",
+    "+2.00%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,170.80",
+    "3.5x avg vol",
+    "+4.62%"
+   ],
+   [
+    "BHARTIARTL",
+    "2,002.40",
+    "2.8x avg vol",
+    "-1.75%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,421",
+     "25,575",
+     "25,697",
+     "25,851",
+     "25,973"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,917",
+     "63,413",
+     "63,725",
+     "64,221",
+     "64,533"
+    ]
+   }
+  ],
+  "est": 0.32,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "ICICIBANK",
+     "name": "ICICI Bank Limited",
+     "headline": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank",
+     "brief": "ICICI Bank expects two further 25-basis-point repo rate increases, potentially taking India\u2019s benchmark rate to 6.5 per cent.",
+     "source": "Economic Times",
+     "time": "19 Dec 16:03",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 141.2,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/falling-energy-prices-reversal-in-global-rate-hikes-could-limit-further-rbi-rate-hikes-icici-bank/articleshow/136874163.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.2,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.12,
+      "n": 1977,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 54,
+      "rsi_up": false,
+      "vm": 0.6445677142817469,
+      "dp": 70.89058734649714,
+      "pct": -1.398011449231699,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.71,
+      "flow": "IN",
+      "sec": "Financial Services",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "KOTAKBANK",
+     "name": "Kotak Mahindra Bank Limited",
+     "headline": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+     "brief": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+     "source": "Business Standard",
+     "time": "18 Dec 21:57",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 132.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.8,
+      "ctx": 1.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.11,
+      "n": 1378,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 61,
+      "rsi_up": true,
+      "vm": 0.9397347691501903,
+      "dp": 61.978009531062604,
+      "pct": 0.3757949508575921,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.61,
+      "flow": "IN",
+      "sec": "Financial Services",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell?",
+     "brief": "On Friday, Vedanta Aluminium shares opened at \u20b9372.80 on the NSE, against their previous close of \u20b9365. The stock touched an intraday high of \u20b9376 and a low of \u20b9340 before closing at \u20b9349.15, down 4.34%.",
+     "source": "Mint",
+     "time": "20 Dec 16:10",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 130.3,
+     "also": [
+      "Business Standard",
+      "BusinessLine"
+     ],
+     "n": 4,
+     "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-in-focus-on-mon-dec-21-ahead-of-board-meet-for-share-buyback-ftse-inclusion-buy-or-sell-11797760775218.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.7,
+      "ctx": 2.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.29,
+      "n": 2761,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3042,
+      "t_avg": 0.02,
+      "edge": -0.6,
+      "rsi": 40,
+      "rsi_up": true,
+      "vm": 1.3914105436409707,
+      "dp": 57.63918333527825,
+      "pct": 1.934970842905105,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.52,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "TITAN",
+     "name": "Titan Company Limited",
+     "headline": "1 paisa per 8-gram coin: GRT Jewellers beats Titan, Malabar Gold in Tamil Nadu\u2019s Annan Seer Thittam tender",
+     "brief": "Tamil Nadu govt's procurement contract requires supplying eight-gram, 22-carat gold coins to multiple destinations across the state under the Annan Seer Thittam programme.",
+     "source": "Mint",
+     "time": "20 Dec 18:22",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 126.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/1-paisa-per-8-gram-coin-grt-jewellers-beats-titan-malabar-gold-in-tamil-nadu-s-annan-seer-thittam-tender-11797770168467.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 3489,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 46,
+      "rsi_up": false,
+      "vm": 0.9092404619936202,
+      "dp": 71.48153312550765,
+      "pct": -0.6816342180377455,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.48,
+      "flow": "IN",
+      "sec": "Consumer Durables",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "AUROPHARMA",
+     "name": "Aurobindo Pharma Limited",
+     "headline": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
+     "brief": "The transaction will strengthen the Hyderabad-based drugmaker\u2019s consumer health portfolio, expand its e-commerce capabilities and support entry into international markets",
+     "source": "BusinessLine",
+     "time": "19 Dec 18:04",
+     "tag": "DEAL",
+     "tone": "up",
+     "score": 125.0,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 3,
+     "link": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.8,
+      "ctx": 2.0,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": -0.11,
+      "n": 1378,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 63,
+      "rsi_up": true,
+      "vm": 1.0965075392368782,
+      "dp": 49.162093929448744,
+      "pct": 0.6941182610511029,
+      "above20": true,
+      "bu": null,
+      "pcr": 0.68,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "PATANJALI",
+     "name": "Patanjali Foods Limited",
+     "headline": "Patanjali Foods Buyback: Board To Review Rs 965 Crore Share Repurchase Terms On Jan. 4",
+     "brief": "Patanjali Foods had put its Rs 965 crore buyback on hold on December 18, citing share-price volatility and the minimum utilisation requirement.",
+     "source": "NDTV Profit",
+     "time": "21 Dec 07:06",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 120.6,
+     "also": [
+      "Business Standard",
+      "Mint"
+     ],
+     "n": 3,
+     "link": "https://www.ndtvprofit.com/markets/patanjali-foods-buyback-board-to-review-rs-965-crore-share-repurchase-terms-on-jan-4-12492035#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.25,
+      "n": 1178,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 26,
+      "rsi_up": false,
+      "vm": 1.4662215099994445,
+      "dp": 21.651388860397603,
+      "pct": -0.5111821086262054,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.53,
+      "flow": "IN",
+      "sec": "FMCG",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "LUPIN",
+     "name": "Lupin Limited",
+     "headline": "Lupin to sell Brazilian subsidiary MedQu\u00edmica to Biolab after 11 years",
+     "brief": "Lupin will retain its presence in Brazil through a new local affiliate focused on speciality medicines and differentiated therapies; financial terms of the deal were not disclosed",
+     "source": "Business Standard",
+     "time": "18 Dec 18:45",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 117.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-after-11-years-126121801039_1.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.7,
+      "ctx": 2.0,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.61,
+      "n": 244,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3042,
+      "t_avg": 0.02,
+      "edge": -0.6,
+      "rsi": 74,
+      "rsi_up": true,
+      "vm": 2.0865112960961483,
+      "dp": 51.8409863875935,
+      "pct": 3.7645883474864945,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.84,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "BPCL",
+     "name": "Bharat Petroleum Corporation Limited",
+     "headline": "Tamil Nadu VAT Dispute: BPCL faces \u20b93,306 crore penalty",
+     "brief": "The five show cause notices (SCN), which were received by the state-run OMC on December 8, are related to FY21 to FY25",
+     "source": "BusinessLine",
+     "time": "19 Dec 15:30",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 117.3,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/news/tamil-nadu-vat-dispute-bpcl-faces-3306-crore-penalty/article71834705.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.4,
+      "n": 162,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3042,
+      "t_avg": 0.02,
+      "edge": -0.6,
+      "rsi": 47,
+      "rsi_up": true,
+      "vm": 1.9917764360206838,
+      "dp": 73.26201004341236,
+      "pct": 0.6434134778191593,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.82,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "IRFC",
+     "name": "Indian Railway Finance Corporation Limited",
+     "headline": "Nirmala Sitharaman receives \u20b91,245 crore dividend cheque from IRFC; PSU get Maharatna status",
+     "brief": "IRFC has become the first Ministry of Railways public sector enterprise and India\u2019s 15th Central Public Sector Enterprise to receive Maharatna status.",
+     "source": "Mint",
+     "time": "20 Dec 12:41",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 108.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/nirmala-sitharaman-receives-1-245-crore-dividend-cheque-from-irfc-psu-get-maharatna-status-11797748680366.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7965,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 37,
+      "rsi_up": false,
+      "vm": 0.8776089785483048,
+      "dp": 30.49246830461471,
+      "pct": -0.9043927648578847,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.45,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "ONGC",
+     "name": "Oil & Natural Gas Corporation Limited",
+     "headline": "ONGC sets up wholly owned subsidiary in US to expand overseas energy presence",
+     "brief": "ONGC incorporated OVL USA Inc in Texas through overseas investment arm OVL Overseas IFSC Ltd on December 10, 2026.",
+     "source": "Economic Times",
+     "time": "19 Dec 14:05",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 90.0,
+     "also": [
+      "Business Standard",
+      "BusinessLine"
+     ],
+     "n": 3,
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-sets-up-wholly-owned-subsidiary-in-us-to-expand-overseas-energy-presence/articleshow/136872247.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.8,
+      "ctx": 1.0,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7965,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 40,
+      "rsi_up": true,
+      "vm": 0.8358084300694094,
+      "dp": 61.62089272409793,
+      "pct": 0.6960556844547563,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.36,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "BSE",
+     "name": "BSE Limited",
+     "headline": "BSE shares jump 9.2% as brokerages give thumbs up to price hike",
+     "brief": "Higher options and MPS charges should outweigh lower cash equity charges, say brokerages",
+     "source": "BusinessLine",
+     "time": "18 Dec 21:33",
+     "tag": "SHARES",
+     "tone": "up",
+     "score": 85.2,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 2.2,
+      "ctx": 2.5,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.21,
+      "n": 426,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3042,
+      "t_avg": 0.02,
+      "edge": -0.6,
+      "rsi": 67,
+      "rsi_up": true,
+      "vm": 4.708955034098362,
+      "dp": 37.50480300433635,
+      "pct": 9.210726030862645,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 1.06,
+      "flow": "IN",
+      "sec": "Financial Services",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "ASHOKLEY",
+     "name": "Ashok Leyland Limited",
+     "headline": "Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia",
+     "brief": "Ashok Leyland has incorporated a wholly owned Indonesian subsidiary to trade and service commercial vehicles, including electric vehicles.",
+     "source": "Mint",
+     "time": "20 Dec 07:15",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 79.5,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.7,
+      "ctx": -0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7965,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 39,
+      "rsi_up": false,
+      "vm": 0.7425525882039634,
+      "dp": 55.487464194004,
+      "pct": -0.7516251354279615,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.53,
+      "flow": "WEAK",
+      "sec": "Auto",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "PVRINOX",
+     "name": "PVR INOX Limited",
+     "headline": "PVR INOX partners with M3M India to open 11 screens in Noida\u2019s The Cullinan, Gurugram\u2019s 65th Avenue | What we know",
+     "brief": "PVR INOX has partnered with real estate developer M3M India Group to set up 11 premium cinema screens across Noida and Gurugram.",
+     "source": "Mint",
+     "time": "20 Dec 07:59",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 65.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/pvr-inox-partners-with-m3m-india-to-open-11-screens-in-noida-s-the-cullinan-gurugram-s-65th-avenue-what-we-know-11797733064352.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.05,
+      "n": 1599,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 1.3706527191955666,
+      "dp": 51.443154175682494,
+      "pct": -1.5746221481523972,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Media",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "PREMIERENE",
+     "name": "Premier Energies Limited",
+     "headline": "'Buy' Premier Energies, Saatvik Green Energy Shares: Valuations In Line With Global Peers, Says MOFSL; Check Target Prices",
+     "brief": "Government's decision to retain the December 31, 2026 deadline for the second Approved List of Models and Manufacturers strengthens the demand outlook for domestic solar module manufacturers, believes the brokerage.",
+     "source": "NDTV Profit",
+     "time": "21 Dec 07:36",
+     "tag": "BROKERAGE",
+     "tone": "up",
+     "score": 64.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/premier-energies-saatvik-green-energy-mofsl-reiterates-buy-sees-almm-ii-boosting-solar-demand-check-target-prices-12492081#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": -0.5,
+      "p_up": 63,
+      "p_dn": 37,
+      "avg": 1.65,
+      "n": 318,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 6540,
+      "t_avg": 0.21,
+      "edge": 2.4,
+      "rsi": 27,
+      "rsi_up": false,
+      "vm": 21.032285126906075,
+      "dp": 34.38242946132471,
+      "pct": -7.21911540416878,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.5,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "ABREL",
+     "name": "Aditya Birla Real Estate Limited",
+     "headline": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
+     "brief": "Birla Estates, an Aditya Birla Real Estate subsidiary, has partnered with Shipra Group to build a housing project in Noida\u2019s Sector 43.",
+     "source": "Economic Times",
+     "time": "18 Dec 20:32",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 62.6,
+     "also": [],
+     "n": 1,
+     "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 3291,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 3042,
+      "t_avg": 0.02,
+      "edge": -0.6,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 0.5458117407056887,
+      "dp": 47.215354879309565,
+      "pct": 0.05542798321322496,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Realty",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "RELIANCE",
+     "name": "Reliance Industries Limited",
+     "headline": "Reliance Industries dissolves China-based subsidiary Radisys Shanghai",
+     "brief": "Radisys Shanghai was a non-operating entity and reported nil turnover in calendar year 2025",
+     "source": "BusinessLine",
+     "time": "19 Dec 15:16",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 52.4,
+     "also": [
+      "Business Standard"
+     ],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/reliance-industries-dissolves-china-based-subsidiary-radisys-shanghai/article71834617.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7965,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 33,
+      "rsi_up": true,
+      "vm": 0.8358393775751409,
+      "dp": 59.183656885265044,
+      "pct": 0.1607717041800643,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.41,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "MAHABANK",
+     "name": "Bank of Maharashtra",
+     "headline": "Cyber fraud at Bank of Maharashtra exposes weak links in security",
+     "brief": "A cyberattack on Bank of Maharashtra involving the alleged siphoning of Rs 92.54 crore from institutional accounts has exposed potential vulnerabilities in the digital safeguards banks rely on to authenticate transactions and...",
+     "source": "Business Standard",
+     "time": "20 Dec 23:14",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 43.5,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 2,
+     "link": "https://www.business-standard.com/companies/news/cyber-fraud-at-bank-of-maharashtra-exposes-weak-links-in-security-126122000326_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 54,
+      "avg": 0.02,
+      "n": 3489,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 45,
+      "rsi_up": true,
+      "vm": 0.8365530966727064,
+      "dp": 37.403223342321695,
+      "pct": 0.47028644719965557,
+      "above20": false,
+      "bu": "Short covering",
+      "pcr": 0.55,
+      "flow": "IN",
+      "sec": "PSU Bank",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
+     "brief": "Former Infosys CEO Vishal Sikka has warned that AI could transform India's IT and BPO sectors, reducing the need for software developers.",
+     "source": "Mint",
+     "time": "20 Dec 12:01",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.3,
+      "ctx": 1.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.07,
+      "n": 7965,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 40,
+      "rsi_up": true,
+      "vm": 0.8177248935023802,
+      "dp": 50.084984538076874,
+      "pct": 0.337837837837842,
+      "above20": false,
+      "bu": "Long build-up",
+      "pcr": 0.48,
+      "flow": "IN",
+      "sec": "IT",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 21: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+     "brief": "Gold prices recovered after declining more than 1% in the previous session, with easing crude oil prices offering support. Investors are now tracking the November PCE inflation data due on December 23.",
+     "source": "NDTV Profit",
+     "time": "21 Dec 07:18",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 40.4,
+     "also": [
+      "BusinessLine"
+     ],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-21-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12492026#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.25,
+      "n": 1178,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9628,
+      "t_avg": -0.02,
+      "edge": -0.3,
+      "rsi": 29,
+      "rsi_up": true,
+      "vm": 0.5622740412840181,
+      "dp": 26.646143477132277,
+      "pct": 0.9525474088962765,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-18"
+     }
+    },
+    {
+     "sym": "TECHM",
+     "name": "Tech Mahindra Limited",
+     "headline": "Tech Mahindra overtakes Wipro in market capitalisation at \u20b91.88 trillion",
+     "brief": "Tech Mahindra's market capitalisation reached \u20b91.88 trillion against Wipro's \u20b91.85 trillion amid improved financial performance under the leadership of CEO Mohit Joshi",
+     "source": "Business Standard",
+     "time": "18 Dec 19:41",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 39.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/tech-mahindra-overtakes-wipro-in-market-capitalisation-at-1-88-trillion-126121801158_1.html",
+     "trend": null
+    }
+   ],
+   "since_txt": "Fri 18 Dec, 15:30",
+   "matched": 25,
+   "model": {
+    "test_from": "2026-06-29",
+    "test_base_up": 46,
+    "test_n": 58791,
+    "asof": "2026-12-18",
+    "from": "2025-12-26",
+    "sessions": 242,
+    "cases": 94737,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 42.71653543307087
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (21 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 25,772 - 25,849",
+ "bias_text": "GIFT Nifty 25,810.5 (+82 pts, +0.32% vs Nifty's last close). US: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street firm, Asia positive, crude easing. Opening call anchored on GIFT Nifty.",
+ "proj": 25810.9,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,772 - 25,849"
+ },
+ "mood_score": 0.32,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25819.25,
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25,
+  25728.55078125
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.8304999828338623,
+  "headline": "India VIX 13.39 (-5.44%)",
+  "text": "India VIX 13.39 (-5.44%); USD/INR 92.29 (-0.00%); US 10-yr yield 4.98 (+0.16%). India VIX eased 5.4% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,728.55",
+   "pct": "+0.27%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "88.40",
+   "pct": "-1.80%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,670.90",
+   "pct": "-0.19%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "13.39",
+   "pct": "-5.44%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.295",
+   "pct": "-0.00%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "4.98",
+   "pct": "+0.16%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "49,574.63",
+   "pct": "+1.23%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,301.33",
+   "pct": "+1.46%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,888.18",
+   "pct": "+1.92%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,684.80",
+   "pct": "+0.84%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,464.88",
+   "pct": "+1.15%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "61,198.27",
+   "pct": "+1.18%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,168.48",
+   "pct": "+0.74%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,625.99",
+   "pct": "+0.17%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,203.47",
+   "pct": "+1.03%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 61,198.27 (+1.18%), Hang Seng 22,168.48 (+0.74%), Shanghai 3,625.99 (+0.17%), Kospi 5,203.47 (+1.03%). Wall Street: Dow 49,574.63 (+1.23%), S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,421 - 25,575",
+   "r": "25,851 - 25,973",
+   "note": "A sustained move above 25,851 opens up 25,973; a slide below 25,575 would expose 25,421.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,917 - 63,413",
+   "r": "64,221 - 64,533",
+   "note": "A sustained move above 64,221 opens up 64,533; a slide below 63,413 would expose 62,917.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 22 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026. Results today (1 companies): TRAVELPLUS."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "DRREDDY (In the news); KOTAKBANK (In the news); INDUSINDBK (Setup: BUY (A+)); NYKAA (Setup: BUY (A+)); MAXHEALTH (Setup: BUY (A+)); PPLPHARMA (Setup: BUY (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin | LIVE: GIFT Nifty signals cautious start; Nikkei, Kospi up 1% each"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "SUNPHARMA",
+    "pct": "+4.62%"
+   },
+   {
+    "sym": "CIPLA",
+    "pct": "+4.54%"
+   },
+   {
+    "sym": "TECHM",
+    "pct": "+3.15%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "BHARTIARTL",
+    "pct": "-1.75%"
+   },
+   {
+    "sym": "AXISBANK",
+    "pct": "-1.70%"
+   },
+   {
+    "sym": "ICICIBANK",
+    "pct": "-1.40%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
