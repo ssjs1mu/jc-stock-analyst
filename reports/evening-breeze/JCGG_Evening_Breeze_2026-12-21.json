@@ -1,0 +1,392 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "21 Dec 2026",
+  "date_iso": "2026-12-21",
+  "mood": {
+   "key": "bear",
+   "label": "Weak close",
+   "sub": "Nifty -0.65% in the session"
+  },
+  "label": "Weak close",
+  "headline": "Nifty slips 0.65%, Banks lag",
+  "summary": "Nifty 50 closed at 25,562.55 (-0.65%) and Sensex at 83,277.82 (-0.45%). Banks: Bank Nifty -1.57%. India VIX 13.61 (+1.68%). Brent crude -2.62%, USD/INR 92.360. 12 of 50 Nifty stocks advanced and 37 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,562.55",
+    "pct": "-0.65%",
+    "pts": "-166.00"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "83,277.82",
+    "pct": "-0.45%",
+    "pts": "-376.58"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "62,906.95",
+    "pct": "-1.57%",
+    "pts": "-1002.65"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,916.50",
+    "pct": "-0.85%",
+    "pts": "-205.55"
+   }
+  ],
+  "spark": [
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125
+  ],
+  "flows": {
+   "date": "18 Dec",
+   "fii": 4126.17,
+   "dii": -150.79
+  },
+  "breadth": {
+   "up": 12,
+   "dn": 37
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,391 - 25,477",
+    "r": "25,705 - 25,847",
+    "note": "A close above 25,705 opens up 25,847; a slide below 25,477 would expose 25,391."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,192 - 62,549",
+    "r": "63,591 - 64,276",
+    "note": "A close above 63,591 opens up 64,276; a slide below 62,549 would expose 62,192."
+   }
+  ],
+  "events": [
+   "Nifty weekly expiry today (Tue 22 Dec 2026)."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "49,574.63",
+    "pct": "+1.23%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,301.33",
+    "pct": "+1.46%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,888.18",
+    "pct": "+1.92%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,704.24",
+    "pct": "+0.18%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,709.25",
+    "pct": "+0.96%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "61,438.76",
+    "pct": "+1.58%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,214.80",
+    "pct": "+0.95%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,624.26",
+    "pct": "+0.12%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,290.34",
+    "pct": "+2.72%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "87.66",
+    "pct": "-2.62%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.67",
+    "pct": "-0.71%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,663.50",
+    "pct": "-0.39%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.360",
+    "pct": "+0.07%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.21",
+    "pct": "-0.07%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "4.98",
+    "pct": "+0.16%"
+   }
+  ],
+  "vix": {
+   "level": "13.61",
+   "pct": "+1.68%",
+   "gauge": 0.8192500114440918,
+   "text": "India VIX 13.61."
+  },
+  "headlines": [
+   "Rupee Rises 14 Paise To 92.24 Against US Dollar As FII Inflows Offset Crude Oil Concerns",
+   "Sensex tumbles 376 points, Nifty slips below 25,570 amid rising crude prices, PSU bank weakness",
+   "Stock Market Highlights: Sensex Settles 370 Points Lower; Nifty Closes Above 25,560; Dr. Reddy's, Cipla Drag Most",
+   "Market Closing: Sensex Falls 377 Points, Nifty Ends Below 25,600; PSU Bank, Cement Stocks Lead Selloff",
+   "News by CNBC TV18 on TradingView, 2026-12-21",
+   "Market wrap, Dec 21: SENSEX closed 376 pts lower, NIFTY50 ends at 25,553; Adani Enterprises leads pack of losers",
+   "SENSEX tumbles over 500 pts, NIFTY below 25,600; BoM, ABB, Crompton Greaves among buzzing stocks",
+   "Sensex, Nifty 50 end lower, mid, small-caps underperform; SBI, Reliance among top drags"
+  ],
+  "gainers": [
+   [
+    "TITAN",
+    "4,742.00",
+    "+1.70%"
+   ],
+   [
+    "WIPRO",
+    "189.60",
+    "+1.50%"
+   ],
+   [
+    "INFY",
+    "1,115.00",
+    "+1.47%"
+   ],
+   [
+    "TRENT",
+    "3,235.00",
+    "+1.22%"
+   ],
+   [
+    "BHARTIARTL",
+    "2,016.90",
+    "+0.72%"
+   ]
+  ],
+  "losers": [
+   [
+    "ADANIENT",
+    "2,265.80",
+    "-5.03%"
+   ],
+   [
+    "DRREDDY",
+    "1,327.00",
+    "-4.24%"
+   ],
+   [
+    "CIPLA",
+    "1,525.60",
+    "-4.02%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,790.00",
+    "-2.71%"
+   ],
+   [
+    "SBIN",
+    "1,083.00",
+    "-2.61%"
+   ]
+  ],
+  "shock": [
+   [
+    "ADANIENT",
+    "2,265.80",
+    "44.9x avg vol",
+    "-5.03%"
+   ],
+   [
+    "DRREDDY",
+    "1,327.00",
+    "3.4x avg vol",
+    "-4.24%"
+   ],
+   [
+    "BPCL",
+    "297.00",
+    "1.6x avg vol",
+    "-0.07%"
+   ]
+  ],
+  "opening": {
+   "label": "Flat to marginally mixed start",
+   "zone": "25,547 - 25,624",
+   "headline": "Flat to marginally mixed start: Wall Street firm, Asia positive, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,585.5 (+23 pts, +0.09% vs Nifty's last close).",
+    "US: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%.",
+    "Asia this morning: Nikkei +1.58%, Hang Seng +0.95%, Kospi +2.72%.",
+    "Currency, crude and volatility: Brent 87.66 (-2.62%); USD/INR 92.360 (+0.07%); India VIX 13.61 (+1.68%)."
+   ],
+   "next": "Tuesday, 22 December 2026",
+   "mood": "neutral",
+   "gift": {
+    "last": "25,585.5",
+    "pct": "+0.93%",
+    "premium": "+23 pts",
+    "vs": "+0.09%",
+    "asof": "21 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Tuesday, 22 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [
+    {
+     "sym": "GAIL",
+     "what": "Interim Dividend - Rs 5 Per Share"
+    },
+    {
+     "sym": "923GS2043",
+     "what": "Interest Payment"
+    }
+   ],
+   "due": [
+    {
+     "t": "20:30",
+     "ccy": "USD",
+     "title": "CB Consumer Confidence",
+     "hi": false,
+     "fc": "101.6"
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,730, flat from the previous close of 25,729.",
+   "The index dipped to a low of 25,533 (-0.76%) around 2:25 PM and touched a high of 25,760 (+0.12%) around 9:15 AM.",
+   "It settled at 25,563 (-0.65%), near the bottom of the day's range, so sellers stayed in charge into the close.",
+   "12 of the 50 Nifty stocks advanced and 37 declined; Bank Nifty lagged (-1.57%).",
+   "Latest institutional data (18 Dec): FII/FPI net +4126 Cr, DII net -151 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,301.33 (+1.46%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$87.66 (-2.62%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.360 (+0.07%), US 10-year yield 4.98% (+0.16%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,585.5 (+0.09% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "ADANIENT",
+    "2,265.80",
+    "6.1%",
+    "-5.03%"
+   ],
+   [
+    "TRENT",
+    "3,235.00",
+    "4.0%",
+    "+1.22%"
+   ],
+   [
+    "DRREDDY",
+    "1,327.00",
+    "3.9%",
+    "-4.24%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,790.00",
+    "3.6%",
+    "-2.71%"
+   ],
+   [
+    "INDUSINDBK",
+    "995.65",
+    "3.4%",
+    "-1.95%"
+   ],
+   [
+    "CIPLA",
+    "1,525.60",
+    "3.3%",
+    "-4.02%"
+   ]
+  ],
+  "pv_up": [],
+  "pv_dn": [
+   [
+    "ADANIENT",
+    "2,265.80",
+    "44.9x vol",
+    "-5.03%"
+   ],
+   [
+    "DRREDDY",
+    "1,327.00",
+    "3.4x vol",
+    "-4.24%"
+   ]
+  ],
+  "asof": "04:10 PM IST"
+ },
+ "title": "Evening Breeze (21 Dec 2026)",
+ "headline": "Nifty slips 0.65%, Banks lag",
+ "mood": {
+  "key": "bear",
+  "label": "Weak close",
+  "sub": "Nifty -0.65% in the session"
+ },
+ "mood_score": -0.9032766826857748,
+ "mood_pic": "bear_over_bull",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
