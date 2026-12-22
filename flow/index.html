@@ -125,7 +125,7 @@ function paintHeader() {
   $('stamp').title = 'Last trade time in feed: ' + (last ? istStamp(new Date(last)) : '—');
   const ms = marketState(), dot = $('dot');
   dot.className = 'live' + (D.stale ? ' stale' : ms === 'open' ? '' : ' off');
-  $('next').textContent = (D.stale ? 'Saved copy (' + D.stale + ') · ' : '') + (ms === 'open' ? 'Market open' : ms === 'pre' ? 'Pre-open' : 'Market closed · last session') + ' · ' + D.rows.length + ' stocks';
+  $('next').textContent = (D.stale ? 'Saved copy (' + D.stale + ') · ' : '') + (ms === 'open' ? 'Market open' : ms === 'pre' ? 'Pre-open' : 'Market closed · last session') + ' · ' + D.rows.length + ' stocks ·';
 }
 
 /* ---------- layout + static strands ---------- */
@@ -135,10 +135,10 @@ function bez(p0, p1, p2, p3, t) { const u = 1 - t; return u * u * u * p0 + 3 * u
 function render() {
   const D = DATA, W = Math.max(360, $('wrap').clientWidth - 12), narrow = W < 760;
   const rows = D.rows.slice().sort((a, b) => b.ch - a.ch), up = rows.filter((r) => r.ch >= 0), dn = rows.filter((r) => r.ch < 0);
-  const cols = W >= 1500 ? 5 : W >= 1150 ? 4 : W >= 760 ? 3 : 2, rowH = narrow ? 15 : 17, top = 34;
+  const cols = W >= 1600 ? 5 : W >= 1150 ? 4 : W >= 760 ? 3 : 2, rowH = narrow ? 15 : 17, top = 34;
   const gRows = Math.ceil(up.length / cols), lRows = Math.ceil(dn.length / cols), gap = 26;
   const H = top + (gRows + lRows) * rowH + gap + 30;
-  const secW = narrow ? 112 : 190, tileW = narrow ? 70 : 104, gridX = W - cols * tileW - 4, ax = Math.round(secW + (gridX - secW) * 0.5);
+  const secW = narrow ? 112 : 190, tileW = narrow ? 76 : 116, gridX = W - cols * tileW - 4, ax = Math.round(secW + (gridX - secW) * 0.5);
   // sectors
   const map = new Map();
   for (const r of rows) { const s = map.get(r.sec) || { name: r.sec, val: 0, w: 0, up: 0, dn: 0, rows: [] }; s.val += r.val; s.w += r.ch * r.val; r.ch >= 0 ? s.up++ : s.dn++; s.rows.push(r); map.set(r.sec, s); }
@@ -225,7 +225,7 @@ function drawStatic() {
     c.fillRect(r.tx, r.ty, r.tw, r.th);
     c.fillStyle = '#fff'; c.font = '700 ' + (L.narrow ? 9 : 10.5) + 'px Segoe UI, Roboto, sans-serif';
     c.fillText(r.s.length > (L.narrow ? 9 : 11) ? r.s.slice(0, L.narrow ? 8 : 10) + '…' : r.s, r.tx + 3, r.ty + r.th - 4);
-    c.textAlign = 'right'; c.fillStyle = r.ch >= 0 ? '#b7ffd6' : '#ffc4ca'; c.fillText((r.ch >= 0 ? '+' : '') + r.ch.toFixed(1), r.tx + r.tw - 3, r.ty + r.th - 4); c.textAlign = 'left';
+    c.textAlign = 'right'; c.fillStyle = r.ch >= 0 ? '#b7ffd6' : '#ffc4ca'; c.fillText((r.ch >= 0 ? '+' : '') + r.ch.toFixed(L.narrow ? 1 : 2), r.tx + r.tw - 3, r.ty + r.th - 4); c.textAlign = 'left';
   }
   c.globalAlpha = 1;
 }
