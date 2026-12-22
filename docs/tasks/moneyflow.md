@@ -17,3 +17,6 @@ Asked 22 Dec 2026: "a live page like this" (a reel of a dark money-flow board: g
 Which jcgg-dashboard page · button on the client link · Large / Mid / Small Cap filters · pivot pop-up with major S/R · volume / order outflow.
 - Preview (not linked): `flow/preview.html` — cap chips (Small Cap waits for the Smallcap 250 list), Lines By: Traded Value / Volume Vs 10D Avg / Est. Buy-Sell Pressure (close-location in day range × traded value), tap a stock = daily pivot pop-up (classic, prev day H/L, 20D swing H/L, Camarilla H3/L3; nearest each side shaded).
 - Nothing added to menus or client link until Joshi says yes.
+
+## 22 Dec: built into jcgg-dashboard (Joshi: "go ahead and build the plan")
+- Page lives at jcgg-dashboard `moneyflow.html` (see that repo's docs/tasks/moneyflow.md). This repo provides `data/caps.json` (pipeline/constituents.py caps()) and the backend `liveq&ttl=60` (60 s shared cache).

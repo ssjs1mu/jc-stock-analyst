@@ -81,7 +81,37 @@ def extra():
     print('::warning::microcap250 not fetched: ' + last[:200])
 
 
+def caps():
+    """Market-cap groups for the Live Money Flow board -> data/caps.json (non-fatal).
+    Nifty 500 with NSE industry per stock; Large = Nifty 100, Mid = Nifty Midcap 150, Small = Nifty Smallcap 250."""
+    want = {'n500': ['ind_nifty500list.csv'], 'mid150': ['ind_niftymidcap150list.csv'], 'small250': ['ind_niftysmallcap250list.csv']}
+    out, ind = {}, {}
+    for k, files in want.items():
+        last = ''
+        for f in files:
+            for b in BASE:
+                try:
+                    st, _, txt = get(b + f)
+                    if 'Symbol' not in txt[:400]: raise ValueError('not a constituent csv')
+                    rows = list(csv.DictReader(io.StringIO(txt.lstrip('\ufeff'))))
+                    syms = []
+                    for r in rows:
+                        sy = (r.get('Symbol') or '').strip()
+                        if not sy or sy.upper().startswith('DUMMY'): continue
+                        syms.append(sy)
+                        if (r.get('Industry') or '').strip(): ind[sy] = r['Industry'].strip()
+                    if len(syms) >= 50: out[k] = syms; break
+                except Exception as e:
+                    last = f'{b}{f}: {type(e).__name__} {e}'
+            if k in out: break
+        if k not in out: print(f'::warning::caps {k} not fetched: {last[:200]}')
+    if 'n500' in out:
+        json.dump({'updated': datetime.datetime.utcnow().isoformat(timespec='seconds') + 'Z', 'source': 'niftyindices.com', 'groups': out, 'industry': ind}, open('data/caps.json', 'w'), separators=(',', ':'))
+        print('::notice::caps ' + ', '.join(f'{k} {len(v)}' for k, v in out.items()))
+
+
 if __name__ == '__main__':
     main()
     extra()
     equity_list()
+    caps()

@@ -47,7 +47,7 @@ function doGet(e) {
     else if (p.action === 'nse') out = nseBundle_(p.symbol);
     else if (p.action === 'universe') out = bfUniverse_();
     else if (p.action === 'ytlive') out = ytLive_(p.channel);
-    else if (p.action === 'liveq') out = liveQ_(p.symbols);
+    else if (p.action === 'liveq') out = liveQ_(p.symbols, p.ttl);
     else if (p.action === 'qstat') out = qStat_(p.symbols);
     else if (p.action === 'qfund') out = qFund_(p.symbols);
     else if (p.action === 'dailyb') out = dailyBatch_(p.symbols, p.range);
@@ -187,12 +187,12 @@ function bfUniverse_() {
   return JSON.stringify({ src: list.length ? src : '', list: list, ts: new Date().toISOString() });
 }
 /* live quotes for up to ~500 symbols in a handful of Yahoo v7/quote calls (crumb auth): [price, prevClose, open, dayHigh, dayLow, dayVolume, avgVol10d, marketTime, 52wHigh, 52wLow] */
-function liveQ_(symbols) {
+function liveQ_(symbols, ttl) {
   var syms = String(symbols || '').split(',').filter(String).slice(0, 520), out = {}, codes = [];
   var lk = 'lq:' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, syms.slice().sort().join(','))).slice(0, 40), lc = CacheService.getScriptCache();
   try { var lh = lc.get(lk); if (lh) return lh; } catch (e) {}
   actTally_({ action: 'miss:liveq' });
-  var res = liveQRaw_(syms); try { if (res.length < 95000 && res.indexOf('"ok":true') > -1) lc.put(lk, res, 25); } catch (e) {}
+  var res = liveQRaw_(syms); try { if (res.length < 95000 && res.indexOf('"ok":true') > -1) lc.put(lk, res, String(ttl) === '60' ? 60 : 25); } catch (e) {}
   return res;
 }
 function liveQRaw_(syms) {
