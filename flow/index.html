@@ -279,7 +279,7 @@ cv.addEventListener('click', (e) => { const b = cv.getBoundingClientRect(), h = 
 /* ---------- quota (% of the free Apps Script URL-fetch day used, counted in-app) ---------- */
 async function quota() {
   try { const s = await getJSON(BE + '?action=vstats&site=stock', 20000); if (!s || !s.google) return; const p = s.google.pct;
-    $('quota').innerHTML = 'Quota <span class="qb"><i style="width:' + Math.min(100, p) + '%;background:' + (p >= 80 ? '#ff3b4e' : p >= 50 ? '#f5c04a' : '#19e07a') + '"></i></span>' + p + '% used · resets 12:00 AM IST';
+    $('quota').innerHTML = 'Quota <span class="qb"><i style="width:' + Math.min(100, p) + '%;background:' + (p >= 80 ? '#ff3b4e' : p >= 50 ? '#f5c04a' : '#19e07a') + '"></i></span>' + p + '% used · resets 1:30 PM IST';
   } catch (e) {}
 }
 
