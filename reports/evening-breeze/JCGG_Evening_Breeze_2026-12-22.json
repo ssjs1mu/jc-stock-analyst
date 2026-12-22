@@ -1,0 +1,393 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "22 Dec 2026",
+  "date_iso": "2026-12-22",
+  "mood": {
+   "key": "bear",
+   "label": "Weak close",
+   "sub": "Nifty -0.38% in the session"
+  },
+  "label": "Weak close",
+  "headline": "Nifty slips 0.38%",
+  "summary": "Nifty 50 closed at 25,465.20 (-0.38%) and Sensex at 82,831.56 (-0.54%). Banks: Bank Nifty -0.27%. India VIX 13.38 (-1.78%). Brent crude -1.08%, USD/INR 92.790. 16 of 50 Nifty stocks advanced and 32 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,465.20",
+    "pct": "-0.38%",
+    "pts": "-97.35"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "82,831.56",
+    "pct": "-0.54%",
+    "pts": "-446.26"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "62,739.00",
+    "pct": "-0.27%",
+    "pts": "-167.95"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,789.20",
+    "pct": "-0.53%",
+    "pts": "-127.30"
+   }
+  ],
+  "spark": [
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875
+  ],
+  "flows": {
+   "date": "18 Dec",
+   "fii": 4126.17,
+   "dii": -150.79
+  },
+  "breadth": {
+   "up": 16,
+   "dn": 32
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,079 - 25,272",
+    "r": "25,634 - 25,803",
+    "note": "A close above 25,634 opens up 25,803; a slide below 25,272 would expose 25,079."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "61,308 - 62,023",
+    "r": "63,254 - 63,769",
+    "note": "A close above 63,254 opens up 63,769; a slide below 62,023 would expose 61,308."
+   }
+  ],
+  "events": [
+   "Next Nifty MONTHLY expiry: Tue 29 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "49,799.83",
+    "pct": "+0.45%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,349.16",
+    "pct": "+0.66%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "25,017.28",
+    "pct": "+0.52%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,777.86",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "25,964.51",
+    "pct": "+0.69%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "61,013.60",
+    "pct": "-0.69%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,230.68",
+    "pct": "+0.07%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,603.06",
+    "pct": "-0.59%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,173.41",
+    "pct": "-2.21%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "89.63",
+    "pct": "-1.08%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "82.68",
+    "pct": "+0.90%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,602.10",
+    "pct": "-0.93%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.790",
+    "pct": "+0.53%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.12",
+    "pct": "-0.04%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.01",
+    "pct": "+0.62%"
+   }
+  ],
+  "vix": {
+   "level": "13.38",
+   "pct": "-1.78%",
+   "gauge": 0.831125020980835,
+   "text": "India VIX 13.38."
+  },
+  "headlines": [
+   "Stock Market Today Highlights: Sensex, Nifty Extend Losing Streak; Media, Auto Stocks Drag",
+   "European shares rise and Wall Street looks weaker on US chip curbs",
+   "Stock Market Holidays 2027: NSE, BSE Release Full List, Markets Shut On 10 Weekdays",
+   "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Trump Announces 100% Tariff on Anthracit",
+   "Nasdaq futures fall 1% as chip stocks slide on US export curbs; Dow futures buck weakness",
+   "Stock Market Holiday Calendar 2027: Republic Day to Diwali - BSE, NSE to remain closed on these dates next year",
+   "Stock Market Holiday 2027 Calendar Awaited for NSE and BSE as Maharashtra Notifies Public Holidays",
+   "Jakarta Stocks Extend Losses as Rupiah Weakness and Capital Outflows Weigh"
+  ],
+  "gainers": [
+   [
+    "DIVISLAB",
+    "12,924.00",
+    "+2.57%"
+   ],
+   [
+    "TITAN",
+    "4,800.00",
+    "+1.22%"
+   ],
+   [
+    "JSWSTEEL",
+    "1,315.20",
+    "+1.13%"
+   ],
+   [
+    "TCS",
+    "2,533.00",
+    "+0.77%"
+   ],
+   [
+    "POWERGRID",
+    "268.45",
+    "+0.66%"
+   ]
+  ],
+  "losers": [
+   [
+    "ASIANPAINT",
+    "2,485.00",
+    "-2.55%"
+   ],
+   [
+    "SBILIFE",
+    "1,747.90",
+    "-2.42%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "866.90",
+    "-1.92%"
+   ],
+   [
+    "TATACONSUM",
+    "1,134.10",
+    "-1.80%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,067.70",
+    "-1.59%"
+   ]
+  ],
+  "shock": [],
+  "opening": {
+   "label": "Flat to marginally mixed start",
+   "zone": "25,450 - 25,526",
+   "headline": "Flat to marginally mixed start: Wall Street firm, Asia negative, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,488.0 (+23 pts, +0.09% vs Nifty's last close).",
+    "US: S&P 500 +0.66%, Nasdaq +0.52%, Dow +0.45%.",
+    "Asia this morning: Nikkei -0.69%, Hang Seng +0.07%, Kospi -2.21%.",
+    "Currency, crude and volatility: Brent 89.63 (-1.08%); USD/INR 92.790 (+0.53%); India VIX 13.38 (-1.78%)."
+   ],
+   "next": "Wednesday, 23 December 2026",
+   "mood": "neutral",
+   "gift": {
+    "last": "25,488.0",
+    "pct": "+0.63%",
+    "premium": "+23 pts",
+    "vs": "+0.09%",
+    "asof": "22 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Wednesday, 23 December 2026",
+   "results": [
+    "ANSALAPI",
+    "INTEGRIS",
+    "SWARA"
+   ],
+   "results_n": 3,
+   "actions": [
+    {
+     "sym": "BOSCHLTD",
+     "what": "Bonus 3:1"
+    },
+    {
+     "sym": "BOSCHLTD",
+     "what": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per"
+    }
+   ],
+   "due": [
+    {
+     "t": "19:00",
+     "ccy": "USD",
+     "title": "Core PCE Price Index m/m",
+     "hi": true,
+     "fc": "0.2%"
+    },
+    {
+     "t": "19:00",
+     "ccy": "USD",
+     "title": "Final GDP q/q",
+     "hi": true,
+     "fc": "4.3%"
+    },
+    {
+     "t": "19:00",
+     "ccy": "USD",
+     "title": "Final GDP Price Index q/q",
+     "hi": false,
+     "fc": "1.9%"
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,571, flat from the previous close of 25,563.",
+   "The index dipped to a low of 25,248 (-1.23%) around 12:40 PM and touched a high of 25,609 (+0.18%) around 9:15 AM.",
+   "It settled at 25,465 (-0.38%), in the middle of the day's range, a session of two-way trade.",
+   "The final hour added +68 points.",
+   "16 of the 50 Nifty stocks advanced and 32 declined; Bank Nifty moved in line (-0.27%).",
+   "Latest institutional data (18 Dec): FII/FPI net +4126 Cr, DII net -151 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,349.16 (+0.66%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$89.63 (-1.08%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.790 (+0.53%), US 10-year yield 5.01% (+0.62%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,488.0 (+0.09% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "INDUSINDBK",
+    "990.85",
+    "4.1%",
+    "-0.48%"
+   ],
+   [
+    "HCLTECH",
+    "1,443.10",
+    "4.0%",
+    "-0.59%"
+   ],
+   [
+    "TECHM",
+    "950.75",
+    "3.8%",
+    "-0.18%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "866.90",
+    "3.8%",
+    "-1.92%"
+   ],
+   [
+    "SBILIFE",
+    "1,747.90",
+    "3.5%",
+    "-2.42%"
+   ],
+   [
+    "INFY",
+    "1,118.10",
+    "3.0%",
+    "+0.28%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "TITAN",
+    "4,800.00",
+    "1.2x vol",
+    "+1.22%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "BHARTIARTL",
+    "1,990.00",
+    "1.2x vol",
+    "-1.33%"
+   ]
+  ],
+  "asof": "04:07 PM IST"
+ },
+ "title": "Evening Breeze (22 Dec 2026)",
+ "headline": "Nifty slips 0.38%",
+ "mood": {
+  "key": "bear",
+  "label": "Weak close",
+  "sub": "Nifty -0.38% in the session"
+ },
+ "mood_score": -0.5331713124653022,
+ "mood_pic": "bear_over_bull",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
