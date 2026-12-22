@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joshi's Corner | Live Money Flow</title>
+<style>
+  :root{--bg:#04060b;--panel:#0b1019;--line:#1b2433;--ink:#e6edf7;--mut:#8593ab;--up:#19e07a;--dn:#ff3b4e;--gold:#f5c04a}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font:12px/1.3 'Segoe UI',-apple-system,Roboto,sans-serif}
+  .bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 10px;background:rgba(6,9,15,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .mark{font-family:'Brush Script MT','Segoe Script',cursive;font-size:22px;color:var(--gold);margin-right:2px}
+  .ttl{font-weight:800;letter-spacing:.6px;font-size:13px;margin-right:6px}
+  .chip{display:flex;flex-direction:column;justify-content:center;min-width:74px;padding:3px 9px;border-radius:8px;background:linear-gradient(160deg,#111a28,#0a0f18);border:1px solid #1e2a3d;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 3px 8px -4px #000}
+  .chip i{font-style:normal;font-size:9px;letter-spacing:.7px;color:var(--mut);text-transform:uppercase}
+  .chip b{font-size:13px;font-weight:800;white-space:nowrap}
+  .chip.up b,.up{color:var(--up)}.chip.dn b,.dn{color:var(--dn)}
+  select{background:#0f1622;color:var(--ink);border:1px solid #26344b;border-radius:7px;padding:5px 7px;font-weight:700;font-size:12px}
+  .sp{flex:1}
+  .stamp{font-size:10.5px;color:var(--mut);text-align:right;line-height:1.3}.stamp b{color:var(--ink);font-size:11.5px}
+  .live{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--up);margin-right:4px;animation:bl 1.2s infinite}
+  .live.off{background:#56627a;animation:none}.live.stale{background:var(--gold)}
+  @keyframes bl{50%{opacity:.25}}
+  .q{font-size:10px;color:var(--mut)}.q .qb{display:inline-block;width:46px;height:5px;border-radius:3px;background:#1b2433;vertical-align:middle;margin:0 4px;overflow:hidden}.q .qb i{display:block;height:100%;background:var(--up)}
+  #wrap{position:relative;padding:0 6px}
+  canvas{display:block;width:100%}
+  #tip{position:fixed;z-index:9;pointer-events:none;display:none;background:#0d1420;border:1px solid #2a3a55;border-radius:8px;padding:6px 9px;font-size:11.5px;box-shadow:0 8px 24px -8px #000;min-width:170px}
+  #tip table{border-collapse:collapse;width:100%}#tip td{padding:1px 0}#tip td+td{text-align:right;font-weight:700;padding-left:10px}
+  #tip h4{margin:0 0 3px;font-size:12.5px}
+  #msg{padding:30px;text-align:center;color:var(--mut);font-size:13px}
+  .foot{padding:6px 12px 14px;color:var(--mut);font-size:10.5px;border-top:1px solid var(--line)}
+  .foot b{color:#b8c4d8}
+  @media (max-width:760px){.chip{min-width:62px;padding:2px 6px}.chip b{font-size:11.5px}.ttl{display:none}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="mark">Joshi's Corner</span><span class="ttl">LIVE MONEY FLOW</span>
+  <select id="uni" title="Universe">
+    <option value="^CNX200">Nifty 200</option>
+    <option value="^CNX100">Nifty 100</option>
+    <option value="^NSEI">Nifty 50</option>
+  </select>
+  <div class="chip" id="cNifty"><i>Nifty 50</i><b>—</b></div>
+  <div class="chip" id="cAD"><i>Adv / Dec</i><b>—</b></div>
+  <div class="chip up" id="cIn"><i>Value In Gainers</i><b>—</b></div>
+  <div class="chip dn" id="cOut"><i>Value In Losers</i><b>—</b></div>
+  <div class="chip" id="cTop"><i>Top Sector</i><b>—</b></div>
+  <div class="chip" id="cLow"><i>Weakest Sector</i><b>—</b></div>
+  <span class="sp"></span>
+  <div class="stamp"><span class="live off" id="dot"></span><b id="stamp">Loading…</b><br><span id="next"></span> <span class="q" id="quota"></span></div>
+</div>
+<div id="wrap"><div id="msg">Fetching live quotes…</div><canvas id="cv"></canvas></div>
+<div id="tip"></div>
+<div class="foot">
+  <b>How To Read:</b> each line carries a stock's traded value (LTP × volume) from its sector on the left, through the market axis, into the stock on the right. Green = trading above previous close, red = below. Thicker / more lines = more money traded. Hover a stock or sector for details; click a sector to isolate it.
+  <br><b>Data:</b> live Yahoo Finance quotes through your Joshi's Corner Apps Script backend (refreshed every 30 s in market hours, may lag up to a minute); sectors from NSE sectoral index lists (niftyindices.com). Traded value is not buy/sell order flow; it shows where turnover is concentrated, not who is buying.
+</div>
+<script>
+'use strict';
+const DEFAULT_BE = 'https://script.google.com/macros/s/AKfycbzMp82oHzLzKpaE0LrnUqEGGot7jqSw9e9VA1QhJNOPV35vOIYcfIChFL5PCDuD2Ahi5Q/exec';
+const BE = (() => { try { return localStorage.getItem('jc_backend_url') || DEFAULT_BE; } catch (e) { return DEFAULT_BE; } })();
+const SECTORS = [
+  ['Banks', ['^NSEBANK', 'NIFTY_PVT_BANK.NS', '^CNXPSUBANK']], ['IT', ['^CNXIT']], ['Auto', ['^CNXAUTO']],
+  ['Pharma & Health', ['^CNXPHARMA', 'NIFTY_HEALTHCARE.NS']], ['FMCG', ['^CNXFMCG']], ['Metals', ['^CNXMETAL']],
+  ['Oil & Gas', ['NIFTY_OIL_AND_GAS.NS']], ['Realty', ['^CNXREALTY']], ['Media', ['^CNXMEDIA']], ['Defence', ['NIFTY_IND_DEFENCE.NS']],
+  ['Consumer Durables', ['NIFTY_CONSR_DURBL.NS']], ['Financial Services', ['^CNXFIN']], ['Power & Energy', ['^CNXENERGY']],
+  ['Infra', ['^CNXINFRA']], ['Digital & Telecom', ['NIFTY_IND_DIGITAL.NS']], ['Services', ['^CNXSERVICE']], ['Consumption', ['^CNXCONSUM']],
+  ['Commodities', ['^CNXCMDT']], ['PSU', ['^CNXPSE']],
+];
+const $ = (id) => document.getElementById(id);
+const isNum = (v) => typeof v === 'number' && isFinite(v);
+const nf = (n, d = 2) => isNum(n) ? n.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }) : '—';
+const pct = (n) => isNum(n) ? (n >= 0 ? '+' : '') + n.toFixed(2) + '%' : '—';
+const cr = (v) => isNum(v) ? '₹' + (v / 1e7).toLocaleString('en-IN', { maximumFractionDigits: v >= 1e9 ? 0 : 1 }) + ' Cr' : '—';
+const istParts = (d = new Date()) => { const x = new Date(d.getTime() + 19800000); return { day: x.getUTCDay(), min: x.getUTCHours() * 60 + x.getUTCMinutes() }; };
+const istStamp = (d) => d.toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+function marketState() { const p = istParts(); if (p.day === 0 || p.day === 6) return 'closed'; if (p.min >= 555 && p.min <= 930) return 'open'; if (p.min >= 540 && p.min < 555) return 'pre'; return 'closed'; }
+
+let CONS = null, DATA = null, LAYOUT = null, PIN = null, HOVER = null, nextAt = 0;
+const cv = $('cv'), ctx = cv.getContext('2d'), stat = document.createElement('canvas'), sctx = stat.getContext('2d');
+
+async function getJSON(url, ms) {
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), ms || 45000);
+  try { const r = await fetch(url, { cache: 'no-store', signal: ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); const tx = await r.text(); if (/Service invoked too many times/i.test(tx)) throw new Error('backend daily quota used up'); return JSON.parse(tx); } finally { clearTimeout(t); }
+}
+function sectorOf(sym) { for (const [name, keys] of SECTORS) for (const k of keys) if ((CONS.idx[k] || []).includes(sym)) return name; return 'Others'; }
+
+async function load() {
+  if (!CONS) CONS = await getJSON('../data/constituents.json?t=' + Date.now(), 20000);
+  const uni = $('uni').value, syms = (CONS.idx[uni] || []).slice();
+  const req = ['^NSEI'].concat(syms.map((s) => s + '.NS'));
+  let j, stale = false;
+  const key = 'jcflow:' + uni;
+  try {
+    j = await getJSON(BE + '?action=liveq&symbols=' + encodeURIComponent(req.join(',')), 50000);
+    if (!j || !j.ok) throw new Error('no quotes returned');
+    try { localStorage.setItem(key, JSON.stringify(j)); } catch (e) {}
+  } catch (e) {
+    try { j = JSON.parse(localStorage.getItem(key) || 'null'); } catch (x) { j = null; }
+    if (!j) throw e; stale = e.message || 'backend busy';
+  }
+  const rows = [];
+  for (const s of syms) {
+    const q = j.q[s + '.NS']; if (!q || !isNum(q[0]) || !isNum(q[1]) || !q[1]) continue;
+    const ch = (q[0] / q[1] - 1) * 100, val = q[0] * (q[5] || 0);
+    rows.push({ s, ltp: q[0], pc: q[1], o: q[2], h: q[3], l: q[4], v: q[5] || 0, av: q[6], t: q[7], ch, val, sec: sectorOf(s), rv: q[6] ? (q[5] || 0) / q[6] : null });
+  }
+  const n = j.q['^NSEI'];
+  DATA = { rows, nifty: n ? { p: n[0], ch: (n[0] / n[1] - 1) * 100, t: n[7] } : null, ts: j.ts || Date.now(), stale, uni };
+  render(); paintHeader();
+}
+
+function paintHeader() {
+  const D = DATA, up = D.rows.filter((r) => r.ch > 0), dn = D.rows.filter((r) => r.ch < 0);
+  const vin = up.reduce((a, r) => a + r.val, 0), vout = dn.reduce((a, r) => a + r.val, 0);
+  const chip = (id, txt, cls) => { const c = $(id); c.querySelector('b').textContent = txt; c.classList.remove('up', 'dn'); if (cls) c.classList.add(cls); };
+  if (D.nifty) chip('cNifty', nf(D.nifty.p) + '  ' + pct(D.nifty.ch), D.nifty.ch >= 0 ? 'up' : 'dn');
+  chip('cAD', up.length + ' / ' + dn.length, up.length >= dn.length ? 'up' : 'dn');
+  $('cIn').querySelector('b').textContent = cr(vin); $('cOut').querySelector('b').textContent = cr(vout);
+  const secs = LAYOUT.secs.filter((s) => s.name !== 'Others');
+  if (secs.length) { const t = secs.reduce((a, b) => (b.ch > a.ch ? b : a)), w = secs.reduce((a, b) => (b.ch < a.ch ? b : a)); chip('cTop', t.name + ' ' + pct(t.ch), t.ch >= 0 ? 'up' : 'dn'); chip('cLow', w.name + ' ' + pct(w.ch), w.ch >= 0 ? 'up' : 'dn'); }
+  const last = Math.max(...D.rows.map((r) => r.t || 0)) * 1000;
+  $('stamp').textContent = istStamp(new Date(D.ts)) + ' IST';
+  $('stamp').title = 'Last trade time in feed: ' + (last ? istStamp(new Date(last)) : '—');
+  const ms = marketState(), dot = $('dot');
+  dot.className = 'live' + (D.stale ? ' stale' : ms === 'open' ? '' : ' off');
+  $('next').textContent = (D.stale ? 'Saved copy (' + D.stale + ') · ' : '') + (ms === 'open' ? 'Market open' : ms === 'pre' ? 'Pre-open' : 'Market closed · last session') + ' · ' + D.rows.length + ' stocks';
+}
+
+/* ---------- layout + static strands ---------- */
+function rnd(seed) { let x = 0; for (let i = 0; i < seed.length; i++) x = (x * 31 + seed.charCodeAt(i)) | 0; return () => { x = (x * 1103515245 + 12345) | 0; return ((x >>> 8) & 0xffff) / 65536; }; }
+function bez(p0, p1, p2, p3, t) { const u = 1 - t; return u * u * u * p0 + 3 * u * u * t * p1 + 3 * u * t * t * p2 + t * t * t * p3; }
+
+function render() {
+  const D = DATA, W = Math.max(360, $('wrap').clientWidth - 12), narrow = W < 760;
+  const rows = D.rows.slice().sort((a, b) => b.ch - a.ch), up = rows.filter((r) => r.ch >= 0), dn = rows.filter((r) => r.ch < 0);
+  const cols = W >= 1500 ? 5 : W >= 1150 ? 4 : W >= 760 ? 3 : 2, rowH = narrow ? 15 : 17, top = 34;
+  const gRows = Math.ceil(up.length / cols), lRows = Math.ceil(dn.length / cols), gap = 26;
+  const H = top + (gRows + lRows) * rowH + gap + 30;
+  const secW = narrow ? 112 : 190, tileW = narrow ? 70 : 104, gridX = W - cols * tileW - 4, ax = Math.round(secW + (gridX - secW) * 0.5);
+  // sectors
+  const map = new Map();
+  for (const r of rows) { const s = map.get(r.sec) || { name: r.sec, val: 0, w: 0, up: 0, dn: 0, rows: [] }; s.val += r.val; s.w += r.ch * r.val; r.ch >= 0 ? s.up++ : s.dn++; s.rows.push(r); map.set(r.sec, s); }
+  const secs = [...map.values()].map((s) => Object.assign(s, { ch: s.val ? s.w / s.val : 0 })).sort((a, b) => b.ch - a.ch);
+  const totV = secs.reduce((a, s) => a + s.val, 0) || 1, sTop = top, sAvail = H - top - 20 - secs.length * 3, minH = narrow ? 17 : 20;
+  let free = sAvail - secs.length * minH; if (free < 0) free = 0; let y = sTop;
+  secs.forEach((s) => { s.h = minH + free * s.val / totV; s.y = y; y += s.h + 3; });
+  // tiles
+  const tiles = [];
+  const place = (list, y0, gr) => list.forEach((r, i) => { const c = Math.floor(i / gr), rr = i % gr; tiles.push(Object.assign(r, { tx: gridX + c * tileW, ty: y0 + rr * rowH, tw: tileW - 3, th: rowH - 2 })); });
+  place(up, top, Math.max(1, gRows)); const lossY = top + gRows * rowH + gap; place(dn, lossY, Math.max(1, lRows));
+  // axis: green part for advancers, red part for decliners
+  const aTop = top, aBot = H - 24, split = aTop + (aBot - aTop) * (up.length / Math.max(1, rows.length));
+  const maxV = Math.max(...rows.map((r) => r.val), 1);
+  LAYOUT = { W, H, secs, tiles, ax, aTop, aBot, split, gridX, secW, narrow, top, lossY, up: up.length, dn: dn.length, strands: [] };
+  // strands per stock
+  const secRank = new Map(secs.map((s) => [s.name, s]));
+  const used = new Map();
+  up.forEach((r, i) => { r.ay = aTop + 6 + (split - aTop - 12) * (i + 0.5) / Math.max(1, up.length); });
+  dn.forEach((r, i) => { r.ay = split + 6 + (aBot - split - 12) * (i + 0.5) / Math.max(1, dn.length); });
+  for (const r of rows) {
+    const s = secRank.get(r.sec), rg = rnd(r.s), k = Math.max(1, Math.round(1 + 7 * Math.sqrt(r.val / maxV)));
+    const n0 = used.get(s.name) || 0; used.set(s.name, n0 + 1);
+    for (let i = 0; i < k; i++) {
+      const sy = s.y + 3 + rg() * (s.h - 6), ay = r.ay + (rg() - 0.5) * 6, ty = r.ty + r.th / 2 + (rg() - 0.5) * (r.th - 4);
+      const wob = (rg() - 0.5) * (narrow ? 50 : 120), wob2 = (rg() - 0.5) * (narrow ? 30 : 70);
+      LAYOUT.strands.push({ r, sec: s.name, up: r.ch >= 0, w: 0.5 + 1.6 * Math.sqrt(r.val / maxV),
+        a: [secW + 4, sy, secW + (ax - secW) * 0.45, sy + wob, ax - (ax - secW) * 0.35, ay, ax, ay],
+        b: [ax, ay, ax + (gridX - ax) * 0.35, ay + wob2, gridX - (gridX - ax) * 0.45, ty, gridX - 2, ty], sp: 0.0025 + Math.min(0.012, Math.abs(r.ch) * 0.002) });
+    }
+  }
+  const dpr = window.devicePixelRatio || 1;
+  [cv, stat].forEach((c) => { c.width = W * dpr; c.height = H * dpr; }); cv.style.height = H + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  drawStatic(); seedParticles(); $('msg').style.display = 'none';
+}
+
+function active(st) { const f = PIN || (HOVER && HOVER.kind === 'sec' ? HOVER.name : null); if (HOVER && HOVER.kind === 'stk') return st.r === HOVER.r; return !f || st.sec === f; }
+function anyFocus() { return !!(PIN || HOVER); }
+
+function drawStatic() {
+  const L = LAYOUT, c = sctx, foc = anyFocus();
+  c.clearRect(0, 0, L.W, L.H);
+  // strands
+  c.globalCompositeOperation = 'lighter';
+  for (const st of L.strands) {
+    const on = active(st); c.globalAlpha = foc ? (on ? 0.75 : 0.03) : 0.32;
+    c.strokeStyle = st.up ? '#19e07a' : '#ff3b4e'; c.lineWidth = st.w * (on && foc ? 1.3 : 1);
+    c.beginPath(); c.moveTo(st.a[0], st.a[1]); c.bezierCurveTo(st.a[2], st.a[3], st.a[4], st.a[5], st.a[6], st.a[7]);
+    c.bezierCurveTo(st.b[2], st.b[3], st.b[4], st.b[5], st.b[6], st.b[7]); c.stroke();
+  }
+  c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1;
+  // axis
+  c.fillStyle = '#19e07a'; c.fillRect(L.ax - 3, L.aTop, 6, L.split - L.aTop);
+  c.fillStyle = '#ff3b4e'; c.fillRect(L.ax - 3, L.split, 6, L.aBot - L.split);
+  c.font = '800 13px Segoe UI, Roboto, sans-serif'; c.textAlign = 'center';
+  c.fillStyle = '#19e07a'; c.fillText(L.up + ' ▲', L.ax, L.aTop - 6);
+  c.fillStyle = '#ff3b4e'; c.fillText(L.dn + ' ▼', L.ax, L.aBot + 16);
+  if (DATA.nifty) { c.fillStyle = '#f5c04a'; c.font = '800 11px Segoe UI, Roboto, sans-serif'; c.fillText('NIFTY ' + nf(DATA.nifty.p, 0) + '  ' + pct(DATA.nifty.ch), L.ax, L.aTop - 22); }
+  // sectors
+  c.textAlign = 'left';
+  for (const s of L.secs) {
+    const on = !PIN || PIN === s.name, k = Math.min(1, Math.abs(s.ch) / 2);
+    c.globalAlpha = on ? 1 : 0.35;
+    const g = c.createLinearGradient(4, 0, L.secW, 0);
+    if (s.ch >= 0) { g.addColorStop(0, 'rgba(25,224,122,' + (0.18 + 0.5 * k) + ')'); g.addColorStop(1, 'rgba(25,224,122,.05)'); } else { g.addColorStop(0, 'rgba(255,59,78,' + (0.18 + 0.5 * k) + ')'); g.addColorStop(1, 'rgba(255,59,78,.05)'); }
+    c.fillStyle = g; c.fillRect(4, s.y, L.secW - 2, s.h);
+    c.fillStyle = s.ch >= 0 ? '#19e07a' : '#ff3b4e'; c.fillRect(L.secW, s.y, 3, s.h);
+    c.fillStyle = '#e6edf7'; c.font = '700 ' + (L.narrow ? 10 : 11.5) + 'px Segoe UI, Roboto, sans-serif';
+    const ty = s.y + Math.min(s.h / 2 + 4, 14);
+    c.fillText(s.name.toUpperCase(), 8, ty);
+    c.textAlign = 'right'; c.fillStyle = s.ch >= 0 ? '#19e07a' : '#ff3b4e'; c.fillText(pct(s.ch), L.secW - 5, ty); c.textAlign = 'left';
+    if (s.h >= 32 && !L.narrow) { c.fillStyle = '#8593ab'; c.font = '10px Segoe UI, Roboto, sans-serif'; c.fillText(cr(s.val) + ' · ' + s.up + '▲ ' + s.dn + '▼', 8, ty + 13); }
+  }
+  c.globalAlpha = 1;
+  // tiles
+  c.fillStyle = '#8593ab'; c.font = '800 10px Segoe UI, Roboto, sans-serif';
+  c.fillText('GAINERS', L.gridX, L.top - 6); c.fillText('LOSERS', L.gridX, L.lossY - 6);
+  for (const r of L.tiles) {
+    const on = !anyFocus() || (HOVER && HOVER.kind === 'stk' ? HOVER.r === r : r.sec === (PIN || (HOVER && HOVER.name)));
+    const k = Math.min(1, Math.abs(r.ch) / 4);
+    c.globalAlpha = on ? 1 : 0.3;
+    c.fillStyle = r.ch >= 0 ? 'rgba(25,224,122,' + (0.1 + 0.55 * k) + ')' : 'rgba(255,59,78,' + (0.1 + 0.55 * k) + ')';
+    c.fillRect(r.tx, r.ty, r.tw, r.th);
+    c.fillStyle = '#fff'; c.font = '700 ' + (L.narrow ? 9 : 10.5) + 'px Segoe UI, Roboto, sans-serif';
+    c.fillText(r.s.length > (L.narrow ? 9 : 11) ? r.s.slice(0, L.narrow ? 8 : 10) + '…' : r.s, r.tx + 3, r.ty + r.th - 4);
+    c.textAlign = 'right'; c.fillStyle = r.ch >= 0 ? '#b7ffd6' : '#ffc4ca'; c.fillText((r.ch >= 0 ? '+' : '') + r.ch.toFixed(1), r.tx + r.tw - 3, r.ty + r.th - 4); c.textAlign = 'left';
+  }
+  c.globalAlpha = 1;
+}
+
+/* ---------- moving particles (the "live" flow) ---------- */
+let PARTS = [];
+function seedParticles() {
+  const L = LAYOUT, n = Math.min(L.strands.length, L.narrow ? 220 : 420); PARTS = [];
+  for (let i = 0; i < n; i++) PARTS.push({ st: L.strands[Math.floor(Math.random() * L.strands.length)], t: Math.random() });
+}
+function ptAt(st, t) { const s = t < 0.5 ? st.a : st.b, u = t < 0.5 ? t * 2 : t * 2 - 1; return [bez(s[0], s[2], s[4], s[6], u), bez(s[1], s[3], s[5], s[7], u)]; }
+function frame() {
+  if (!LAYOUT || document.hidden) return requestAnimationFrame(frame);
+  const L = LAYOUT; ctx.clearRect(0, 0, L.W, L.H); ctx.drawImage(stat, 0, 0, L.W, L.H);
+  ctx.globalCompositeOperation = 'lighter'; const foc = anyFocus();
+  for (const p of PARTS) {
+    p.t += p.st.sp; if (p.t >= 1) { p.t = 0; p.st = L.strands[Math.floor(Math.random() * L.strands.length)]; }
+    if (foc && !active(p.st)) continue;
+    const [x, y] = ptAt(p.st, p.t);
+    ctx.fillStyle = p.st.up ? 'rgba(120,255,180,.9)' : 'rgba(255,120,130,.9)';
+    ctx.beginPath(); ctx.arc(x, y, 1.1 + p.st.w * 0.6, 0, 6.283); ctx.fill();
+  }
+  ctx.globalCompositeOperation = 'source-over';
+  requestAnimationFrame(frame);
+}
+
+/* ---------- hover / click ---------- */
+function hit(x, y) {
+  const L = LAYOUT; if (!L) return null;
+  for (const r of L.tiles) if (x >= r.tx && x <= r.tx + r.tw && y >= r.ty && y <= r.ty + r.th) return { kind: 'stk', r };
+  for (const s of L.secs) if (x >= 4 && x <= L.secW + 3 && y >= s.y && y <= s.y + s.h) return { kind: 'sec', name: s.name, s };
+  return null;
+}
+cv.addEventListener('mousemove', (e) => {
+  const b = cv.getBoundingClientRect(), h = hit(e.clientX - b.left, e.clientY - b.top), tip = $('tip');
+  const same = (h && HOVER && h.kind === HOVER.kind && (h.r === HOVER.r && h.name === HOVER.name));
+  if (!same) { HOVER = h; drawStatic(); }
+  if (!h) { tip.style.display = 'none'; cv.style.cursor = 'default'; return; }
+  cv.style.cursor = 'pointer';
+  let html;
+  if (h.kind === 'stk') { const r = h.r; html = '<h4 class="' + (r.ch >= 0 ? 'up' : 'dn') + '">' + r.s + ' · ' + pct(r.ch) + '</h4><table>' +
+    [['Sector', r.sec], ['LTP', nf(r.ltp)], ['Prev Close', nf(r.pc)], ['Open', nf(r.o)], ['Day High / Low', nf(r.h) + ' / ' + nf(r.l)], ['Volume', r.v.toLocaleString('en-IN')], ['Vs 10D Avg Vol', r.rv ? r.rv.toFixed(2) + '×' : '—'], ['Traded Value', cr(r.val)]].map((a) => '<tr><td>' + a[0] + '</td><td>' + a[1] + '</td></tr>').join('') + '</table>'; }
+  else { const s = h.s, best = s.rows.slice().sort((a, b) => b.val - a.val).slice(0, 4); html = '<h4 class="' + (s.ch >= 0 ? 'up' : 'dn') + '">' + s.name + ' · ' + pct(s.ch) + '</h4><table>' +
+    [['Stocks', s.rows.length + ' (' + s.up + '▲ ' + s.dn + '▼)'], ['Traded Value', cr(s.val)]].concat(best.map((r) => [r.s, pct(r.ch) + ' · ' + cr(r.val)])).map((a) => '<tr><td>' + a[0] + '</td><td>' + a[1] + '</td></tr>').join('') + '</table><div class="q" style="margin-top:3px">Click to isolate this sector</div>'; }
+  tip.innerHTML = html; tip.style.display = 'block';
+  const tx = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), ty = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8); tip.style.left = tx + 'px'; tip.style.top = ty + 'px';
+});
+cv.addEventListener('mouseleave', () => { HOVER = null; $('tip').style.display = 'none'; if (LAYOUT) drawStatic(); });
+cv.addEventListener('click', (e) => { const b = cv.getBoundingClientRect(), h = hit(e.clientX - b.left, e.clientY - b.top); if (h && h.kind === 'sec') PIN = PIN === h.name ? null : h.name; else if (!h) PIN = null; drawStatic(); });
+
+/* ---------- quota (% of the free Apps Script URL-fetch day used, counted in-app) ---------- */
+async function quota() {
+  try { const s = await getJSON(BE + '?action=vstats&site=stock', 20000); if (!s || !s.google) return; const p = s.google.pct;
+    $('quota').innerHTML = 'Quota <span class="qb"><i style="width:' + Math.min(100, p) + '%;background:' + (p >= 80 ? '#ff3b4e' : p >= 50 ? '#f5c04a' : '#19e07a') + '"></i></span>' + p + '% used · resets 12:00 AM IST';
+  } catch (e) {}
+}
+
+/* ---------- refresh loop ---------- */
+async function cycle() {
+  try { await load(); } catch (e) { $('msg').style.display = 'block'; $('msg').textContent = 'Live quotes are not available right now: ' + (e.message || e) + '. Retrying shortly.'; }
+  const ms = marketState(); nextAt = Date.now() + (ms === 'open' ? 30e3 : ms === 'pre' ? 60e3 : 10 * 60e3);
+}
+setInterval(() => { if (nextAt && Date.now() >= nextAt) { nextAt = 0; cycle(); } }, 1000);
+$('uni').addEventListener('change', () => { PIN = null; nextAt = 0; cycle(); });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => DATA && render(), 200); });
+cycle(); quota(); setInterval(quota, 5 * 60e3); requestAnimationFrame(frame);
+</script>
+</body>
+</html>
