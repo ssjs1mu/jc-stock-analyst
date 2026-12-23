@@ -835,9 +835,12 @@
    "files": [
     {
      "name": "Sector_Digest_2026-12-08.pdf",
-     "path": "reports/sector-digest/Sector_Digest_2026-12-08.pdf",
+     "path": "https://drive.google.com/file/d/1MqJo6d2EtJWS3Rh9NkiCwZAZGO2e7M1v/view",
      "type": "pdf",
-     "bytes": 2444456
+     "bytes": 2444456,
+     "drive": "https://drive.google.com/file/d/1MqJo6d2EtJWS3Rh9NkiCwZAZGO2e7M1v/view",
+     "drive_id": "1MqJo6d2EtJWS3Rh9NkiCwZAZGO2e7M1v",
+     "site_path": "reports/sector-digest/Sector_Digest_2026-12-08.pdf"
     },
     {
      "name": "Sector_Digest_2026-12-08.json",
@@ -847,57 +850,84 @@
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_1.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_1.png",
+     "path": "https://lh3.googleusercontent.com/d/1nEf-3cOkslLrRGMrAFYXC0dlUiHPRJNA=w1080",
      "type": "png",
-     "bytes": 279357
+     "bytes": 279357,
+     "drive": "https://drive.google.com/file/d/1nEf-3cOkslLrRGMrAFYXC0dlUiHPRJNA/view",
+     "drive_id": "1nEf-3cOkslLrRGMrAFYXC0dlUiHPRJNA",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_1.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_2.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_2.png",
+     "path": "https://lh3.googleusercontent.com/d/16Qx38rlh-n5CMRUkyuMcQO_Gp-zKZ5_w=w1080",
      "type": "png",
-     "bytes": 357774
+     "bytes": 357774,
+     "drive": "https://drive.google.com/file/d/16Qx38rlh-n5CMRUkyuMcQO_Gp-zKZ5_w/view",
+     "drive_id": "16Qx38rlh-n5CMRUkyuMcQO_Gp-zKZ5_w",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_2.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_3.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_3.png",
+     "path": "https://lh3.googleusercontent.com/d/1CBmSF5tbLeNgMcg_jiJUG4st1dCwHBQu=w1080",
      "type": "png",
-     "bytes": 357141
+     "bytes": 357141,
+     "drive": "https://drive.google.com/file/d/1CBmSF5tbLeNgMcg_jiJUG4st1dCwHBQu/view",
+     "drive_id": "1CBmSF5tbLeNgMcg_jiJUG4st1dCwHBQu",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_3.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_4.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_4.png",
+     "path": "https://lh3.googleusercontent.com/d/1Eknko7ux-1K5ERDEquE0h_xmgxzlUh1j=w1080",
      "type": "png",
-     "bytes": 357515
+     "bytes": 357515,
+     "drive": "https://drive.google.com/file/d/1Eknko7ux-1K5ERDEquE0h_xmgxzlUh1j/view",
+     "drive_id": "1Eknko7ux-1K5ERDEquE0h_xmgxzlUh1j",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_4.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_5.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_5.png",
+     "path": "https://lh3.googleusercontent.com/d/1hPUF9J5yWGYzIc2SLPP9I6JyTMEhE2lX=w1080",
      "type": "png",
-     "bytes": 301709
+     "bytes": 301709,
+     "drive": "https://drive.google.com/file/d/1hPUF9J5yWGYzIc2SLPP9I6JyTMEhE2lX/view",
+     "drive_id": "1hPUF9J5yWGYzIc2SLPP9I6JyTMEhE2lX",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_5.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_6.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_6.png",
+     "path": "https://lh3.googleusercontent.com/d/1s-2nxD7YaK_H_w2VcCXDlCgUizEB5gD5=w1080",
      "type": "png",
-     "bytes": 301246
+     "bytes": 301246,
+     "drive": "https://drive.google.com/file/d/1s-2nxD7YaK_H_w2VcCXDlCgUizEB5gD5/view",
+     "drive_id": "1s-2nxD7YaK_H_w2VcCXDlCgUizEB5gD5",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_6.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_7.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_7.png",
+     "path": "https://lh3.googleusercontent.com/d/1BsfZQIbMygcmt0xKkCOuyOSHqeisro1a=w1080",
      "type": "png",
-     "bytes": 438882
+     "bytes": 438882,
+     "drive": "https://drive.google.com/file/d/1BsfZQIbMygcmt0xKkCOuyOSHqeisro1a/view",
+     "drive_id": "1BsfZQIbMygcmt0xKkCOuyOSHqeisro1a",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_7.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_8.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_8.png",
+     "path": "https://lh3.googleusercontent.com/d/17n2hIuy_xDVl8HZcSNzaF2NUvulZ_9_t=w1080",
      "type": "png",
-     "bytes": 320369
+     "bytes": 320369,
+     "drive": "https://drive.google.com/file/d/17n2hIuy_xDVl8HZcSNzaF2NUvulZ_9_t/view",
+     "drive_id": "17n2hIuy_xDVl8HZcSNzaF2NUvulZ_9_t",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_8.png"
     },
     {
      "name": "Sector_Digest_Mobile_2026-12-08_9.png",
-     "path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_9.png",
+     "path": "https://lh3.googleusercontent.com/d/1gUWljjxhEtw1etpkQa8Wsuys9EwsPeCK=w1080",
      "type": "png",
-     "bytes": 252105
+     "bytes": 252105,
+     "drive": "https://drive.google.com/file/d/1gUWljjxhEtw1etpkQa8Wsuys9EwsPeCK/view",
+     "drive_id": "1gUWljjxhEtw1etpkQa8Wsuys9EwsPeCK",
+     "site_path": "reports/sector-digest/Sector_Digest_Mobile_2026-12-08_9.png"
     }
    ]
   },
