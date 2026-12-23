@@ -1,0 +1,1387 @@
+{
+ "book": {
+  "flows": {
+   "date": "18 Dec",
+   "fii": 4126.17,
+   "dii": -150.79
+  },
+  "pcr": {
+   "pcr": 0.6840013835597707,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "23 Dec 2026",
+  "date_iso": "2026-12-23",
+  "mood": {
+   "key": "bear",
+   "label": "Weak start likely",
+   "sub": "Indicative Nifty opening zone 25,425 - 25,501"
+  },
+  "label": "Weak start likely",
+  "zone": "25,425 - 25,501",
+  "headline": "Weak start likely - Nifty zone 25,425 - 25,501",
+  "open_text": "Wall Street weak, Asia negative, crude easing. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25884.5,
+   25607.19921875,
+   26150.55078125,
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125
+  ],
+  "proj": 25462.9,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,562.55",
+    "pct": "-0.65%",
+    "pts": "-166.00"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "83,277.82",
+    "pct": "-0.45%",
+    "pts": "-376.58"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "62,906.95",
+    "pct": "-1.57%",
+    "pts": "-1002.65"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "23,916.50",
+    "pct": "-0.85%",
+    "pts": "-205.55"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,248 - 25,391",
+    "r": "25,533 - 25,619",
+    "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev low 25,533 / P 25,619; a slide below 25,391 exposes 25,248. (S1 inside the open zone.)",
+    "flag": "Re-anchored to GIFT open zone"
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,192 - 62,549",
+    "r": "63,591 - 64,276",
+    "note": "A sustained move above 63,591 opens up 64,276; a slide below 62,549 would expose 62,192.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "49,781.23",
+    "pct": "-0.04%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,318.07",
+    "pct": "-0.42%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,745.98",
+    "pct": "-1.08%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,753.50",
+    "pct": "+0.64%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "25,786.97",
+    "pct": "+1.26%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "60,353.03",
+    "pct": "-1.77%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,725.42",
+    "pct": "+2.30%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,598.44",
+    "pct": "-0.71%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,195.73",
+    "pct": "-1.79%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.74",
+    "pct": "-3.37%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "83.94",
+    "pct": "-0.47%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,620.70",
+    "pct": "+0.37%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.780",
+    "pct": "+0.44%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.17",
+    "pct": "+0.01%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.01",
+    "pct": "+0.02%"
+   }
+  ],
+  "vix": {
+   "level": "13.62",
+   "pct": "+1.72%",
+   "gauge": 0.8190000057220459,
+   "text": "India VIX 13.62 (+1.72%); USD/INR 92.78 (+0.44%); US 10-yr yield 5.01 (+0.02%). India VIX rose 1.7% - hedging demand up."
+  },
+  "events": [
+   "Next Nifty MONTHLY expiry: Tue 29 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026.",
+   "Results today (3 companies): ANSALAPI, INTEGRIS, SWARA."
+  ],
+  "watch": [
+   [
+    "HDFCBANK",
+    "In the news",
+    "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees"
+   ],
+   [
+    "LT",
+    "In the news",
+    "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Ho"
+   ],
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Tr"
+   ],
+   [
+    "ASHOKLEY",
+    "Setup: SELL (A+)",
+    "Entry 143.8, stop 145.4, target 139.6"
+   ],
+   [
+    "JIOFIN",
+    "Setup: SELL (A+)",
+    "Entry 204.4, stop 206.1, target 201.2"
+   ],
+   [
+    "AMBER",
+    "Setup: SELL (A+)",
+    "Entry 6,413.4, stop 6,501.7, target 6,183.0"
+   ],
+   [
+    "BATAINDIA",
+    "Setup: SELL (A+)",
+    "Entry 594.2, stop 598.8, target 585.5"
+   ]
+  ],
+  "headlines": [
+   "Thai Stock Market May Spin Its Wheels On Wednesday",
+   "Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23",
+   "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 23",
+   "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside",
+   "US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets",
+   "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Stock Market Today: All You Need To Know Going Into Trade On December 23",
+   "Oil surge rattles markets; Sensex, Nifty hit one-month lows"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [
+    {
+     "sym": "ASHOKLEY",
+     "side": "SELL",
+     "entry": "143.78",
+     "sl": "145.39",
+     "t1": "139.60",
+     "t2": "137.18",
+     "rr": "2.6",
+     "risk": "1.61",
+     "riskpct": "1.12%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 29: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "JIOFIN",
+     "side": "SELL",
+     "entry": "204.37",
+     "sl": "206.12",
+     "t1": "201.20",
+     "t2": "198.58",
+     "rr": "1.8",
+     "risk": "1.75",
+     "riskpct": "0.86%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 20: developing trend"
+     ]
+    },
+    {
+     "sym": "AMBER",
+     "side": "SELL",
+     "entry": "6,413.37",
+     "sl": "6,501.74",
+     "t1": "6,183.00",
+     "t2": "6,050.46",
+     "rr": "2.6",
+     "risk": "88.37",
+     "riskpct": "1.38%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 26: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "BATAINDIA",
+     "side": "SELL",
+     "entry": "594.15",
+     "sl": "598.79",
+     "t1": "585.45",
+     "t2": "578.50",
+     "rr": "1.9",
+     "risk": "4.64",
+     "riskpct": "0.78%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 28: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "FIVESTAR",
+     "side": "SELL",
+     "entry": "337.87",
+     "sl": "343.55",
+     "t1": "328.85",
+     "t2": "319.40",
+     "rr": "1.6",
+     "risk": "5.68",
+     "riskpct": "1.68%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 41: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "AEGISLOG",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 32/100)"
+    },
+    {
+     "sym": "PRIVISCL",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 32/100)"
+    },
+    {
+     "sym": "ACUTAAS",
+     "conv": 49,
+     "S": 9.5,
+     "why": "against today's market mood (BEARISH 32/100)"
+    },
+    {
+     "sym": "MAXHEALTH",
+     "conv": 49,
+     "S": 9,
+     "why": "against today's market mood (BEARISH 32/100)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,462.5",
+   "pct": "+0.39%",
+   "premium": "-100 pts",
+   "vs": "-0.39%",
+   "asof": "23 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "TRENT",
+    "3,235.00",
+    "+1.22%"
+   ],
+   [
+    "TITAN",
+    "4,800.00",
+    "+1.22%"
+   ],
+   [
+    "JSWSTEEL",
+    "1,315.20",
+    "+1.13%"
+   ],
+   [
+    "TCS",
+    "2,533.00",
+    "+0.77%"
+   ],
+   [
+    "POWERGRID",
+    "268.45",
+    "+0.66%"
+   ]
+  ],
+  "losers": [
+   [
+    "ULTRACEMCO",
+    "11,790.00",
+    "-2.71%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,485.00",
+    "-2.55%"
+   ],
+   [
+    "SBILIFE",
+    "1,747.90",
+    "-2.42%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "866.90",
+    "-1.92%"
+   ],
+   [
+    "TATACONSUM",
+    "1,134.10",
+    "-1.80%"
+   ]
+  ],
+  "shock": [],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,391",
+     "25,477",
+     "25,619",
+     "25,705",
+     "25,847"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,192",
+     "62,549",
+     "63,234",
+     "63,591",
+     "64,276"
+    ]
+   }
+  ],
+  "est": -0.39,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Maruti Suzuki\u2019s FY27 production at risk: Supplier fire may impact up to 35,000 vehicles",
+     "brief": "The automaker is working with the affected supplier to restore component supplies and normalise production across its manufacturing facilities",
+     "source": "BusinessLine",
+     "time": "22 Dec 19:23",
+     "tag": "OPERATIONS",
+     "tone": "dn",
+     "score": 125.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/maruti-suzukis-fy27-production-at-risk-supplier-fire-may-impact-up-to-35000-vehicles/article71845240.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.1,
+      "ctx": -2.0,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.0,
+      "n": 3599,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 58,
+      "rsi_up": false,
+      "vm": 0.6717058741477163,
+      "dp": 41.36919956397555,
+      "pct": -0.10264682161448786,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.41,
+      "flow": "WEAK",
+      "sec": "Auto",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta Aluminium share buyback: Stock repurchase plan size, per-share price and record date",
+     "brief": "Vedanta Aluminium approved a \u20b93,400-crore share buyback of up to 8 crore shares at \u20b9425 apiece, a 23.6% premium to the December 22 closing price.",
+     "source": "Mint",
+     "time": "22 Dec 21:31",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 122.0,
+     "also": [
+      "Economic Times"
+     ],
+     "n": 4,
+     "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-stock-repurchase-plan-size-per-share-price-and-record-date-full-details-11797955024073.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.2,
+      "ctx": 0.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.1,
+      "n": 8138,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 54,
+      "t_n": 3096,
+      "t_avg": -0.0,
+      "edge": -0.5,
+      "rsi": 34,
+      "rsi_up": false,
+      "vm": 0.5662189833953502,
+      "dp": 48.94341149091335,
+      "pct": -0.9367369589345232,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.51,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "DRREDDY",
+     "name": "Dr. Reddy's Laboratories Limited",
+     "headline": "Dr Reddy\u2019s receives USFDA action letter for Hyderabad biologics facility",
+     "brief": "The company said it would address the regulator\u2019s observations within the stipulated timeline while continuing engagement with the USFDA",
+     "source": "BusinessLine",
+     "time": "23 Dec 04:43",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 120.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/dr-reddys-receives-usfda-action-letter-for-hyderabad-biologics-facility/article71846817.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.7,
+      "ctx": -1.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.1,
+      "n": 8138,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 54,
+      "t_n": 3096,
+      "t_avg": -0.0,
+      "edge": -0.5,
+      "rsi": 39,
+      "rsi_up": false,
+      "vm": 0.6566857150832089,
+      "dp": 50.458423131909704,
+      "pct": -0.437076111529763,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.51,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "VAML",
+     "name": "Vedanta Aluminium Metal Limited",
+     "headline": "Vedanta Aluminium Metal approves share buyback worth $377 million",
+     "brief": "The company will repurchase \u200c80 million \u200cshares, representing \u20602.05% of its \u2060total equity share capital, through a tender offer",
+     "source": "BusinessLine",
+     "time": "22 Dec 19:34",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 117.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/vedanta-aluminium-metal-approves-share-buyback-worth-377-million/article71845055.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.3,
+      "ctx": 0.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.1,
+      "n": 8138,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 54,
+      "t_n": 3096,
+      "t_avg": -0.0,
+      "edge": -0.5,
+      "rsi": 36,
+      "rsi_up": false,
+      "vm": 0.5283921325241565,
+      "dp": 59.64632614208307,
+      "pct": -0.37664783427493975,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Commodities",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "BPCL",
+     "name": "Bharat Petroleum Corporation Limited",
+     "headline": "BPCL to contest the \u20b93,306-crore penalty by Tamil Nadu Commercial Taxes department",
+     "brief": "BPCL says it will contest the proposed penalty through the appropriate legal process",
+     "source": "BusinessLine",
+     "time": "22 Dec 20:09",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 117.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/bpcl-to-contest-the-3306-crore-penalty-by-tamil-nadu-commercial-taxes-department/article71845771.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.0,
+      "n": 3599,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 46,
+      "rsi_up": false,
+      "vm": 0.5251487471503992,
+      "dp": 47.65555782849752,
+      "pct": -0.319865319865316,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.89,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "ADANIGREEN",
+     "name": "Adani Green Energy Limited",
+     "headline": "Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle",
+     "brief": "Sumit Verma, VP and Head of BD for PSP and Hydro at Adani Green Energy, said about 3 GW of pumped storage is under construction, with site investigations for another 6 GW",
+     "source": "BusinessLine",
+     "time": "22 Dec 21:47",
+     "tag": "REGULATOR",
+     "tone": "",
+     "score": 114.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/adani-green-targets-30-gw-pumped-storage-portfolio-flags-regulatory-clearances-as-key-hurdle/article71846189.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": -1.0,
+      "p_up": 65,
+      "p_dn": 35,
+      "avg": 1.89,
+      "n": 720,
+      "fine": true,
+      "t_up": 49,
+      "t_dn": 51,
+      "t_n": 6577,
+      "t_avg": 0.21,
+      "edge": 2.7,
+      "rsi": 21,
+      "rsi_up": false,
+      "vm": 0.7420438321441604,
+      "dp": 40.37958858598609,
+      "pct": -3.7270485064401164,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.56,
+      "flow": "WEAK",
+      "sec": "Energy",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "BLS",
+     "name": "BLS International Services Limited",
+     "headline": "BLS International approves \u20b9975 crore fundraise through preferential issue",
+     "brief": "The proposed fundraise comprises \u20b9645 crore through fully convertible warrants and \u20b9330 crore through optionally convertible debentures, subject to shareholder and regulatory approvals",
+     "source": "Business Standard",
+     "time": "22 Dec 19:40",
+     "tag": "FUNDS",
+     "tone": "up",
+     "score": 95.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/bls-international-approves-975-crore-fundraise-through-preferential-issue-126122201217_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.5,
+      "ctx": 0.0,
+      "p_up": 51,
+      "p_dn": 49,
+      "avg": 0.34,
+      "n": 350,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 27129,
+      "t_avg": -0.12,
+      "edge": -1.1,
+      "rsi": 69,
+      "rsi_up": false,
+      "vm": 1.4331446100675114,
+      "dp": 21.496643431136356,
+      "pct": -5.770471758991953,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Digital",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "BHARTIARTL",
+     "name": "Bharti Airtel Limited",
+     "headline": "Airtel launches IPTV in Chandigarh starting at \u20b9599/ month",
+     "brief": "The new service allows customers to watch live TV channels and over-the-top (OTT) apps directly on Android Smart TVs connected to Airtel Wi-Fi, it said",
+     "source": "BusinessLine",
+     "time": "22 Dec 20:43",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 83.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/info-tech/airtel-launches-iptv-in-chandigarh-starting-at-599-month/article71846014.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -2.1,
+      "ctx": -2.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.11,
+      "n": 5820,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 42,
+      "rsi_up": false,
+      "vm": 1.1563756283680988,
+      "dp": 65.18838446830961,
+      "pct": -1.3337299816550197,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.49,
+      "flow": "WEAK",
+      "sec": "Infrastructure",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "HCLTECH",
+     "name": "HCL Technologies Limited",
+     "headline": "HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems",
+     "brief": "The expanded engagement includes Application Managed Services and a large-scale Site Reliability Engineering (SRE) transformation.",
+     "source": "Mint",
+     "time": "22 Dec 22:43",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 76.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.6,
+      "ctx": -1.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.0,
+      "n": 3599,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 49,
+      "rsi_up": false,
+      "vm": 0.5494205899325246,
+      "dp": 32.34405118310301,
+      "pct": -0.5924088999104592,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.48,
+      "flow": "MIXED",
+      "sec": "IT",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "ZYDUSLIFE",
+     "name": "Zydus Lifesciences Limited",
+     "headline": "Zydus Lifesciences partners with Sun Pharma, shares up",
+     "brief": "Sun Pharma will market Desidustat under the brand name RYTSTAT, complementing Zydus\u2019 own marketing efforts under the brand name Oxemia",
+     "source": "BusinessLine",
+     "time": "22 Dec 16:02",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 69.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/zydus-lifesciences-partners-with-sun-pharma-shares-up/article67475662.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.5,
+      "ctx": 1.0,
+      "p_up": 53,
+      "p_dn": 47,
+      "avg": 0.05,
+      "n": 389,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 27129,
+      "t_avg": -0.12,
+      "edge": -1.1,
+      "rsi": 72,
+      "rsi_up": true,
+      "vm": 0.49020324523291087,
+      "dp": 41.06957693902945,
+      "pct": 0.2857142857142823,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.94,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "DABUR",
+     "name": "Dabur India Limited",
+     "headline": "Dabur launches R\u00e9al Trio campaign for party season",
+     "brief": "The campaign positions the juices as beverage options for house parties, family get-togethers, festive gatherings and New Year celebrations",
+     "source": "BusinessLine",
+     "time": "22 Dec 18:14",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 67.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/dabur-launches-real-trio-campaign-for-party-season/article71844729.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.11,
+      "n": 5820,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 38,
+      "rsi_up": false,
+      "vm": 0.42010484931679354,
+      "dp": 52.15329886623087,
+      "pct": -2.4531956100710137,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.47,
+      "flow": "WEAK",
+      "sec": "FMCG",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "HDFC Bank shares slip as sellers dominate",
+     "brief": "Trading volume reached 1.81 crore shares worth \u20b91,561.12 crore, with sell orders making up 65.54% of pending quantity",
+     "source": "BusinessLine",
+     "time": "22 Dec 20:38",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 45.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-sellers-dominate/article71844428.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": -0.5,
+      "p_up": 45,
+      "p_dn": 54,
+      "avg": -0.0,
+      "n": 3599,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 59,
+      "rsi_up": false,
+      "vm": 0.6832094805207412,
+      "dp": 59.56370951635015,
+      "pct": -0.43180378835856986,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.63,
+      "flow": "WEAK",
+      "sec": "Bank",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "Infosys, NHAI among top firms involved in GST irregularities: Govt",
+     "brief": "GST evasion cases against corporate companies rose to 5,266 in FY26 from 2,821 in FY22, while the amount involved totalled \u20b93.24 trillion over five years",
+     "source": "Business Standard",
+     "time": "22 Dec 15:47",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.business-standard.com/companies/news/infosys-nhai-among-10-entities-named-by-govt-in-gst-irregularities-126122200720_1.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.2,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.1,
+      "n": 8138,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 54,
+      "t_n": 3096,
+      "t_avg": -0.0,
+      "edge": -0.5,
+      "rsi": 44,
+      "rsi_up": true,
+      "vm": 0.5958798980014617,
+      "dp": 49.307532742211016,
+      "pct": 0.2780269058295883,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.5,
+      "flow": "MIXED",
+      "sec": "IT",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "ADANIENT",
+     "name": "Adani Enterprises Limited",
+     "headline": "Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far",
+     "brief": "Adani Enterprises has played down reports of an airline venture with IndiGo co-founder Rakesh Gangwal, saying it is not currently envisaging any material engagement.",
+     "source": "Mint",
+     "time": "22 Dec 19:14",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.9,
+     "also": [],
+     "n": 2,
+     "link": "https://www.livemint.com/companies/news/adani-enterprises-plays-down-airline-venture-reports-with-indigo-co-founder-rakesh-gangwal-what-we-know-so-far-11797945253838.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.6,
+      "ctx": -1.5,
+      "p_up": 50,
+      "p_dn": 50,
+      "avg": 0.22,
+      "n": 1195,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 17,
+      "rsi_up": true,
+      "vm": 0.6083175227848826,
+      "dp": 41.59887326064908,
+      "pct": 0.1103363050578162,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.5,
+      "flow": "WEAK",
+      "sec": "Metal",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "LAURUSLABS",
+     "name": "Laurus Labs Limited",
+     "headline": "Broker\u2019s call: Laurus Labs (Buy)",
+     "brief": "",
+     "source": "BusinessLine",
+     "time": "22 Dec 20:12",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 35.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/brokers-call-laurus-labs-buy/article71845713.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.8,
+      "ctx": 1.0,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.15,
+      "n": 432,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 54,
+      "t_n": 3096,
+      "t_avg": -0.0,
+      "edge": -0.5,
+      "rsi": 66,
+      "rsi_up": true,
+      "vm": 2.670639406296314,
+      "dp": 27.128334235105818,
+      "pct": 6.295993458708099,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 1.1,
+      "flow": "IN",
+      "sec": "Healthcare",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "PVRINOX",
+     "name": "PVR INOX Limited",
+     "headline": "PVR INOX brings PXL, LUXE to Gurugram",
+     "brief": "The property will introduce two formats that the company says are firsts for Gurugram: PXL with Laser, its extra-large screen format, and LUXE, its luxury cinema format",
+     "source": "BusinessLine",
+     "time": "22 Dec 18:11",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 34.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/pvr-inox-brings-pxl-luxe-to-gurugram/article71844731.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -1.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.1,
+      "n": 2033,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 1.0718193673663292,
+      "dp": 59.43120956221007,
+      "pct": -1.8308005265047347,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Media",
+      "asof": "2026-12-22"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 23: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+     "brief": "Check today's 24K, 22K and 18K gold prices in Bengaluru, Chennai, Visakhapatnam and other cities of Karnataka, Tamil Nadu, Andhra Pradesh and Kerala, with daily changes.",
+     "source": "NDTV Profit",
+     "time": "23 Dec 07:33",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.5,
+     "also": [],
+     "n": 3,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-23-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala-12501753#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.0,
+      "p_up": 48,
+      "p_dn": 52,
+      "avg": 0.11,
+      "n": 5820,
+      "fine": true,
+      "t_up": 46,
+      "t_dn": 54,
+      "t_n": 9715,
+      "t_avg": -0.04,
+      "edge": -0.3,
+      "rsi": 37,
+      "rsi_up": false,
+      "vm": 0.6421031172656722,
+      "dp": 34.0942350438358,
+      "pct": -1.5602954602041812,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-22"
+     }
+    }
+   ],
+   "since_txt": "Tue 22 Dec, 15:30",
+   "matched": 17,
+   "model": {
+    "test_from": "2026-06-30",
+    "test_base_up": 46,
+    "test_n": 59307,
+    "asof": "2026-12-22",
+    "from": "2025-12-26",
+    "sessions": 244,
+    "cases": 95753,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 29.7244094488189
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (23 Dec 2026)",
+ "headline": "Weak start likely - Nifty zone 25,425 - 25,501",
+ "bias_text": "GIFT Nifty 25,462.5 (-100 pts, -0.39% vs Nifty's last close). US: S&P 500 -0.42%, Nasdaq -1.08%, Dow -0.04%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia negative, crude easing. Opening call anchored on GIFT Nifty.",
+ "proj": 25462.9,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 25,425 - 25,501"
+ },
+ "mood_score": -0.39,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  25884.5,
+  25607.19921875,
+  26150.55078125,
+  25893.25,
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25,
+  25728.55078125,
+  25562.55078125
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.8190000057220459,
+  "headline": "India VIX 13.62 (+1.72%)",
+  "text": "India VIX 13.62 (+1.72%); USD/INR 92.78 (+0.44%); US 10-yr yield 5.01 (+0.02%). India VIX rose 1.7% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,562.55",
+   "pct": "-0.65%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "90.74",
+   "pct": "-3.37%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,620.70",
+   "pct": "+0.37%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "13.62",
+   "pct": "+1.72%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.780",
+   "pct": "+0.44%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.01",
+   "pct": "+0.02%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "49,781.23",
+   "pct": "-0.04%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,318.07",
+   "pct": "-0.42%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,745.98",
+   "pct": "-1.08%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,753.50",
+   "pct": "+0.64%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "25,786.97",
+   "pct": "+1.26%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "60,353.03",
+   "pct": "-1.77%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,725.42",
+   "pct": "+2.30%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,598.44",
+   "pct": "-0.71%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,195.73",
+   "pct": "-1.79%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 60,353.03 (-1.77%), Hang Seng 22,725.42 (+2.30%), Shanghai 3,598.44 (-0.71%), Kospi 5,195.73 (-1.79%). Wall Street: Dow 49,781.23 (-0.04%), S&P 500 7,318.07 (-0.42%), Nasdaq 24,745.98 (-1.08%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,248 - 25,391",
+   "r": "25,533 - 25,619",
+   "note": "Gap down expected: yesterday's support levels now act as resistance. Resistance Prev low 25,533 / P 25,619; a slide below 25,391 exposes 25,248. (S1 inside the open zone.)",
+   "flag": "Re-anchored to GIFT open zone"
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,192 - 62,549",
+   "r": "63,591 - 64,276",
+   "note": "A sustained move above 63,591 opens up 64,276; a slide below 62,549 would expose 62,192.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty MONTHLY expiry: Tue 29 Dec 2026; next Sensex weekly expiry: Thu 24 Dec 2026. Results today (3 companies): ANSALAPI, INTEGRIS, SWARA."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "HDFCBANK (In the news); LT (In the news); KOTAKBANK (In the news); ASHOKLEY (Setup: SELL (A+)); JIOFIN (Setup: SELL (A+)); AMBER (Setup: SELL (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Thai Stock Market May Spin Its Wheels On Wednesday | Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "TRENT",
+    "pct": "+1.22%"
+   },
+   {
+    "sym": "TITAN",
+    "pct": "+1.22%"
+   },
+   {
+    "sym": "JSWSTEEL",
+    "pct": "+1.13%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "ULTRACEMCO",
+    "pct": "-2.71%"
+   },
+   {
+    "sym": "ASIANPAINT",
+    "pct": "-2.55%"
+   },
+   {
+    "sym": "SBILIFE",
+    "pct": "-2.42%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
