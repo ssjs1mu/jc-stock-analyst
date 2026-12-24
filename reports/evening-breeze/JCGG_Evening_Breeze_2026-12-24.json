@@ -1,0 +1,360 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "24 Dec 2026",
+  "date_iso": "2026-12-24",
+  "mood": {
+   "key": "bear",
+   "label": "Weak close",
+   "sub": "Nifty -0.96% in the session"
+  },
+  "label": "Weak close",
+  "headline": "Nifty slips 0.96%, Banks lead",
+  "summary": "Nifty 50 closed at 25,280.40 (-0.96%) and Sensex at 82,141.19 (-0.99%). Banks: Bank Nifty -0.02%. India VIX 12.65 (-3.18%). Brent crude -2.69%, USD/INR 92.920. 10 of 50 Nifty stocks advanced and 39 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,280.40",
+    "pct": "-0.96%",
+    "pts": "-245.60"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "82,141.19",
+    "pct": "-0.99%",
+    "pts": "-824.14"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "62,977.10",
+    "pct": "-0.02%",
+    "pts": "-13.40"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,664.05",
+    "pct": "-0.90%",
+    "pts": "-214.20"
+   }
+  ],
+  "spark": [
+   25893.25,
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625
+  ],
+  "flows": {
+   "date": "22 Dec",
+   "fii": -2534.31,
+   "dii": 3331.44
+  },
+  "breadth": {
+   "up": 10,
+   "dn": 39
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,100 - 25,190",
+    "r": "25,433 - 25,586",
+    "note": "A close above 25,433 opens up 25,586; a slide below 25,190 would expose 25,100."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,390 - 62,684",
+    "r": "63,253 - 63,529",
+    "note": "A close above 63,253 opens up 63,529; a slide below 62,684 would expose 62,390."
+   }
+  ],
+  "events": [
+   "Next Nifty MONTHLY expiry: Tue 29 Dec 2026; next Sensex MONTHLY expiry: Thu 31 Dec 2026."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,106.46",
+    "pct": "+0.65%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,378.44",
+    "pct": "+0.82%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "25,028.96",
+    "pct": "+1.14%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,943.86",
+    "pct": "+0.33%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "26,305.62",
+    "pct": "+1.41%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "60,615.39",
+    "pct": "+0.70%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,697.41",
+    "pct": "+0.46%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,583.72",
+    "pct": "+0.14%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,246.43",
+    "pct": "+0.44%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "88.21",
+    "pct": "-2.69%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.98",
+    "pct": "-0.38%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,665.50",
+    "pct": "+1.30%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.920",
+    "pct": "+0.19%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.29",
+    "pct": "-0.07%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.03",
+    "pct": "+0.34%"
+   }
+  ],
+  "vix": {
+   "level": "12.65",
+   "pct": "-3.18%",
+   "gauge": 0.8672500133514405,
+   "text": "India VIX 12.65."
+  },
+  "headlines": [
+   "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points",
+   "Market wrap, Dec 24: NIFTY50, SENSEX decline 1% as IT, FMCG stocks extend losses: Tech Mahindra top loser",
+   "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+   "Global markets rally on US-China trade truce extension ahead of Christmas",
+   "Volume shocker: OYO share price zooms 18%, up 37% against issue price",
+   "5 reasons why the market is falling today: Sensex plunges 800 points, tech bleeds",
+   "Anjali LabTech IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates",
+   "Indian Rupee weakens as investors look past RBI's currency-support measures"
+  ],
+  "gainers": [
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "+2.20%"
+   ],
+   [
+    "ADANIENT",
+    "2,286.80",
+    "+1.19%"
+   ],
+   [
+    "GRASIM",
+    "3,123.40",
+    "+0.66%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,385.00",
+    "+0.34%"
+   ],
+   [
+    "DIVISLAB",
+    "12,929.00",
+    "+0.33%"
+   ]
+  ],
+  "losers": [
+   [
+    "TECHM",
+    "890.70",
+    "-3.61%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,125.00",
+    "-2.92%"
+   ],
+   [
+    "WIPRO",
+    "182.13",
+    "-2.64%"
+   ],
+   [
+    "BHARTIARTL",
+    "1,940.00",
+    "-2.51%"
+   ],
+   [
+    "ITC",
+    "296.50",
+    "-2.44%"
+   ]
+  ],
+  "shock": [
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "1.6x avg vol",
+    "+2.20%"
+   ]
+  ],
+  "opening": {
+   "label": "Flat to marginally mixed start",
+   "zone": "25,248 - 25,323",
+   "headline": "Flat to marginally mixed start: Wall Street firm, Asia positive, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,285.5 (+5 pts, +0.02% vs Nifty's last close).",
+    "US: S&P 500 +0.82%, Nasdaq +1.14%, Dow +0.65%.",
+    "Asia this morning: Nikkei +0.70%, Hang Seng +0.46%, Kospi +0.44%.",
+    "Currency, crude and volatility: Brent 88.21 (-2.69%); USD/INR 92.920 (+0.19%); India VIX 12.65 (-3.18%)."
+   ],
+   "next": "Monday, 28 December 2026",
+   "mood": "neutral",
+   "gift": {
+    "last": "25,285.5",
+    "pct": "+0.93%",
+    "premium": "+5 pts",
+    "vs": "+0.02%",
+    "asof": "24 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Monday, 28 December 2026",
+   "results": [
+    "VIVIMEDLAB"
+   ],
+   "results_n": 1,
+   "actions": [],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,490, a gap-down of 0.14% from the previous close of 25,526.",
+   "The index dipped to a low of 25,253 (-1.07%) around 3:10 PM and touched a high of 25,496 (-0.12%) around 9:15 AM.",
+   "It settled at 25,280 (-0.96%), near the bottom of the day's range, so sellers stayed in charge into the close.",
+   "10 of the 50 Nifty stocks advanced and 39 declined; Bank Nifty outperformed (-0.02%).",
+   "Latest institutional data (22 Dec): FII/FPI net -2534 Cr, DII net +3331 Cr."
+  ],
+  "risks": [
+   "Markets stay shut until Monday (4 days): weekend news, geopolitics and any Wall Street or Asian moves will all be priced in at the open.",
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,378.44 (+0.82%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$88.21 (-2.69%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 92.920 (+0.19%), US 10-year yield 5.03% (+0.34%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,285.5 (+0.02% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "TECHM",
+    "890.70",
+    "4.2%",
+    "-3.61%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "3.4%",
+    "+2.20%"
+   ],
+   [
+    "WIPRO",
+    "182.13",
+    "3.3%",
+    "-2.64%"
+   ],
+   [
+    "ADANIENT",
+    "2,286.80",
+    "3.2%",
+    "+1.19%"
+   ],
+   [
+    "HCLTECH",
+    "1,394.00",
+    "3.2%",
+    "-2.18%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,125.00",
+    "3.0%",
+    "-2.92%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "1.6x vol",
+    "+2.20%"
+   ]
+  ],
+  "pv_dn": [],
+  "asof": "04:05 PM IST"
+ },
+ "title": "Evening Breeze (24 Dec 2026)",
+ "headline": "Nifty slips 0.96%, Banks lead",
+ "mood": {
+  "key": "bear",
+  "label": "Weak close",
+  "sub": "Nifty -0.96% in the session"
+ },
+ "mood_score": -1.3470165835814463,
+ "mood_pic": "bear_calm",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
