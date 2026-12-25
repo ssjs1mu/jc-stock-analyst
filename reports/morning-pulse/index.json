@@ -2,6 +2,14 @@
  "schedule_id": "morning-pulse",
  "runs": [
   {
+   "generated_at": "2026-12-25T08:14:43+05:30",
+   "date": "2026-12-25",
+   "status": "holiday",
+   "caption": "",
+   "note": "NSE closed today: Christmas.",
+   "files": []
+  },
+  {
    "generated_at": "2026-12-24T08:14:16+05:30",
    "date": "2026-12-24",
    "status": "ok",
@@ -8960,5 +8968,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-24T08:14:16+05:30"
+ "updated_at": "2026-12-25T08:14:43+05:30"
 }
