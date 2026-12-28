@@ -523,7 +523,7 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
       if (num(roe)) b.push(`<b>Returns on capital:</b> ROE ${roe.toFixed(1)}% — ${roe >= 15 ? 'strong' : roe < 8 ? 'weak' : 'average'}.`);
       const g = R.extra && R.extra.seg; if (g && g.rows && g.rows.length) { const tot = g.rows.reduce((a, x) => a + x[1], 0); b.push(`<b>Revenue sources (${E(g.fy)}):</b> ${g.rows.slice(0, 4).map((x) => E(x[0]) + ' ' + (x[1] / tot * 100).toFixed(0) + '%').join(' · ')}.`); }
       else b.push('<b>Revenue sources:</b> segment split not in the data feed — check the annual report.');
-      out.push({ n: 1, t: 'Business quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">Revenue, ₹ Cr</div>${colBars(rev.map((r) => ({ l: fy(r), v: r.val / 1e7 })), SPC[0], (v) => f0(v)) || note('Annual statements unavailable.')}</div></div>` });
+      out.push({ n: 1, t: 'Business quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">${rev.length ? 'Revenue' : 'Net profit'}, ₹ Cr</div>${colBars((rev.length ? rev : ni).map((r) => ({ l: fy(r), v: r.val / 1e7 })), SPC[0], (v) => f0(v)) || note('Annual statements unavailable.')}</div></div>` });
     }
     /* 2 financial red flags */
     {
@@ -569,7 +569,7 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
       if (num(q)) b.push(`<b>Cash backing:</b> operating cash flow covered ${(q * 100).toFixed(0)}% of reported profit over ${k} years — ${q >= 0.8 ? 'healthy' : q < 0.5 ? 'weak; profits not turning into cash' : 'partial'}.`);
       if (num(vol)) b.push(`<b>Margin stability:</b> quarterly net margin varies by ±${vol.toFixed(1)} pts — ${vol < 2 ? 'steady' : vol > 6 ? 'volatile' : 'moderate'}.`);
       b.push('<b>One-time gains:</b> other income and exceptional items are not split out in the feed — check the latest result before relying on a spike.');
-      out.push({ n: 4, t: 'Earnings quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">Quarterly net margin, %</div>${lineSvg(qm, SPC[3], '%') || note('Quarterly results unavailable.')}</div></div>` });
+      out.push({ n: 4, t: 'Earnings quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">${qm.length ? 'Quarterly net margin, %' : 'Quarterly net profit, ₹ Cr'}</div>${(qm.length ? lineSvg(qm, SPC[3], '%') : lineSvg(qi.filter((x) => num(x.ni)).map((x) => ({ l: x.date.slice(2, 7), v: x.ni / 1e7 })), SPC[3], '')) || note('Quarterly results unavailable.')}</div></div>` });
     }
     /* 5 competitors */
     {
