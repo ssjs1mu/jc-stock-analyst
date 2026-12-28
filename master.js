@@ -1,4 +1,4 @@
-/* Master report — institutional 3-page A4 research note for ANY searched stock.
+/* Master report — institutional 7-page A4 research note (5 + seven-point review) for ANY searched stock.
    Built only from data the six in-app reports already fetch (intraday, short term, long term, quick summary,
    X-ray inputs, deep-research inputs) plus corporate actions and peers fetched in the same progress run.
    Nothing is invented: a block with no data is shown as "not available" or left out.            */
@@ -427,7 +427,23 @@ small{display:block;color:#64748b;font-size:.88em;font-weight:400}.g{color:#1580
 .cb{display:inline-block;padding:.2mm 1.4mm;border-radius:1.2mm;font-weight:800;font-size:.9em;border:1px solid currentColor}
 .bl{list-style:none;padding:0}.bl li{position:relative;padding-left:3mm;margin-bottom:.9mm;text-align:left}.bl li:before{content:'';position:absolute;left:.4mm;top:.55em;width:1.5mm;height:1.5mm;border-radius:50%;background:#D4AF37}.vb li{color:#e2e8f0}.chips{display:flex;gap:1.3mm}.chip{flex:1;border-radius:2mm;padding:1.1mm 1.3mm;color:#fff;text-align:center}.chip b{display:block;font-size:.8em;letter-spacing:.6px;text-transform:uppercase;opacity:.9}.chip i{display:block;font-style:normal;font-weight:800;font-size:1.05em;line-height:1.15;margin-top:.3mm}.chip span{display:block;font-size:.8em;opacity:.9}.discbox{border:1.2px solid #D4AF37;background:#fffbeb;border-radius:2mm;padding:1.8mm 2.6mm;font-size:.9em;color:#334155;text-align:justify}.discbox b{color:#7a5b00;letter-spacing:.6px}.note{font-size:.86em;color:#64748b;margin-top:.8mm;text-align:justify}svg{display:block}
 .verdict{background:rgba(15,23,42,.96);border:1.4px solid #D4AF37;border-radius:2.4mm;color:#e2e8f0;padding:2mm 3mm}.verdict h2{color:#D4AF37;font-size:8pt;letter-spacing:.5px;text-transform:uppercase;border-bottom:1px solid rgba(212,175,55,.6);padding-bottom:.8mm;margin-bottom:1.2mm}.verdict .big{font-size:10pt;font-weight:800;color:#f8e7a1;margin-bottom:.8mm}.verdict .k{display:flex;gap:1.6mm;margin:1mm 0}.verdict .k div{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.4);border-radius:1.4mm;padding:.8mm 1.4mm;text-align:center;font-size:.95em}.verdict .k b{display:block;font-size:1.25em}.verdict .disc{font-size:.92em;color:#94a3b8;margin-top:1mm}
-.pf{position:absolute;bottom:3mm;left:8mm;right:8mm;font-size:5.4pt;color:#64748b;display:flex;justify-content:space-between;z-index:5}`;
+.pf{position:absolute;bottom:3mm;left:8mm;right:8mm;font-size:5.4pt;color:#64748b;display:flex;justify-content:space-between;z-index:5}
+body{font-family:'Plus Jakarta Sans',Inter,'Segoe UI','Liberation Sans',Arial,sans-serif}.panel>h2,.verdict h2,.verdict .big,.sp h2{font-family:Sora,'Plus Jakarta Sans',Inter,sans-serif}
+.page>.panel:nth-of-type(6n+1),.page .row .panel:nth-of-type(6n+1){border-top:2.2px solid #0d9488}.page>.panel:nth-of-type(6n+2){border-top:2.2px solid #2563eb}.page>.panel:nth-of-type(6n+3){border-top:2.2px solid #7c3aed}.page>.panel:nth-of-type(6n+4){border-top:2.2px solid #d97706}.page>.panel:nth-of-type(6n+5){border-top:2.2px solid #e11d48}.page>.panel:nth-of-type(6n){border-top:2.2px solid #059669}
+.row .col:nth-child(1) .panel{border-top:2.2px solid #2563eb}.row .col:nth-child(2) .panel{border-top:2.2px solid #c026d3}
+table.grid th{background:linear-gradient(90deg,#0f172a,#1e3a8a)}
+.panel.sp{border-top:2.6px solid var(--c)!important}.sp>h2{display:flex;align-items:center;gap:1.6mm;border-bottom-color:var(--c)}.sp>h2 small{margin-left:auto;color:var(--c);font-weight:800;text-transform:none;font-size:.95em;display:inline}
+.no{display:inline-grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--c);color:#fff;font-size:.9em}
+.sp .bl li:before{background:var(--q,var(--c))}.sp2{display:grid;grid-template-columns:1.15fr 1fr;gap:2.4mm;align-items:start}.sp3{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.4mm;align-items:start}
+.cap{font-weight:700;color:#475569;font-size:.92em;margin-bottom:.6mm}
+.scg{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4mm}.sc{display:flex;gap:1.4mm;align-items:center;border:1px solid #eef2f7;border-left:2.6px solid var(--c);border-radius:1.8mm;padding:.8mm 1.4mm;background:color-mix(in srgb,var(--c) 6%,#fff)}.sc svg{flex:0 0 40%}.sc b{display:block;font-family:Sora,sans-serif;font-size:1em}.sc em{font-style:normal;font-weight:800;color:var(--c)}
+.hb{display:grid;grid-template-columns:5.2em 1fr 3.6em;gap:1mm;align-items:center;margin:.6mm 0}.hb i{display:block;height:2.6mm;border-radius:1.3mm}.hb b{text-align:right}.hb.me span,.hb.me b{font-weight:800;color:#0f172a}
+.sb{display:grid;grid-template-columns:6.5em 1fr 3.4em;gap:1mm;align-items:center;margin:.8mm 0}.sb>div{display:flex;height:3mm;border-radius:1.5mm;overflow:hidden;background:#f1f5f9}.sb b{text-align:right;color:#7c3aed}
+i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:middle;margin:0 .3em 0 .7em}
+.ff .fr{display:grid;grid-template-columns:9.5em 1fr 4.6em;gap:1.2mm;align-items:center;margin:.9mm 0}.ft{position:relative;height:3.4mm;background:#f1f5f9;border-radius:1.7mm}.ft i{position:absolute;left:0;top:0;bottom:0;border-radius:1.7mm}.ft em{position:absolute;top:-.8mm;bottom:-.8mm;width:.6mm;background:#0f172a}.fr b{text-align:right}
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:1.8mm}.quad>div{border-radius:1.8mm;padding:1.4mm 2mm;background:color-mix(in srgb,var(--q) 8%,#fff);border-left:2.6px solid var(--q)}.quad h3{font-family:Sora,sans-serif;font-size:1.05em;color:var(--q);margin-bottom:.6mm}
+.sp-ok{color:#15803d;font-weight:800}.sp-w{color:#b45309;font-weight:800}.sp-r{color:#fff;background:#e11d48;border-radius:1mm;padding:0 1mm;font-weight:800}
+.sv7{margin-top:1.2mm;border-top:1px solid rgba(212,175,55,.5);padding-top:1mm;display:flex;flex-wrap:wrap;gap:1mm 3mm;align-items:baseline}.sv7 b{color:#f8e7a1}.sv7 span{color:#cbd5e1;font-size:.92em}`;
 
   function dash(R) {
     const T = ticket(R), m = R.matrix || [], W = 420;
@@ -454,9 +470,168 @@ small{display:block;color:#64748b;font-size:.88em;font-weight:400}.g{color:#1580
   const istNow = () => new Date(Date.now() + 19800000).toISOString();
   const stampTxt = () => { const t = istNow(); return t.slice(8, 10) + '-' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+t.slice(5, 7) - 1] + '-' + t.slice(0, 4) + ' ' + t.slice(11, 16) + ' IST'; };
   const fileStamp = (R) => { const t = istNow(); return R.sym + '_' + t.slice(2, 4) + t.slice(5, 7) + t.slice(8, 10) + '-' + t.slice(11, 13) + t.slice(14, 16); };
-  function pageHdr(n, R) { return `<div class="runhdr"><span class="rb">Joshi's Corner</span><span class="rt">${E(R.sym)} · ${R_EX} · ${stampTxt()}</span><span class="rp">Page ${n} of 5</span></div>`; }
+  function pageHdr(n, R) { return `<div class="runhdr"><span class="rb">Joshi's Corner</span><span class="rt">${E(R.sym)} · ${R_EX} · ${stampTxt()}</span><span class="rp">Page ${n} of 7</span></div>`; }
   let SYM_NOW = '';
-  const pfoot = (n) => `<div class="pf"><span>${E(SYM_NOW)} · ${stampTxt()} · Joshi's Corner · SSJ Finance · Not investment advice</span><span>Page ${n} of 5</span></div>`;
+  const pfoot = (n) => `<div class="pf"><span>${E(SYM_NOW)} · ${stampTxt()} · Joshi's Corner · SSJ Finance · Not investment advice</span><span>Page ${n} of 7</span></div>`;
+
+  /* ---------- seven-point review (business, red flags, promoter, earnings quality, peers, valuation, thesis) ----------
+     Built only from the data this report already holds (annual statements, quarters, fundamentals, peers) plus
+     data/holdings.json (NSE shareholding pattern, promoter pledge where filed). Missing inputs are named, never guessed. */
+  const SPC = ['#0d9488', '#e11d48', '#7c3aed', '#d97706', '#2563eb', '#059669', '#c026d3'];
+  const clamp = (v) => Math.max(0, Math.min(10, Math.round(v)));
+  const fnum = (R, re) => { const v = parseFloat(String(Fv(R, re) || '').replace(/[^0-9.\-]/g, '')); return num(v) ? v : null; };
+  const ann = (R, k) => { const t = ((R.long && R.long.fin && R.long.fin.tables) || []).find((x) => x.key === k); return t ? t.rows.filter((r) => num(r.val)) : []; };
+  const crv = (v) => (num(v) ? f0(v / 1e7) : '—');
+  function gaugeSvg(s, col) {
+    const a = Math.PI * (1 - s / 10), x = 40 + 30 * Math.cos(a), y = 40 - 30 * Math.sin(a);
+    return `<svg viewBox="0 0 80 52" width="100%" style="max-width:22mm"><path d="M10 40 A30 30 0 0 1 70 40" fill="none" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>${s > 0 ? `<path d="M10 40 A30 30 0 0 1 ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${col}" stroke-width="8" stroke-linecap="round"/>` : ''}<text x="40" y="38" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">${s}</text><text x="40" y="50" text-anchor="middle" font-size="7" fill="#64748b">/10</text></svg>`;
+  }
+  function colBars(items, col, fmt) { // [{l, v}] simple vertical bars, negatives in red
+    if (!items.length) return '';
+    const W = 360, H = 120, t = 14, b = 18, mx = Math.max.apply(null, items.map((x) => x.v).concat([0])), mn = Math.min.apply(null, items.map((x) => x.v).concat([0])), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / items.length;
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#94a3b8"/>${items.map((x, i) => { const y1 = Math.min(Y(x.v), Y(0)), h = Math.max(1, Math.abs(Y(x.v) - Y(0))), cx = i * bw + bw / 2, c = x.v < 0 ? '#e11d48' : col; return `<rect x="${cx - bw * 0.3}" y="${y1}" width="${bw * 0.6}" height="${h}" rx="2" fill="${c}"/><text x="${cx}" y="${x.v < 0 ? y1 + h + 9 : y1 - 3}" text-anchor="middle" font-size="9" font-weight="700" fill="${c}">${fmt(x.v)}</text><text x="${cx}" y="${H - 4}" text-anchor="middle" font-size="9" fill="#475569">${E(x.l)}</text>`; }).join('')}</svg>`;
+  }
+  function pairBars(rows) { // [{l, a, b}] profit (amber) vs operating cash (green / red)
+    if (!rows.length) return '';
+    const W = 360, H = 130, t = 12, b = 18, all = rows.reduce((o, r) => o.concat([r.a, r.b]), [0]), mx = Math.max.apply(null, all), mn = Math.min.apply(null, all), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / rows.length;
+    const bar = (x, v, c) => { const y1 = Math.min(Y(v), Y(0)), h = Math.max(1, Math.abs(Y(v) - Y(0))); return `<rect x="${x}" y="${y1}" width="${bw * 0.3}" height="${h}" rx="2" fill="${c}"/><text x="${x + bw * 0.15}" y="${v < 0 ? y1 + h + 9 : y1 - 3}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${c}">${f0(v)}</text>`; };
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#94a3b8"/>${rows.map((r, i) => { const x0 = i * bw + bw * 0.18; return bar(x0, r.a, '#d97706') + bar(x0 + bw * 0.33, r.b, r.b < 0 ? '#e11d48' : '#059669') + `<text x="${x0 + bw * 0.31}" y="${H - 4}" text-anchor="middle" font-size="9" fill="#475569">${E(r.l)}</text>`; }).join('')}</svg>`;
+  }
+  function lineSvg(pts, col, suf) { // [{l, v}]
+    if (pts.length < 2) return '';
+    const W = 360, H = 110, l = 8, r = 8, t = 14, b = 18, vs = pts.map((p) => p.v), mx = Math.max.apply(null, vs), mn = Math.min.apply(null, vs), sp = mx - mn || 1, X = (i) => l + i * (W - l - r) / (pts.length - 1), Y = (v) => t + (mx - v) / sp * (H - t - b);
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%"><polyline points="${pts.map((p, i) => X(i).toFixed(1) + ',' + Y(p.v).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="2.2"/>${pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.v)}" r="3" fill="${col}"/><text x="${X(i)}" y="${Y(p.v) - 6}" text-anchor="middle" font-size="8.5" fill="#334155">${p.v.toFixed(1)}${suf}</text><text x="${X(i)}" y="${H - 4}" text-anchor="middle" font-size="8.5" fill="#64748b">${E(p.l)}</text>`).join('')}</svg>`;
+  }
+  const hbar = (items, col, suf) => { const mx = Math.max.apply(null, items.map((x) => Math.abs(x.v)).concat([1])); return items.map((x) => `<div class="hb${x.me ? ' me' : ''}"><span>${E(x.l)}</span><i style="width:${Math.max(2, Math.abs(x.v) / mx * 100).toFixed(0)}%;background:${x.me ? col : col + '88'}"></i><b>${x.v.toFixed(1)}${suf}</b></div>`).join(''); };
+  const flagRow = (check, value, st) => [E(check), value, st === 'ok' ? '<span class="sp-ok">OK</span>' : st === 'watch' ? '<span class="sp-w">Watch</span>' : st === 'red' ? '<span class="sp-r">Red flag</span>' : '<span class="mut">n/a</span>'];
+  const word = (s) => (s >= 8 ? 'Strong' : s >= 6 ? 'Good' : s >= 5 ? 'Fair' : s >= 3 ? 'Watch' : 'Weak');
+
+  let HOLD = null;
+  async function loadHoldings() { if (HOLD) return HOLD; try { HOLD = (await (await fetch('data/holdings.json?x=' + Math.floor(Date.now() / 864e5))).json()).stocks || {}; } catch (e) { HOLD = {}; } return HOLD; }
+
+  function seven(R) {
+    const out = [], rev = ann(R, 'annualTotalRevenue'), ni = ann(R, 'annualNetIncome'), ocf = ann(R, 'annualOperatingCashFlow'), fcf = ann(R, 'annualFreeCashFlow'), debt = ann(R, 'annualTotalDebt'), eq = ann(R, 'annualStockholdersEquity');
+    const fy = (r) => 'FY' + r.date.slice(2, 4);
+    const revC = fnum(R, /^Revenue CAGR/), niC = fnum(R, /^Net income CAGR/), om = fnum(R, /^Operating margin/), pm = fnum(R, /^Net profit margin/), gm = fnum(R, /^Gross margin/), roe = fnum(R, /^ROE/), de = fnum(R, /^Debt \/ Equity/), pe = fnum(R, /^P\/E \(trailing\)/), pb = fnum(R, /^P\/B/), peg = fnum(R, /^PEG/), ev = fnum(R, /^EV\/EBITDA/), cr = fnum(R, /^Current ratio/), fin = /financial/i.test(R.sector || '');
+
+    /* 1 business quality */
+    {
+      let s = 5; if (num(revC)) s += revC >= 15 ? 2 : revC >= 8 ? 1 : revC < 0 ? -2 : 0; if (num(om)) s += om >= 20 ? 2 : om >= 10 ? 1 : om < 5 ? -1 : 0; if (num(roe)) s += roe >= 15 ? 1 : roe < 8 ? -1 : 0; s = clamp(s);
+      const b = [`<b>What it does:</b> ${E(R.sector || 'Sector n/a')}${R.industry ? ' · ' + E(R.industry) : ''}.`];
+      if (num(revC)) b.push(`<b>Growth:</b> revenue CAGR ${revC.toFixed(1)}% a year from filed annual statements${num(revC) && revC >= 15 ? ' — compounding fast' : revC < 0 ? ' — shrinking' : ''}.`);
+      if (num(om) || num(gm)) b.push(`<b>Pricing power (margins):</b> ${num(gm) ? 'gross ' + gm.toFixed(1) + '%, ' : ''}${num(om) ? 'operating ' + om.toFixed(1) + '%' : ''}${num(pm) ? ', net ' + pm.toFixed(1) + '%' : ''}. ${num(om) ? (om >= 20 ? 'High margins point to a moat or niche.' : om < 10 ? 'Thin margins: little pricing power.' : 'Mid-range margins.') : ''}`);
+      if (num(roe)) b.push(`<b>Returns on capital:</b> ROE ${roe.toFixed(1)}% — ${roe >= 15 ? 'strong' : roe < 8 ? 'weak' : 'average'}.`);
+      const g = R.extra && R.extra.seg; if (g && g.rows && g.rows.length) { const tot = g.rows.reduce((a, x) => a + x[1], 0); b.push(`<b>Revenue sources (${E(g.fy)}):</b> ${g.rows.slice(0, 4).map((x) => E(x[0]) + ' ' + (x[1] / tot * 100).toFixed(0) + '%').join(' · ')}.`); }
+      else b.push('<b>Revenue sources:</b> segment split not in the data feed — check the annual report.');
+      out.push({ n: 1, t: 'Business quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">Revenue, ₹ Cr</div>${colBars(rev.map((r) => ({ l: fy(r), v: r.val / 1e7 })), SPC[0], (v) => f0(v)) || note('Annual statements unavailable.')}</div></div>` });
+    }
+    /* 2 financial red flags */
+    {
+      const rows = []; let red = 0, w = 0; const mark = (st) => { if (st === 'red') red++; else if (st === 'watch') w++; return st; };
+      const sum = (a) => a.reduce((x, r) => x + r.val, 0);
+      if (ocf.length && ni.length) { const k = Math.min(ocf.length, ni.length), so = sum(ocf.slice(-k)), sn = sum(ni.slice(-k)), q = sn > 0 ? so / sn : null; rows.push(flagRow(`Cash conversion (${k} yrs operating cash ÷ profit)`, `₹${crv(so)} Cr ÷ ₹${crv(sn)} Cr${num(q) ? ' = ' + (q * 100).toFixed(0) + '%' : ''}`, mark(!num(q) ? 'na' : q < 0.5 ? 'red' : q < 0.8 ? 'watch' : 'ok'))); }
+      else rows.push(flagRow('Cash conversion', 'cash-flow statement unavailable', 'na'));
+      if (fcf.length) { const n = fcf.filter((r) => r.val < 0).length; rows.push(flagRow('Free cash flow negative', `${n} of ${fcf.length} years`, mark(n >= Math.ceil(fcf.length * 0.6) ? 'red' : n >= 2 ? 'watch' : 'ok'))); }
+      if (debt.length >= 2) { const a = debt[0].val, z = debt[debt.length - 1].val, x = a > 0 ? z / a : null; rows.push(flagRow(`Debt growth (${fy(debt[0])} → ${fy(debt[debt.length - 1])})`, `₹${crv(a)} → ₹${crv(z)} Cr${num(x) ? ' (' + x.toFixed(1) + 'x)' : ''}`, mark(fin ? 'na' : num(x) && x >= 3 && z > 0 ? 'red' : num(x) && x >= 1.6 ? 'watch' : 'ok'))); }
+      if (num(de)) rows.push(flagRow('Debt / equity', de.toFixed(2) + 'x', mark(fin ? 'na' : de > 1.5 ? 'red' : de > 0.7 ? 'watch' : 'ok')));
+      if (ocf.length) { const l = ocf[ocf.length - 1]; rows.push(flagRow(`Latest-year operating cash flow (${fy(l)})`, `₹${crv(l.val)} Cr`, mark(l.val < 0 ? 'red' : 'ok'))); }
+      if (eq.length >= 2 && ni.length >= 2) { const de0 = eq[eq.length - 1].val - eq[0].val, ret = sum(ni.slice(-(eq.length - 1))); rows.push(flagRow('Equity raised beyond retained profit', `equity +₹${crv(de0)} Cr vs profit ₹${crv(ret)} Cr`, mark(de0 > ret * 1.5 && de0 > 0 ? 'watch' : 'ok'))); }
+      if (num(cr) && !fin) rows.push(flagRow('Current ratio', cr.toFixed(2), mark(cr < 1 ? 'red' : cr < 1.2 ? 'watch' : 'ok')));
+      rows.push(flagRow('Receivable / inventory days, audit remarks', 'not in the data feed — check annual report', 'na'));
+      const s = clamp(10 - 2 * red - w);
+      const pr = ocf.map((o) => { const n2 = ni.find((x) => x.date === o.date); return n2 ? { l: fy(o), a: n2.val / 1e7, b: o.val / 1e7 } : null; }).filter(Boolean);
+      out.push({ n: 2, t: 'Financial red flags', s, sub: red ? red + ' red flag' + (red > 1 ? 's' : '') : w ? w + ' to watch' : 'Clean', body: `<div class="sp2"><div>${tbl(['Check', 'Value', 'Status'], rows, 'grid', ['44%', '38%', '18%'])}</div><div><div class="cap">Profit (amber) vs operating cash flow, ₹ Cr</div>${pairBars(pr) || note('Cash-flow statement unavailable.')}</div></div>` });
+    }
+    /* 3 promoter & management */
+    {
+      const h = (HOLD || {})[String(R.sym).toUpperCase()], cu = h && h.cur, pv = h && h.prev, pl = h && h.pledge;
+      const prom = cu && num(cu.pr) ? cu.pr : fnum(R, /^Promoter/), chg = cu && pv && num(cu.pr) && num(pv.pr) ? cu.pr - pv.pr : null, plN = pl == null ? null : typeof pl === 'object' ? (num(pl.pct) ? pl.pct : num(pl.pr) ? pl.pr : null) : num(+pl) ? +pl : null;
+      let s = 6; if (num(prom)) s += prom >= 50 ? 1 : prom < 30 ? -1 : 0; if (num(chg)) s += chg <= -1 ? -1 : chg >= 0.5 ? 1 : 0; if (num(plN)) s += plN > 25 ? -3 : plN > 10 ? -2 : plN > 0 ? -1 : 1; s = clamp(s);
+      const b = [];
+      if (num(prom)) b.push(`<b>Promoter holding:</b> ${prom.toFixed(2)}%${cu && cu.q ? ' (' + E(cu.q) + ')' : ''}${num(chg) ? `, ${chg >= 0 ? 'up' : 'down'} ${Math.abs(chg).toFixed(2)} pts vs ${E(pv.q || 'previous')}` : ''}.`);
+      else b.push('<b>Promoter holding:</b> not available — check the exchange shareholding pattern.');
+      b.push(num(plN) ? `<b>Pledged:</b> ${plN.toFixed(1)}% of promoter shares${plN > 25 ? ' — a forced-selling risk in a sharp fall' : ''}.` : '<b>Pledge:</b> not in the filed data for this symbol — confirm on the exchange (SAST / pledge disclosures) before advising.');
+      if (cu) b.push(`<b>Institutions:</b> FII ${num(cu.fii) ? cu.fii.toFixed(2) + '%' : '—'}${pv && num(pv.fii) ? ' (prev ' + pv.fii.toFixed(2) + '%)' : ''} · DII ${num(cu.dii) ? cu.dii.toFixed(2) + '%' : '—'}${num(cu.mf) ? ' · MF ' + cu.mf.toFixed(2) + '%' : ''} · retail ${num(cu.ret) ? cu.ret.toFixed(2) + '%' : '—'}.`);
+      b.push('<b>Related-party deals, governance:</b> not in the data feed — read the annual report notes and AGM resolutions.');
+      const bar = (lab, x) => (x ? `<div class="sb"><span>${E(lab)}</span><div>${[['pr', '#7c3aed'], ['fii', '#2563eb'], ['dii', '#0d9488'], ['ret', '#f59e0b'], ['oth', '#cbd5e1']].map((k) => (num(x[k[0]]) ? `<i style="width:${x[k[0]]}%;background:${k[1]}"></i>` : '')).join('')}</div><b>${num(x.pr) ? x.pr.toFixed(1) + '%' : '—'}</b></div>` : '');
+      const chart = cu ? `<div class="cap">Shareholding · <i class="lg" style="background:#7c3aed"></i>promoter <i class="lg" style="background:#2563eb"></i>FII <i class="lg" style="background:#0d9488"></i>DII <i class="lg" style="background:#f59e0b"></i>retail</div>${bar(pv ? pv.q || 'Prev' : '', pv)}${bar(cu.q || 'Latest', cu)}` : note('Shareholding pattern not in the cached exchange file for this symbol.');
+      out.push({ n: 3, t: 'Promoter & management', s, sub: num(plN) && plN > 10 ? 'Pledge risk' : word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div>${chart}</div></div>` });
+    }
+    /* 4 earnings quality */
+    {
+      const sum = (a) => a.reduce((x, r) => x + r.val, 0), k = Math.min(ocf.length, ni.length), q = k ? (sum(ni.slice(-k)) > 0 ? sum(ocf.slice(-k)) / sum(ni.slice(-k)) : null) : null;
+      const qi = (R.long && R.long.res && R.long.res.info && R.long.res.info.quarters) || [], qm = qi.filter((x) => num(x.rev) && num(x.ni) && x.rev > 0).map((x) => ({ l: x.date.slice(2, 7), v: x.ni / x.rev * 100 }));
+      let s = 5; if (num(q)) s += q >= 0.8 ? 2 : q < 0.3 ? -2 : q < 0.6 ? -1 : 0; if (num(niC) && num(revC)) s += niC > 0 && revC > 0 ? (niC <= revC * 2.5 ? 1 : 0) : -1;
+      let vol = null; if (qm.length >= 3) { const m = qm.reduce((a, x) => a + x.v, 0) / qm.length; vol = Math.sqrt(qm.reduce((a, x) => a + (x.v - m) ** 2, 0) / qm.length); s += vol < 2 ? 1 : vol > 6 ? -1 : 0; }
+      s = clamp(s);
+      const b = [];
+      if (num(niC) && num(revC)) b.push(`<b>Profit vs revenue:</b> profit CAGR ${niC.toFixed(1)}% against revenue ${revC.toFixed(1)}% — ${niC > 0 && revC > 0 ? (niC > revC * 2.5 ? 'profit growing far faster than sales (margin expansion or one-offs; check).' : 'profit growth backed by sales.') : 'growth not backed by both lines.'}`);
+      if (num(q)) b.push(`<b>Cash backing:</b> operating cash flow covered ${(q * 100).toFixed(0)}% of reported profit over ${k} years — ${q >= 0.8 ? 'healthy' : q < 0.5 ? 'weak; profits not turning into cash' : 'partial'}.`);
+      if (num(vol)) b.push(`<b>Margin stability:</b> quarterly net margin varies by ±${vol.toFixed(1)} pts — ${vol < 2 ? 'steady' : vol > 6 ? 'volatile' : 'moderate'}.`);
+      b.push('<b>One-time gains:</b> other income and exceptional items are not split out in the feed — check the latest result before relying on a spike.');
+      out.push({ n: 4, t: 'Earnings quality', s, sub: word(s), body: `<div class="sp2"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">Quarterly net margin, %</div>${lineSvg(qm, SPC[3], '%') || note('Quarterly results unavailable.')}</div></div>` });
+    }
+    /* 5 competitors */
+    {
+      const P = (R.extra && R.extra.peers && R.extra.peers.rows) || [], me = { l: R.sym, pe, roe, me: true };
+      const pr = P.slice(0, 5).map((x) => ({ l: x.sym, pe: num(x.pe) ? x.pe : null, roe: num(x.roe) ? x.roe * 100 : null, mcap: x.mcap })), med = (a) => { a = a.filter(num).sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : null; };
+      const mPe = med(pr.map((x) => x.pe)), mRoe = med(pr.map((x) => x.roe));
+      let s = 5; if (num(roe) && num(mRoe)) s += roe > mRoe + 3 ? 2 : roe < mRoe - 3 ? -1 : 0; if (num(pe) && num(mPe)) s += pe < mPe * 0.9 ? 2 : pe > mPe * 1.5 ? -2 : pe > mPe * 1.15 ? -1 : 0; s = clamp(s);
+      const roeB = [me].concat(pr).filter((x) => num(x.roe)).map((x) => ({ l: x.l, v: x.roe, me: x.me })), peB = [me].concat(pr).filter((x) => num(x.pe) && x.pe > 0).map((x) => ({ l: x.l, v: x.pe, me: x.me }));
+      const b = [];
+      if (num(mRoe) && num(roe)) b.push(`<b>Returns:</b> ROE ${roe.toFixed(1)}% vs peer median ${mRoe.toFixed(1)}%.`);
+      if (num(mPe) && num(pe)) b.push(`<b>Price paid:</b> P/E ${pe.toFixed(1)}x vs peer median ${mPe.toFixed(1)}x (${pc((pe / mPe - 1) * 100, 0)}).`);
+      if (num(R.mcap) && pr.some((x) => num(x.mcap))) { const rk = [R.mcap].concat(pr.map((x) => x.mcap).filter(num)).sort((x, y) => y - x).indexOf(R.mcap) + 1; b.push(`<b>Market position:</b> ranks ${rk} of ${1 + pr.filter((x) => num(x.mcap)).length} by market value in this peer set.`); }
+      b.push('<b>Peer set:</b> nearest similar listed names from the data feed, not a curated list; peer sales growth and debt are not in the feed.');
+      out.push({ n: 5, t: 'Competitors', s, sub: word(s), body: P.length ? `<div class="sp3"><ul class="bl">${b.map((x) => '<li>' + x + '</li>').join('')}</ul><div><div class="cap">ROE %</div>${hbar(roeB, SPC[4], '%')}</div><div><div class="cap">P/E (x)</div>${hbar(peB, '#e11d48', 'x')}</div></div>` : note('Peer list not returned for this symbol.') });
+    }
+    /* 6 valuation */
+    {
+      const S = scen(R), r1 = S && S.rows.find((r) => r.k === '1Y'), mt = fnum(R, /^Mean target/), up = r1 ? (r1.v[1] / R.cmp - 1) * 100 : null;
+      let s = 5; if (num(up)) s = up > 20 ? 8 : up > 10 ? 7 : up > 0 ? 5 : up > -10 ? 4 : 3; if (num(pe) && pe > 60) s -= 1; if (num(peg) && peg > 0 && peg < 1.5) s += 1; s = clamp(s);
+      const rows = [['P/E (TTM)', num(pe) ? pe.toFixed(1) + 'x' : '—'], ['PEG', num(peg) ? peg.toFixed(2) : '—'], ['EV / EBITDA', num(ev) ? ev.toFixed(1) + 'x' : '—'], ['P/B', num(pb) ? pb.toFixed(2) + 'x' : '—'], ['Street mean target', mt ? rs(mt) : '—']];
+      let ff = '';
+      if (r1) {
+        const vals = [r1.v[0], r1.v[1], r1.v[2], R.cmp].concat(num(mt) ? [mt] : []), lo = Math.min.apply(null, vals) * 0.9, hi = Math.max.apply(null, vals) * 1.05, P = (v) => ((v - lo) / (hi - lo) * 100).toFixed(1);
+        const fr = (lab, v, c) => `<div class="fr"><span>${lab}</span><div class="ft"><i style="width:${P(v)}%;background:linear-gradient(90deg,${c}22,${c})"></i><em style="left:${P(R.cmp)}%"></em></div><b style="color:${c}">${rs(v)}</b></div>`;
+        ff = `<div class="cap">12-month scenarios · black marker = CMP ${rs(R.cmp)}</div>${fr('Conservative · ' + r1.mult[0].toFixed(0) + 'x', r1.v[0], '#e11d48')}${fr('Base · ' + r1.mult[1].toFixed(0) + 'x', r1.v[1], '#2563eb')}${fr('Optimistic · ' + r1.mult[2].toFixed(0) + 'x', r1.v[2], '#059669')}${num(mt) ? fr('Street mean target', mt, '#c026d3') : ''}` + note(`EPS ₹${f2(r1.eps)} next year (trailing EPS grown at ${S.g.toFixed(0)}%, ${E(S.src)}, capped 0–20%) × exit P/E. Scenarios, not forecasts. DCF not used: it needs cash-flow forecasts the filed data cannot support.`);
+      } else ff = note('Scenarios need trailing P/E and a filed growth rate — not available for this symbol.');
+      out.push({ n: 6, t: 'Valuation', s, sub: num(up) ? (up >= 0 ? 'Base +' : 'Base ') + up.toFixed(0) + '%' : word(s), body: `<div class="sp2"><div>${tbl(['Measure', 'Value'], rows, 'grid num')}</div><div class="ff">${ff}</div></div>` });
+    }
+    /* 7 investment thesis */
+    {
+      const pos = ((R.long && R.long.F) || []).filter((x) => x.v > 0).slice(0, 4).map((x) => `${E(x.name)}: ${E(strip(x.value))}`), neg = ((R.long && R.long.F) || []).filter((x) => x.v < 0).slice(0, 4).map((x) => `${E(x.name)}: ${E(strip(x.value))}`);
+      out.slice(0, 6).forEach((p) => { if (p.s <= 3) neg.unshift(`${p.t}: score ${p.s}/10`); });
+      const T = ticket(R), H = hz(R), mt = H['Medium term'], ne = R.nextEarnings || (R.resultInfo && R.resultInfo.next), trig = [];
+      if (ne && num(ne.days) && ne.days >= 0) trig.push(`Next result in ${ne.days} day${ne.days === 1 ? '' : 's'}`);
+      if (num(R.w52H)) trig.push(`Weekly close above the 52-week high ${rs(R.w52H)}`);
+      if (T) trig.push(`Daily close above Target 2 ${rs(T.T2)}`);
+      trig.push('Order wins, capacity additions or guidance in filings');
+      const inv = [];
+      if (mt) inv.push(`Weekly close below the risk line ${rs(mt.stop)}`);
+      if (T) inv.push(`Swing: daily close below ${rs(T.S)}`);
+      inv.push('Operating cash flow negative for the full year');
+      inv.push('Revenue growth slowing below 10% a year');
+      const sc = out.map((p) => p.s), avg = sc.reduce((a, x) => a + x, 0) / sc.length, s = clamp(avg);
+      const q = (t, c, items) => `<div style="--q:${c}"><h3>${t}</h3><ul class="bl">${(items.length ? items : ['None flagged by the data']).slice(0, 4).map((x) => '<li>' + x + '</li>').join('')}</ul></div>`;
+      out.push({ n: 7, t: 'Investment thesis', s, sub: avg >= 6.5 ? 'Accumulate' : avg >= 5 ? 'Hold' : 'Avoid fresh buying', body: `<div class="quad">${q('Growth drivers', '#059669', pos)}${q('Major risks', '#e11d48', neg)}${q('Future triggers', '#2563eb', trig)}${q('What breaks the thesis', '#7c3aed', inv)}</div>` });
+    }
+    return out;
+  }
+  function sevenScore(P) { const a = P.reduce((x, p) => x + p.s, 0) / P.length; return { avg: a, call: a >= 6.5 ? 'ACCUMULATE' : a >= 5 ? 'HOLD' : 'AVOID FRESH BUYING' }; }
+  function sevenPages(R, wm) {
+    const P = seven(R), ov = sevenScore(P);
+    const card = (p) => `<div class="sc" style="--c:${SPC[p.n - 1]}">${gaugeSvg(p.s, SPC[p.n - 1])}<div><b>${p.n} · ${E(p.t)}</b><em>${E(p.sub)}</em></div></div>`;
+    const sec7 = (p) => `<section class="panel sp" style="--c:${SPC[p.n - 1]}"><h2><span class="no">${p.n}</span>${E(p.t)}<small>${p.s}/10 · ${E(p.sub)}</small></h2>${p.body}</section>`;
+    const pa = `<section class="page">${wm}${pageHdr(5, R)}
+<section class="panel sp" style="--c:#D4AF37"><h2><span class="no">★</span>Seven-Point Advisory Review<small>overall ${ov.avg.toFixed(1)}/10 · ${ov.call}</small></h2><div class="scg">${P.map(card).join('')}</div>${note('Each point is scored 0–10 by fixed rules on filed results, fundamentals, the exchange shareholding file and peers. Where the data feed has no input, the point says so; nothing is estimated.')}</section>
+${P.slice(0, 3).map(sec7).join('')}
+${pfoot(5)}</section>`;
+    const pb = `<section class="page">${wm}${pageHdr(6, R)}
+${P.slice(3).map(sec7).join('')}
+${pfoot(6)}</section>`;
+    return { html: pa + pb, ov, P };
+  }
 
   function build(R) {
     R_EX = R.exch === 'BO' ? 'BSE' : 'NSE'; SYM_NOW = R.sym;
@@ -502,13 +677,14 @@ ${panel('Fundamentals &amp; valuation', fundTable(R) || note('Fundamentals unava
 <div class="row"><div class="col" style="flex:1.35">${panel('Peer Valuation Matrix', peerTable(R))}</div><div class="col" style="flex:1">${panel('Long-term signals', signalTable(lTech, 9) || note('n/a'))}</div></div>
 ${pfoot(4)}</section>`;
 
-    const p5 = `<section class="page">${wm}${pageHdr(5, R)}
+    const SV = sevenPages(R, wm);
+    const p5 = `<section class="page">${wm}${pageHdr(7, R)}
 ${panel('6 · Corporate Actions <span>· last 3 years</span>', corpTable(R))}
 ${panel('7 · Risk Matrix', riskTable(R))}
 ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R))}
-<section class="verdict"><h2>9 · Final Wealth Advisory Verdict</h2>${verdict(R)}</section>
-<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner · SSJ Finance.</div>${pfoot(5)}</section>`;
-    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${p5}</body></html>`;
+<section class="verdict"><h2>9 · Final Wealth Advisory Verdict</h2>${verdict(R)}<div class="sv7"><b>Seven-point review: ${SV.ov.avg.toFixed(1)} / 10 · ${SV.ov.call}</b><span>${SV.P.map((p) => p.n + ' ' + E(p.t) + ' ' + p.s).join(' · ')}</span></div></section>
+<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner · SSJ Finance.</div>${pfoot(7)}</section>`;
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${SV.html}${p5}</body></html>`;
   }
 
   /* shrink or grow type so each page is full and nothing is clipped */
@@ -526,7 +702,7 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
   function pack(R) {
     const t = (rows) => rows.map((r) => '| ' + r.join(' | ') + ' |').join('\n');
     const m = (R.matrix || []).map((x) => { const e = lvl(x, /^(Entry|Buy zone|Accumulate)/), s = lvl(x, /^(Stop|Risk line|Hard floor)/), a = lvl(x, /^Target( 1)?( ·|$)/), b = lvl(x, /^Target 2/); const h = hz(R)[x.horizon], T = x.horizon === 'Swing' ? ticket(R) : null; if (h) return [x.horizon, x.call, e ? e.v : '—', f2(h.stop), f2(h.t1) + ' (' + h.la + ')', f2(h.t2) + ' (' + h.lb + ')']; if (T) return [x.horizon, x.call, f2(T.eLo) + ' – ' + f2(T.eHi), f2(T.S), f2(T.T1), f2(T.T2)]; return [x.horizon, x.call, e ? e.v : '—', s ? s.v : '—', a ? a.v : '—', b ? b.v : '—']; });
-    const md = [`# ${R.name} (${R.sym}, ${R.exch === 'BO' ? 'BSE' : 'NSE'}) — Joshi's Corner source pack`, '', `Generated ${stampTxt()}. Close ${rs(R.cmp)} (${pc(R.dayPct, 2)}). 52W ${rs(R.w52L)} – ${rs(R.w52H)}.`, '', '## Multi-horizon calls', '| Horizon | Call | Entry | Stop | Target 1 | Target 2 |', '|---|---|---|---|---|---|', t(m), '', '## Thesis', strip(thesis(R).replace(/<\/p>/g, '\n')), '', '## Risks', strip(riskTable(R).replace(/<\/tr>/g, '\n').replace(/<\/td>/g, ' | ')), '', '## Instruction for NotebookLM', 'Create a one-page infographic presentation: header with the stock and CMP, a horizon-by-horizon call table, a levels ladder, results trend, risks and the verdict. Use only the figures in this source. Add the line: ' + DISC].join('\n');
+    const md = [`# ${R.name} (${R.sym}, ${R.exch === 'BO' ? 'BSE' : 'NSE'}) — Joshi's Corner source pack`, '', `Generated ${stampTxt()}. Close ${rs(R.cmp)} (${pc(R.dayPct, 2)}). 52W ${rs(R.w52L)} – ${rs(R.w52H)}.`, '', '## Multi-horizon calls', '| Horizon | Call | Entry | Stop | Target 1 | Target 2 |', '|---|---|---|---|---|---|', t(m), '', '## Thesis', strip(thesis(R).replace(/<\/p>/g, '\n')), '', '## Seven-point review', sevenPages(R, '').P.map((p) => `- ${p.n} ${p.t}: ${p.s}/10 (${p.sub})`).join('\n'), '', '## Risks', strip(riskTable(R).replace(/<\/tr>/g, '\n').replace(/<\/td>/g, ' | ')), '', '## Instruction for NotebookLM', 'Create a one-page infographic presentation: header with the stock and CMP, a horizon-by-horizon call table, a levels ladder, results trend, risks and the verdict. Use only the figures in this source. Add the line: ' + DISC].join('\n');
     return md;
   }
 
@@ -562,6 +738,7 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
     ensure(); lastR = R;
     try { if (!(R.extra && R.extra.seg)) { const j = await (await fetch('data/segments.json', { cache: 'no-cache' })).json(), k = j[R.sym]; if (k) { R.extra = R.extra || {}; R.extra.seg = k; } } } catch (e) {}
     const o = document.getElementById('jcMaster'), f = document.getElementById('jcmF'); document.getElementById('jcmT').textContent = R.name + ' · Master report';
+    await loadHoldings();
     const html = build(R); o.classList.add('on'); scaleView();
     f.onload = () => { try { const d = f.contentDocument; (d.fonts && d.fonts.ready ? d.fonts.ready : Promise.resolve()).then(() => { fit(d); scaleView(); }); } catch (e) {} };
     f.srcdoc = html;

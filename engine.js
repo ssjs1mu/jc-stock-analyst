@@ -1767,7 +1767,7 @@ async function runAnalysis(kind) {
     const pp = $('projPanel'); if (kind === 'intraday' && window.JCProj) window.JCProj.run(R); else if (pp) pp.style.display = 'none';
     if (window.JCSetup) window.JCSetup.run(R);
     refreshChips(); showTab(spec.tab);
-    if (kind === 'master' && window.JCMaster) { meter(98, `${spec.label} — laying out 3 pages`); window.JCMaster.show(R); }
+    if (kind === 'master' && window.JCMaster) { meter(98, `${spec.label} — laying out 7 pages`); window.JCMaster.show(R); }
     meter(100, `${spec.label} ready · ${new Date().toLocaleTimeString('en-IN')}${usedExch !== exch ? ` · auto-switched to ${usedExch === 'NS' ? 'NSE' : 'BSE'}` : ''}`);
   } catch (e) {
     console.error(e); setStatus('Report failed', 'err'); try { if (window.jcTree) window.jcTree.fail(); } catch (e2) { }
