@@ -2,10 +2,8 @@ name: NSE delivery volumes (dashboard)
 
 # Collects NSE security-wise delivery quantities into data/delivery.json (free, no Apps Script quota).
 # NSE posts the file in the evening; the second run catches late posting.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '17 14 * * 1-5'   # 19:47 IST
-    - cron: '47 16 * * 1-5'   # 22:17 IST (catch late NSE posting)
   workflow_dispatch:
   push:
     paths:

@@ -1,8 +1,6 @@
 name: Dashboard quote snapshot (free fallback when the Apps Script quota is used up)
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '*/10 3-11 * * 1-5'   # 08:30-17:30 IST, every 10 min
-    - cron: '7,37 0-2,12-23 * * 1-5'   # rest of the weekday (world markets), every 30 min
   workflow_dispatch:
 permissions:
   contents: write

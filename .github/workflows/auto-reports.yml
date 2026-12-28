@@ -4,11 +4,8 @@ name: Auto reports (primary builder, free, no Claude / no paid API)
 # whatever is DUE by the current IST time and not yet published today, so a skipped or late GitHub
 # cron is simply caught by the next one. Finished reports are skipped in seconds. Commentary is
 # rule-based (no Gemini/Anthropic key needed); an optional LLM can be enabled with USE_LLM=1.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '3,13,23,33,43,53 2-4 * * 1-5'     # 07:33-10:23 IST every 10 min
-    - cron: '3,13,23,33,43,53 10-11 * * 1-5'   # 15:33-17:23 IST every 10 min (Evening Breeze by 4:30 PM)
-    - cron: '3,13,23,33,43,53 12-14 * * 1-5'   # 17:33-20:23 IST every 10 min
   push:
     paths: ['.pulse/last.txt']   # heartbeat from an external scheduler: GitHub's own cron is often late or skipped
   workflow_dispatch:

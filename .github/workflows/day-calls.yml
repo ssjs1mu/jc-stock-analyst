@@ -3,10 +3,8 @@ name: Day & investment calls (ready before 8:30 AM IST)
 # Builds the morning call book with calls_engine.js (same rules as the terminal and the Apps Script trigger) and publishes it to
 # data/calls/latest.json, which Today's Calls reads. A day that is already built does nothing, so retries are free.
 # GitHub's own cron is often late or skipped, so an external heartbeat (a push to .pulse/) also starts it.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '3,13,23,33,43,53 0-1 * * 1-5'   # 05:33-07:23 IST every 10 min (idempotent)
-    - cron: '3,13,23,33,43,53 2 * * 1-5'   # 07:33-08:23 IST retries (must land before 08:30)
   push:
     paths: ['.pulse/calls.txt', '.pulse/last.txt']
   workflow_dispatch:

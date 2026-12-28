@@ -1,13 +1,14 @@
-name: Ticker (free self-running clock, no Claude / no subscription)
+name: Ticker (free self-running clock for all timed jobs of this repo)
 
-# GitHub's own cron is often late or skipped. This workflow is a clock that lives entirely inside
-# GitHub: once started it loops for ~5h50m, and every 5 minutes (07:30-21:00 IST, Mon-Fri) it
-# starts "Auto reports" with no ids, which builds whatever is due and not yet published. Just before
-# its own time limit it starts the next ticker, so the chain continues by itself. A sparse cron
-# restarts the chain if it ever breaks. Nothing here needs a Claude session, token or paid API.
+# GitHub's own schedules start hours late or are skipped (FII/DII, delivery and constituents came hours after their time).
+# This clock lives inside GitHub: it looks at the timetable below every minute for ~5h50m, starts what is due, and just before
+# its own limit starts the next clock. The schedule below only restarts the chain if it ever breaks.
+# TIMETABLE lines (IST):  HHMM days workflow [input=value]        one start
+#                         HHMM-HHMM/step days workflow            every <step> minutes
+# days: 1 = Monday ... 7 = Sunday. tools/build_schedule_auto.py of jcgg-dashboard reads the same lines for the Schedules pages, so a time is changed only here.
 on:
   schedule:
-    - cron: '7,37 1-14 * * 1-5'
+    - cron: '13,43 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,33 +22,77 @@ concurrency:
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 358
     steps:
-      - name: Tick every 5 minutes
+      - name: Tick
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          end=$(( $(date +%s) + 5*3600 + 50*60 ))
-          while [ "$(date +%s)" -lt "$end" ]; do
-            ist=$(TZ=Asia/Kolkata date +%u%H%M)   # weekday(1-7) HH MM
-            dow=${ist:0:1}; hm=$((10#${ist:1:4}))
-            # morning call book: every 10 min 05:30-09:10 IST (idempotent; GitHub's own cron for it is often skipped)
-            if [ "$dow" -le 5 ] && [ "$hm" -ge 530 ] && [ "$hm" -le 910 ] && [ $(( 10#${ist:3:2} % 10 )) -lt 5 ]; then
-              gh workflow run day-calls.yml --ref main || echo "calls dispatch failed (will retry next tick)"
-            fi
-            if [ "$dow" -le 5 ] && [ "$hm" -ge 730 ] && [ "$hm" -le 2100 ]; then
-              gh workflow run auto-reports.yml --ref main || echo "dispatch failed (will retry next tick)"
-              # AI infographic: shortly after each report is due (the job exits at once if there is nothing to draw)
-              if { [ "$hm" -ge 850 ] && [ "$hm" -le 1000 ]; } || { [ "$hm" -ge 1610 ] && [ "$hm" -le 1730 ]; }; then
-                gh workflow run infographic.yml --ref main || true
-              fi
-            fi
-            # Sector Digest: every 15 min 19:00-22:45 IST on weekdays until published (the job's first step checks, so early runs end in seconds)
-            if [ "$dow" -le 5 ] && [ "$hm" -ge 1900 ] && [ "$hm" -le 2245 ] && [ $(( 10#${ist:3:2} % 15 )) -lt 5 ]; then
-              gh workflow run sector-digest.yml --ref main || true
-            fi
-            sleep 300
-          done
-          # hand over to the next ticker (queued behind this one by the concurrency group)
-          gh workflow run ticker.yml --ref main || true
+          cat > /tmp/tick.py <<'PY'
+          import json, os, subprocess, time
+          from datetime import datetime, timedelta, timezone
+          IST = timezone(timedelta(hours=5, minutes=30))
+          TABLE = """
+          0530-0910/10 12345 day-calls.yml
+          0730-2100/5 12345 auto-reports.yml
+          0850-1000/5 12345 infographic.yml
+          1610-1730/5 12345 infographic.yml
+          1900-2245/15 12345 sector-digest.yml
+          0830-1730/10 12345 dash-snapshot.yml
+          1737-2337/30 12345 dash-snapshot.yml
+          0007-0807/30 23456 dash-snapshot.yml
+          0537-0807/30 1 dash-snapshot.yml
+          0047 1234567 archive.yml
+          0800 7 constituents.yml full=yes
+          0900 12345 constituents.yml full=no
+          0911 6 holdings.yml
+          0947 12345 fiidii.yml
+          1720 12345 rules-test.yml
+          1847 12345 fiidii.yml
+          1911 12345 holdings.yml
+          1947 12345 delivery.yml
+          2017 12345 fiidii.yml
+          2217 12345 delivery.yml
+          """
+          def gh(*a):
+              return subprocess.run(["gh", *a], capture_output=True, text=True, timeout=60)
+          def start(wf, inp):
+              for k in (1, 2, 3):
+                  r = gh("workflow", "run", wf, "--ref", "main", *(["-f", inp] if inp else []))
+                  if r.returncode == 0: return print(f"{datetime.now(IST):%H:%M:%S} started {wf} {inp}", flush=True)
+                  time.sleep(4 * k)
+              print("NOT STARTED", wf, inp, r.stderr[:200], flush=True)
+          def begun(wf, at):
+              """Was it already started since that time? (a new clock looks back one hour)"""
+              r = gh("api", f"repos/{os.environ['GH_REPO']}/actions/workflows/{wf}/runs?event=workflow_dispatch&per_page=1&created=%3E%3D{at.astimezone(timezone.utc):%Y-%m-%dT%H:%M:%SZ}")
+              try: return json.loads(r.stdout)["total_count"] > 0
+              except Exception: return False
+          def due(line, now):
+              """Latest start time of that line up to now, or None."""
+              when, days, wf, *inp = line.split()
+              if str(now.isoweekday()) not in days: return None
+              span, _, step = when.partition("/"); a, _, b = span.partition("-")
+              at = lambda h: now.replace(hour=int(h[:2]), minute=int(h[2:]), second=0, microsecond=0)
+              if now < at(a): return None
+              if not step: return at(a)
+              n = (min(now, at(b)) - at(a)).total_seconds() // (int(step) * 60)
+              return at(a) + timedelta(minutes=n * int(step))
+          def tick(prev, now, first):
+              for line in TABLE.strip().splitlines():
+                  t = due(line, now); wf, inp = (line.split() + [""])[2:4]
+                  if t is None or t <= prev: continue
+                  try:
+                      if not (first and begun(wf, t)): start(wf, inp)
+                  except Exception as e: print("ERROR", wf, type(e).__name__, flush=True)
+          if __name__ == "__main__":
+              end = time.time() + 5 * 3600 + 50 * 60
+              prev, first = datetime.now(IST) - timedelta(minutes=60), True
+              while time.time() < end:
+                  now = datetime.now(IST)
+                  tick(prev, now, first)
+                  prev, first = now, False
+                  time.sleep(61 - time.time() % 60)
+              start("ticker.yml", "")      # never stops
+          PY
+          python3 /tmp/tick.py

@@ -2,11 +2,8 @@ name: FII/DII data (dashboard)
 
 # Collects FII/DII cash flows into data/fiidii.json (free sources: NSE, Moneycontrol, NSDL).
 # NSE posts provisional figures around 5-7 PM IST; NSDL posts monthly FPI figures the next morning.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '17 13 * * 1-5'   # 18:47 IST
-    - cron: '47 14 * * 1-5'   # 20:17 IST (catch late NSE posting)
-    - cron: '17 4 * * 1-5'    # 09:47 IST (NSDL update)
   workflow_dispatch:
 
 permissions:

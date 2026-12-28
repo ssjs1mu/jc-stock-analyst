@@ -1,9 +1,8 @@
 name: Archive old report files to Google Drive (free, no Claude)
 # Google Drive mirrors every published report file hourly (apps-script/ReportsArchive.standalone.gs). Once a day this
 # removes files older than 15 days from the website, but only those Drive confirms it holds at the same size.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '17 19 * * *'      # 00:47 IST daily
   workflow_dispatch:
 permissions:
   contents: write

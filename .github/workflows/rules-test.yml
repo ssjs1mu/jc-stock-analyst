@@ -2,9 +2,8 @@ name: Test your rules (Rules tab of the master sheet)
 
 # Replays the day-call engine on the last ~60 sessions of 5-minute candles with and without each row of the Rules tab,
 # and publishes data/rules_test.csv, which the sheet's "Rule Tests" tab shows. Runs every weekday evening; can also be run by hand.
+# Started by the clock in ticker.yml - its time is in the TIMETABLE there.
 on:
-  schedule:
-    - cron: '50 11 * * 1-5'   # 17:20 IST
   workflow_dispatch:
 
 permissions:
