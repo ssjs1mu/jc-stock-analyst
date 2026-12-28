@@ -1,0 +1,373 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "28 Dec 2026",
+  "date_iso": "2026-12-28",
+  "mood": {
+   "key": "bull",
+   "label": "Positive close",
+   "sub": "Nifty +0.44% in the session"
+  },
+  "label": "Positive close",
+  "headline": "Nifty gains 0.44%",
+  "summary": "Nifty 50 closed at 25,390.65 (+0.44%) and Sensex at 82,479.22 (+0.37%). Banks: Bank Nifty +0.66%. India VIX 12.94 (+2.25%). Brent crude -2.41%, USD/INR 93.495. 37 of 50 Nifty stocks advanced and 10 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,390.65",
+    "pct": "+0.44%",
+    "pts": "+110.25"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "82,479.22",
+    "pct": "+0.37%",
+    "pts": "+300.02"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "63,391.75",
+    "pct": "+0.66%",
+    "pts": "+414.65"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,737.30",
+    "pct": "+0.31%",
+    "pts": "+73.25"
+   }
+  ],
+  "spark": [
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625
+  ],
+  "flows": {
+   "date": "23 Dec",
+   "fii": 14.33,
+   "dii": 160.5
+  },
+  "breadth": {
+   "up": 37,
+   "dn": 10
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,088 - 25,239",
+    "r": "25,466 - 25,542",
+    "note": "A close above 25,466 opens up 25,542; a slide below 25,239 would expose 25,088."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,112 - 62,752",
+    "r": "63,718 - 64,044",
+    "note": "A close above 63,718 opens up 64,044; a slide below 62,752 would expose 62,112."
+   }
+  ],
+  "events": [
+   "Nifty MONTHLY expiry today (Tue 29 Dec 2026)."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,539.15",
+    "pct": "+0.86%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,430.93",
+    "pct": "+0.71%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "25,187.15",
+    "pct": "+0.63%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,938.00",
+    "pct": "+0.28%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "26,340.21",
+    "pct": "+0.13%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "59,947.27",
+    "pct": "-0.49%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,383.55",
+    "pct": "-1.38%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,553.67",
+    "pct": "-0.11%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,139.09",
+    "pct": "-2.05%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "88.61",
+    "pct": "-2.41%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "81.24",
+    "pct": "+0.38%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,614.90",
+    "pct": "-0.87%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "93.495",
+    "pct": "+0.70%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.31",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.03",
+    "pct": "+0.00%"
+   }
+  ],
+  "vix": {
+   "level": "12.94",
+   "pct": "+2.25%",
+   "gauge": 0.852750015258789,
+   "text": "India VIX 12.94."
+  },
+  "headlines": [
+   "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally?",
+   "Sensex Rebounds 655 Points From Day\u2019s Low, Nifty Ends In Green After Early Setback",
+   "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba\u2014 SMCI, RKLB",
+   "Oracles of Wall Street: The top market calls of 2026, and what to watch for in 2027",
+   "US stock bull market under pressure as 2027 kicks off",
+   "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+   "Global markets open final week of 2026 mostly lower as US chip bill becomes law, fueling tensions with China",
+   "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap"
+  ],
+  "gainers": [
+   [
+    "DRREDDY",
+    "1,358.50",
+    "+2.18%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,835.80",
+    "+2.14%"
+   ],
+   [
+    "TECHM",
+    "904.20",
+    "+1.52%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,089.70",
+    "+1.37%"
+   ],
+   [
+    "KOTAKBANK",
+    "516.75",
+    "+1.32%"
+   ]
+  ],
+  "losers": [
+   [
+    "TATACONSUM",
+    "1,124.80",
+    "-1.33%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "862.00",
+    "-1.18%"
+   ],
+   [
+    "BRITANNIA",
+    "4,640.00",
+    "-1.10%"
+   ],
+   [
+    "ADANIENT",
+    "2,263.50",
+    "-1.02%"
+   ],
+   [
+    "MARUTI",
+    "13,150.00",
+    "-0.61%"
+   ]
+  ],
+  "shock": [
+   [
+    "DRREDDY",
+    "1,358.50",
+    "2.4x avg vol",
+    "+2.18%"
+   ],
+   [
+    "ITC",
+    "297.20",
+    "2.3x avg vol",
+    "+0.24%"
+   ]
+  ],
+  "opening": {
+   "label": "Flat to marginally mixed start",
+   "zone": "25,332 - 25,408",
+   "headline": "Flat to marginally mixed start: Wall Street firm, Asia negative, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,370.0 (-21 pts, -0.08% vs Nifty's last close).",
+    "US: S&P 500 +0.71%, Nasdaq +0.63%, Dow +0.86%.",
+    "Asia this morning: Nikkei -0.49%, Hang Seng -1.38%, Kospi -2.05%.",
+    "Currency, crude and volatility: Brent 88.61 (-2.41%); USD/INR 93.495 (+0.70%); India VIX 12.94 (+2.25%)."
+   ],
+   "next": "Tuesday, 29 December 2026",
+   "mood": "neutral",
+   "gift": {
+    "last": "25,370.0",
+    "pct": "+0.12%",
+    "premium": "-21 pts",
+    "vs": "-0.08%",
+    "asof": "28 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Tuesday, 29 December 2026",
+   "results": [],
+   "results_n": 0,
+   "actions": [
+    {
+     "sym": "VAML",
+     "what": "Buy Back"
+    },
+    {
+     "sym": "CANFINHOME",
+     "what": "Interim Dividend - Rs 8.50 Per Share"
+    }
+   ],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,280, flat from the previous close of 25,280.",
+   "The index dipped to a low of 25,164 (-0.46%) around 10:05 AM and touched a high of 25,391 (+0.44%) around 3:30 PM.",
+   "It settled at 25,391 (+0.44%), near the top of the day's range, so buyers held control into the close.",
+   "The final hour added +69 points.",
+   "37 of the 50 Nifty stocks advanced and 10 declined; Bank Nifty outperformed (+0.66%).",
+   "Latest institutional data (23 Dec): FII/FPI net +14 Cr, DII net +160 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,430.93 (+0.71%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$88.61 (-2.41%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 93.495 (+0.70%), US 10-year yield 5.03% (+0.00%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,370.0 (-0.08% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "DRREDDY",
+    "1,358.50",
+    "4.7%",
+    "+2.18%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,089.70",
+    "2.4%",
+    "+1.37%"
+   ],
+   [
+    "TATACONSUM",
+    "1,124.80",
+    "2.3%",
+    "-1.33%"
+   ],
+   [
+    "POWERGRID",
+    "269.70",
+    "2.3%",
+    "+0.71%"
+   ],
+   [
+    "TECHM",
+    "904.20",
+    "2.2%",
+    "+1.52%"
+   ],
+   [
+    "KOTAKBANK",
+    "516.75",
+    "2.2%",
+    "+1.32%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "DRREDDY",
+    "1,358.50",
+    "2.4x vol",
+    "+2.18%"
+   ]
+  ],
+  "pv_dn": [],
+  "asof": "04:06 PM IST"
+ },
+ "title": "Evening Breeze (28 Dec 2026)",
+ "headline": "Nifty gains 0.44%",
+ "mood": {
+  "key": "bull",
+  "label": "Positive close",
+  "sub": "Nifty +0.44% in the session"
+ },
+ "mood_score": 0.6105520387930218,
+ "mood_pic": "bull_over_bear",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
