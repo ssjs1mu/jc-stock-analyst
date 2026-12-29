@@ -102,7 +102,7 @@
     const dt = new Date(Date.now() + 19800000), ds = dt.toISOString().slice(0, 10).split('-').reverse().join('-'), ts = dt.toISOString().slice(11, 16), morning = mode === 'morning';
     const title = (t) => [{ v: `Joshi’s Corner · SSJ Finance — ${t}`, s: 6 }];
     const info = [{ v: `${listName} · ${ds} ${ts} IST · CMP = last price at build time (delayed)`, s: 9 }];
-    const foot = [{ v: 'Rule-based research input from delayed market data. Not investment advice. Levels can fail; apply your own stop-loss and position size.', s: 9 }];
+    const foot = [{ v: 'AI-generated report, shared on client request. Rule-based research input from delayed market data. Not investment advice. Levels can fail; apply your own stop-loss and position size.', s: 9 }];
     // sheet 1: day / next day
     const h1 = [morning ? 'Today’s day-trading plan' : 'Next-session plan'];
     const s1 = { name: morning ? 'Day Trading' : 'Next Day', freeze: [2, 4], filter: 4, widths: [11, 10, 8, 14, 10, 10, 10, 10, 7, 7, 32, 30, 30, 52], rows: [title(morning ? 'Day Trading calls' : 'Next-day view'), info, [],

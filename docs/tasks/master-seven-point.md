@@ -14,3 +14,9 @@ Known gaps (named in the report, never estimated)
 
 Next
 - Check live on APOLLO after deploy (page fit on A4, PDF).
+
+## 29 Dec 2026 — letterhead and A4 flow
+- Letterhead on every page (original tree logo, Brush Script MT brand, address bar); fit() now paginates blocks onto A4 pages and picks the largest type size that gives the fewest pages.
+- Price chart: full width, events marked (needs `R.closeDates`, added in engine.js).
+- Disclaimer: AI-generated, shared on client request.
+- Next: live check on APOLLO.

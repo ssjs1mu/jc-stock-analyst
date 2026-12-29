@@ -151,7 +151,7 @@
     <h3>BOUNCE OR REAL REVERSAL? — confirmation tracker</h3>
     <div class="trk">${trkItems.map((t) => `<div><i class="${t[1] ? 'y' : 'n'}">${t[1] ? '✓' : '✗'}</i><span><b>${E(t[0])}</b><small>${E(t[2])} · ${t[1] ? 'confirmed' : 'not yet'}</small></span></div>`).join('')}<span class="sum">${done} of 6 confirmed → ${stance}</span></div>
     ${li(bullets3)}
-    <div class="disc">This report is for informational purposes only and does not constitute investment advice.</div>
+    <div class="disc">This report is AI-generated and is shared on client request. It is for information only and does not constitute investment advice. Markets carry risk.</div>
     <div class="fo"><img src="assets/jc-letterhead-foot.png" alt="Joshi's Corner, Kolkata"></div></div>`;
   }
 

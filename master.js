@@ -1,4 +1,5 @@
-/* Master report — institutional 7-page A4 research note (5 + seven-point review) for ANY searched stock.
+/* Master report — institutional A4 research note (with the seven-point review) for ANY searched stock.
+   Fixed Joshi's Corner letterhead on every page; blocks flow onto as many A4 pages as the content needs.
    Built only from data the six in-app reports already fetch (intraday, short term, long term, quick summary,
    X-ray inputs, deep-research inputs) plus corporate actions and peers fetched in the same progress run.
    Nothing is invented: a block with no data is shown as "not available" or left out.            */
@@ -13,7 +14,7 @@
   const cr = (v) => (num(v) ? '₹' + Math.round(v / 1e7).toLocaleString('en-IN') + ' Cr' : '—');
   const strip = (x) => String(x == null ? '' : x).replace(/<[^>]*>/g, '');
   const tone = (t) => (t === 'bull' ? 'g' : t === 'bear' ? 'r' : 'a');
-  const DISC = 'This report is for informational purposes only and does not constitute investment advice.';
+  const DISC = 'This report is AI-generated and is shared on client request. It is for information only and does not constitute investment advice. Markets carry risk.';
 
   /* ---------- corporate actions + peers (called from engine.js feed pipeline) ---------- */
   async function fetchCorp(ySym, trace) {
@@ -71,11 +72,30 @@
   function chartPrice(R) {
     const c = R.closes || []; if (c.length < 120) return '';
     const N = Math.min(c.length, 260), a = c.slice(-N), s50 = sma(c, 50).slice(-N), s200 = sma(c, 200).slice(-N);
-    const vals = a.concat(s50.filter(num), s200.filter(num)), lo = Math.min(...vals), hi = Math.max(...vals), rg = Math.max(1e-9, hi - lo), W = 340, H = 150, px = 30, py = 14;
-    const X = (i) => px + (i / (N - 1)) * (W - px - 4), Y = (v) => H - 14 - ((v - lo) / rg) * (H - 14 - py);
+    const dts = R.closeDates || [], dd = dts.length === c.length ? dts.slice(-N) : null;
+    const vals = a.concat(s50.filter(num), s200.filter(num)), lo = Math.min(...vals), hi = Math.max(...vals), rg = Math.max(1e-9, hi - lo), W = 600, H = 205, px = 36, pt = 44, pb = 30;
+    const X = (i) => px + (i / (N - 1)) * (W - px - 6), Y = (v) => H - pb - ((v - lo) / rg) * (H - pb - pt);
     const path = (arr) => { let d = '', pen = false; arr.forEach((v, i) => { if (!num(v)) return; d += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true; }); return d; };
-    let g = ''; for (let k = 0; k <= 3; k++) { const v = lo + (rg * k) / 3, y = Y(v); g += `<line x1="${px}" x2="${W - 4}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-width=".6"/><text x="${px - 3}" y="${(y + 3).toFixed(1)}" text-anchor="end" font-size="7.5" fill="#64748b">${f0(v)}</text>`; }
-    return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Price with 50 and 200 day averages"><text x="0" y="9" font-size="9.5" font-weight="800" fill="${NAVY}">PRICE · SMA 50 · SMA 200 (last ${N} sessions)</text>${g}<path d="${path(a)}" fill="none" stroke="${NAVY}" stroke-width="1.3"/><path d="${path(s50)}" fill="none" stroke="${GOLD}" stroke-width="1.1"/><path d="${path(s200)}" fill="none" stroke="${RED}" stroke-width="1.1" stroke-dasharray="3 2"/><text x="${px}" y="${H - 3}" font-size="7.5" fill="${NAVY}">— Price</text><text x="${px + 48}" y="${H - 3}" font-size="7.5" fill="#B8860B">— SMA 50</text><text x="${px + 100}" y="${H - 3}" font-size="7.5" fill="${RED}">-- SMA 200</text></svg>`;
+    let g = ''; for (let k = 0; k <= 4; k++) { const v = lo + (rg * k) / 4, y = Y(v); g += `<line x1="${px}" x2="${W - 6}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-width=".6"/><text x="${px - 3}" y="${(y + 3).toFixed(1)}" text-anchor="end" font-size="7.5" fill="#64748b">${f0(v)}</text>`; }
+    /* events */
+    const ev = [], at = (d) => (dd && d ? dd.findIndex((x) => x >= d) : -1), dOf = (ts) => new Date(ts + 19800000).toISOString().slice(0, 10);
+    ((R.resultInfo && R.resultInfo.events) || []).forEach((e) => { const k = at(e.date); if (k > 0) ev.push({ i: k, t: 'Result ' + pc(e.ret * 100, 1), c: e.ret >= 0 ? '#0d9488' : '#e11d48', m: 'R' }); });
+    const C = R.extra && R.extra.corp;
+    if (C) { (C.div || []).forEach((x) => { const k = at(dOf(x.ts)); if (k > 0) ev.push({ i: k, t: 'Div ₹' + f2(x.amt), c: '#7c3aed', m: 'D' }); }); (C.spl || []).forEach((x) => { const k = at(dOf(x.ts)); if (k > 0) ev.push({ i: k, t: (x.num > x.den ? 'Split/bonus ' : 'Consolidation ') + (x.txt || x.num + ':' + x.den), c: '#2563eb', m: 'S' }); }); }
+    const w52 = a.slice(-Math.min(N, 250)), o52 = N - w52.length, iH = o52 + w52.indexOf(Math.max(...w52)), iL = o52 + w52.indexOf(Math.min(...w52));
+    ev.push({ i: iH, t: '52W high ' + f0(a[iH]), c: GREEN, m: 'H' }); if (iL !== iH) ev.push({ i: iL, t: '52W low ' + f0(a[iL]), c: RED, m: 'L' });
+    const cx = []; for (let i = 1; i < N; i++) { if (num(s50[i]) && num(s200[i]) && num(s50[i - 1]) && num(s200[i - 1])) { const p = s50[i - 1] - s200[i - 1], q = s50[i] - s200[i]; if (p <= 0 && q > 0) cx.push({ i, t: 'Golden cross', c: '#B8860B', m: 'G' }); if (p >= 0 && q < 0) cx.push({ i, t: 'Death cross', c: '#9f1239', m: 'X' }); } }
+    cx.slice(-2).forEach((x) => ev.push(x));
+    ev.sort((p, q) => p.i - q.i);
+    const rowEnd = [-1e9, -1e9, -1e9]; let marks = '';
+    ev.forEach((e) => {
+      const x = X(e.i), y = Y(a[e.i]), wTxt = e.t.length * 4.1 + 6; let r = rowEnd.findIndex((end) => x - wTxt / 2 > end + 2); if (r < 0) r = rowEnd.indexOf(Math.min(...rowEnd));
+      rowEnd[r] = x + wTxt / 2; const ly = 12 + r * 10, tx = Math.min(W - 6 - wTxt / 2, Math.max(px + wTxt / 2, x));
+      marks += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${ly + 2}" y2="${(H - pb).toFixed(1)}" stroke="${e.c}" stroke-width=".7" stroke-dasharray="2 2" opacity=".75"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.1" fill="#fff" stroke="${e.c}" stroke-width="1.6"/><text x="${tx.toFixed(1)}" y="${ly}" text-anchor="middle" font-size="7.4" font-weight="700" fill="${e.c}">${E(e.t)}</text>`;
+    });
+    let ax = ''; if (dd) { for (let k = 0; k <= 4; k++) { const i = Math.round((N - 1) * k / 4), d = dd[i]; if (!d) continue; ax += `<text x="${X(i).toFixed(1)}" y="${H - pb + 10}" text-anchor="${k === 0 ? 'start' : k === 4 ? 'end' : 'middle'}" font-size="7.2" fill="#64748b">${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+d.slice(5, 7) - 1]} ${d.slice(2, 4)}</text>`; } }
+    const cmpY = Y(a[N - 1]);
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Price with 50 and 200 day averages and events">${g}<path d="${path(a)} L${X(N - 1).toFixed(1)} ${(H - pb).toFixed(1)} L${X(0).toFixed(1)} ${(H - pb).toFixed(1)} Z" fill="${NAVY}" opacity=".05"/><path d="${path(a)}" fill="none" stroke="${NAVY}" stroke-width="1.4"/><path d="${path(s50)}" fill="none" stroke="${GOLD}" stroke-width="1.2"/><path d="${path(s200)}" fill="none" stroke="${RED}" stroke-width="1.1" stroke-dasharray="3 2"/>${marks}<rect x="${W - 58}" y="${(cmpY - 6).toFixed(1)}" width="52" height="12" rx="2" fill="${NAVY}"/><text x="${W - 32}" y="${(cmpY + 3).toFixed(1)}" text-anchor="middle" font-size="7.6" font-weight="800" fill="#f8e7a1">CMP ${f0(a[N - 1])}</text>${ax}<text x="${px}" y="${H - 4}" font-size="7.5" fill="${NAVY}">— Price</text><text x="${px + 44}" y="${H - 4}" font-size="7.5" fill="#B8860B">— SMA 50</text><text x="${px + 94}" y="${H - 4}" font-size="7.5" fill="${RED}">- - SMA 200</text><text x="${W - 6}" y="${H - 4}" text-anchor="end" font-size="7" fill="#64748b">Markers: results (day's move) · dividends / splits · 52-week high &amp; low · 50/200-day crossovers</text></svg>`;
   }
   function chartFin(R) {
     const T = (R.long && R.long.fin && R.long.fin.tables) || [], rev = T.find((t) => t.key === 'annualTotalRevenue'), ni = T.find((t) => t.key === 'annualNetIncome');
@@ -402,7 +422,8 @@
   }
 
   /* ---------- the document ---------- */
-  function logoUrl() { try { return new URL('assets/jc-logo-3d.png', location.href).href; } catch (e) { return 'assets/jc-logo-3d.png'; } }
+  const asset = (f) => { try { return new URL('assets/' + f, location.href).href; } catch (e) { return 'assets/' + f; } };
+  function logoUrl() { return asset('jc-tree-logo-wm.png'); }
   function monogram(sym) {
     const t = E(String(sym).replace(/[^A-Z0-9&-]/gi, '').slice(0, 6).toUpperCase());
     return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#020617"/></linearGradient></defs><circle cx="60" cy="60" r="56" fill="url(#mg)" stroke="#D4AF37" stroke-width="3"/><circle cx="60" cy="60" r="48" fill="none" stroke="#D4AF37" stroke-width=".8" opacity=".7"/><text x="60" y="${t.length > 4 ? 66 : 70}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="${t.length > 5 ? 19 : t.length > 4 ? 22 : t.length > 3 ? 26 : 32}" fill="#f8e7a1" letter-spacing="1">${t}</text><text x="60" y="88" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="8" fill="#D4AF37" letter-spacing="2">${R_EX}</text></svg>`;
@@ -410,8 +431,8 @@
   let R_EX = 'NSE';
   const CSS = `@page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}html,body{background:#f1f5f9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:Inter,'Segoe UI','Liberation Sans',Arial,sans-serif;color:#1e293b;line-height:1.28;--fs:6.6pt}
-.page{width:210mm;height:296.5mm;padding:6mm 8mm 9mm;background:#f1f5f9;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:1.7mm;page-break-after:always;break-after:page;font-size:var(--fs)}.page:last-child{page-break-after:auto;break-after:auto}
-.wm{position:absolute;left:8mm;right:8mm;top:50%;transform:translateY(-50%);opacity:.045;pointer-events:none;z-index:50}.wm img{width:100%;display:block}
+.page{width:210mm;height:296.5mm;padding:5mm 8mm 17mm;background:#f1f5f9;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:1.7mm;page-break-after:always;break-after:page;font-size:var(--fs)}.page:last-child{page-break-after:auto;break-after:auto}
+.wm{position:absolute;left:30mm;right:30mm;top:50%;transform:translateY(-50%);opacity:.06;pointer-events:none;z-index:50}.wm img{width:100%;display:block}.page>*{flex-shrink:0}
 .hdr{background:rgba(15,23,42,.95);border:1.3px solid #D4AF37;border-radius:3mm;padding:2.4mm 4mm 0;text-align:center;color:#e2e8f0}
 .brand{font-family:'Brush Script MT','Brush Script Std','Kaushan Script','Segoe Script',cursive;font-style:italic;color:#D4AF37;font-size:26pt;line-height:1}
 .sub{font-size:6.2pt;letter-spacing:1.6px;text-transform:uppercase;color:#cbd5e1;margin-top:.7mm}.logo{width:14mm;height:14mm;margin:1.4mm auto 1.2mm}.logo svg{width:100%;height:100%;display:block}
@@ -427,7 +448,9 @@ small{display:block;color:#64748b;font-size:.88em;font-weight:400}.g{color:#1580
 .cb{display:inline-block;padding:.2mm 1.4mm;border-radius:1.2mm;font-weight:800;font-size:.9em;border:1px solid currentColor}
 .bl{list-style:none;padding:0}.bl li{position:relative;padding-left:3mm;margin-bottom:.9mm;text-align:left}.bl li:before{content:'';position:absolute;left:.4mm;top:.55em;width:1.5mm;height:1.5mm;border-radius:50%;background:#D4AF37}.vb li{color:#e2e8f0}.chips{display:flex;gap:1.3mm}.chip{flex:1;border-radius:2mm;padding:1.1mm 1.3mm;color:#fff;text-align:center}.chip b{display:block;font-size:.8em;letter-spacing:.6px;text-transform:uppercase;opacity:.9}.chip i{display:block;font-style:normal;font-weight:800;font-size:1.05em;line-height:1.15;margin-top:.3mm}.chip span{display:block;font-size:.8em;opacity:.9}.discbox{border:1.2px solid #D4AF37;background:#fffbeb;border-radius:2mm;padding:1.8mm 2.6mm;font-size:.9em;color:#334155;text-align:justify}.discbox b{color:#7a5b00;letter-spacing:.6px}.note{font-size:.86em;color:#64748b;margin-top:.8mm;text-align:justify}svg{display:block}
 .verdict{background:rgba(15,23,42,.96);border:1.4px solid #D4AF37;border-radius:2.4mm;color:#e2e8f0;padding:2mm 3mm}.verdict h2{color:#D4AF37;font-size:8pt;letter-spacing:.5px;text-transform:uppercase;border-bottom:1px solid rgba(212,175,55,.6);padding-bottom:.8mm;margin-bottom:1.2mm}.verdict .big{font-size:10pt;font-weight:800;color:#f8e7a1;margin-bottom:.8mm}.verdict .k{display:flex;gap:1.6mm;margin:1mm 0}.verdict .k div{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.4);border-radius:1.4mm;padding:.8mm 1.4mm;text-align:center;font-size:.95em}.verdict .k b{display:block;font-size:1.25em}.verdict .disc{font-size:.92em;color:#94a3b8;margin-top:1mm}
-.pf{position:absolute;bottom:3mm;left:8mm;right:8mm;font-size:5.4pt;color:#64748b;display:flex;justify-content:space-between;z-index:5}
+.pf{position:absolute;bottom:3mm;left:8mm;right:8mm;z-index:5}.pft{font-size:5.6pt;color:#475569;display:flex;justify-content:space-between;gap:3mm;margin-bottom:.8mm}.pft .pn{font-weight:700;color:#0f172a;white-space:nowrap}.pf img{display:block;width:100%;height:7mm;object-fit:contain;background:#000;border-radius:1.4mm}
+.lh{display:grid;grid-template-columns:36mm 1fr 36mm;align-items:center;background:#000;border:1.2px solid #D4AF37;border-radius:2.6mm;padding:1mm 3mm;color:#e2e8f0;min-height:23mm}.lhl{height:21mm;width:auto;display:block}.lhc{text-align:center}.lhb{font-family:'Brush Script MT','Brush Script Std','Kaushan Script','Segoe Script',cursive;font-weight:normal;font-style:normal;color:#D4AF37;font-size:34pt;line-height:1}.lhs{font-size:6.4pt;color:#e9d48a;letter-spacing:.4px;margin-top:.4mm}.lht{font-size:5.9pt;letter-spacing:1.3px;text-transform:uppercase;color:#cbd5e1;margin-top:.8mm}.lhr{text-align:right;font-size:6.2pt;line-height:1.5}.lhr b{display:block;color:#D4AF37;font-size:8pt;letter-spacing:.6px}.lhr span{display:block;color:#cbd5e1}.lhr .pn{color:#D4AF37;font-weight:700}
+.lhm{background:rgba(15,23,42,.95);border:1px solid #D4AF37;border-radius:2mm;padding:0 3mm;margin-top:-.6mm}.lhm .meta{border-top:0}
 body{font-family:'Plus Jakarta Sans',Inter,'Segoe UI','Liberation Sans',Arial,sans-serif}.panel>h2,.verdict h2,.verdict .big,.sp h2{font-family:Sora,'Plus Jakarta Sans',Inter,sans-serif}
 .page>.panel:nth-of-type(6n+1),.page .row .panel:nth-of-type(6n+1){border-top:2.2px solid #0d9488}.page>.panel:nth-of-type(6n+2){border-top:2.2px solid #2563eb}.page>.panel:nth-of-type(6n+3){border-top:2.2px solid #7c3aed}.page>.panel:nth-of-type(6n+4){border-top:2.2px solid #d97706}.page>.panel:nth-of-type(6n+5){border-top:2.2px solid #e11d48}.page>.panel:nth-of-type(6n){border-top:2.2px solid #059669}
 .row .col:nth-child(1) .panel{border-top:2.2px solid #2563eb}.row .col:nth-child(2) .panel{border-top:2.2px solid #c026d3}
@@ -470,9 +493,15 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
   const istNow = () => new Date(Date.now() + 19800000).toISOString();
   const stampTxt = () => { const t = istNow(); return t.slice(8, 10) + '-' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+t.slice(5, 7) - 1] + '-' + t.slice(0, 4) + ' ' + t.slice(11, 16) + ' IST'; };
   const fileStamp = (R) => { const t = istNow(); return R.sym + '_' + t.slice(2, 4) + t.slice(5, 7) + t.slice(8, 10) + '-' + t.slice(11, 13) + t.slice(14, 16); };
-  function pageHdr(n, R) { return `<div class="runhdr"><span class="rb">Joshi's Corner</span><span class="rt">${E(R.sym)} · ${R_EX} · ${stampTxt()}</span><span class="rp">Page ${n} of 7</span></div>`; }
+  /* fixed letterhead: original tree logo at the left corner, brand name centred in Brush Script MT */
+  function letterhead(R, first) {
+    const ml = moodOf(R);
+    return `<div class="lh"><img class="lhl" src="${asset('jc-tree-logo.png')}" alt="Joshi's Corner"><div class="lhc"><div class="lhb">Joshi's Corner</div><div class="lhs">Connecting People Thru Services…S.I.R</div><div class="lht">Private Client Research Report · Equity Research &amp; Quantitative Strategy${first ? `<span class="mood" style="background:${ml.c}">${ml.name}</span>` : ''}</div></div><div class="lhr"><b>${E(R.sym)} · ${R_EX}</b><span>${stampTxt()}</span><span class="pn">Page ${first ? 1 : ''}</span></div></div>`;
+  }
+  function pageHdr(n, R) { return letterhead(R, false); }
   let SYM_NOW = '';
-  const pfoot = (n) => `<div class="pf"><span>${E(SYM_NOW)} · ${stampTxt()} · Joshi's Corner · SSJ Finance · Not investment advice</span><span>Page ${n} of 7</span></div>`;
+  const FOOT_TXT = 'AI-generated report, shared on client request · For information only, not investment advice · Markets carry risk';
+  const pfoot = (n) => `<div class="pf"><div class="pft"><span>${E(SYM_NOW)} · ${stampTxt()} · ${FOOT_TXT}</span><span class="pn">Page ${n}</span></div><img src="${asset('jc-letterhead-foot.png')}" alt="Joshi's Corner, Kolkata"></div>`;
 
   /* ---------- seven-point review (business, red flags, promoter, earnings quality, peers, valuation, thesis) ----------
      Built only from the data this report already holds (annual statements, quarters, fundamentals, peers) plus
@@ -650,7 +679,7 @@ ${pfoot(6)}</section>`;
     ]);
     const intr = R.intraday && R.intraday.ok;
     const sigRows = (R.swing && R.swing.rows) || [], lTech = (R.long && R.long.tech) || [];
-    const p1 = `<section class="page">${wm}<div class="hdr"><div class="brand">Joshi's Corner</div><div class="sub">Private Client Research Report · Equity Research &amp; Quantitative Strategy<span class="mood" style="background:${ml.c}">${ml.name}</span></div><div class="logo">${monogram(R.sym)}</div><div class="meta"><div style="flex-basis:13%"><b>Script / Exchange</b><span>${E(R.sym)} · ${R_EX}</span></div><div style="flex-basis:21%"><b>Company</b><span>${E(R.name)}</span></div><div style="flex-basis:14%"><b>Sector</b><span>${E(R.sector || '—')}</span></div><div><b>CMP</b><span>${rs(R.cmp)}</span></div><div><b>Market cap</b><span>${num(R.mcap) ? cr(R.mcap) : '—'}</span></div><div><b>Generated (IST)</b><span>${now}</span></div><div><b>Data basis</b><span>${R.live ? 'Market live · delayed' : 'Last close'}</span></div></div></div>
+    const p1 = `<section class="page">${wm}${letterhead(R, true)}<div class="lhm"><div class="meta"><div style="flex-basis:13%"><b>Script / Exchange</b><span>${E(R.sym)} · ${R_EX}</span></div><div style="flex-basis:21%"><b>Company</b><span>${E(R.name)}</span></div><div style="flex-basis:14%"><b>Sector</b><span>${E(R.sector || '—')}</span></div><div><b>CMP</b><span>${rs(R.cmp)}</span></div><div><b>Market cap</b><span>${num(R.mcap) ? cr(R.mcap) : '—'}</span></div><div><b>Generated (IST)</b><span>${now}</span></div><div><b>Data basis</b><span>${R.live ? 'Market live · delayed' : 'Last close'}</span></div></div></div>
 <div class="row"><div class="col stack" style="flex:1.55">${panel('1 · Executive Snapshot <span>&amp; Investment Thesis</span>', snap + `<div style="height:1.2mm"></div>${thesis(R)}`)}</div><div class="col stack" style="flex:1">${panel('Key levels', chartLevels(R) || note('Levels unavailable.'))}</div></div>
 ${panel('2 · Master Multi-Horizon Strategic Execution Matrix <span>· Intraday to Long term</span>', matrixTable(R) + note('Rule-based calls; “INCOMPLETE DATA” where inputs are missing. Swing row = ticket in section 4; Medium / Long = scenarios in section 5.'))}
 ${panel('At a glance', dash(R))}
@@ -659,7 +688,8 @@ ${pfoot(1)}</section>`;
     const p2 = `<section class="page">${wm}${pageHdr(2, R)}
 ${panel('3 · Intraday Desk <span>· Today’s trading plan (pivot setups)</span>', intradaySetups(R) + (intr ? '' : note('Intraday feed unavailable right now — pivot levels come from daily candles.')))}
 <div class="row"><div class="col" style="flex:1">${panel('Pivot points', pivotTable(R) || note('n/a'))}</div><div class="col" style="flex:1">${panel('Fibonacci (60-day swing)', fibTable(R) || note('n/a'))}</div></div>
-<div class="row"><div class="col" style="flex:1.25">${panel('Trend', chartPrice(R) || note('Not enough history.'))}</div><div class="col stack" style="flex:1">${panel('Moving averages', maTable(R) || note('n/a'))}${panel('Returns vs Nifty 50', returnsTable(R))}</div></div>
+${panel('Price trend <span>· 1 year, with results, dividends, 52-week extremes and average crossovers marked</span>', chartPrice(R) || note('Not enough history.'))}
+<div class="row"><div class="col" style="flex:1">${panel('Moving averages', maTable(R) || note('n/a'))}</div><div class="col" style="flex:1">${panel('Returns vs Nifty 50', returnsTable(R))}</div></div>
 ${panel('Quant scorecard <span>· multi-factor, equal weight</span>', scorecard(R))}
 ${panel('Intraday read <span>· from the matrix</span>', (() => { const m = (R.matrix || []).find((x) => x.horizon === 'Intraday'); return m ? `<p><b>${E(m.call)}</b>${m.conf && m.conf !== '—' ? ' (confidence ' + E(m.conf) + ')' : ''} — ${E(strip(m.basis))}</p>` : note('n/a'); })())}
 ${pfoot(2)}</section>`;
@@ -687,15 +717,28 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${SV.html}${p5}</body></html>`;
   }
 
-  /* shrink or grow type so each page is full and nothing is clipped */
+  /* flow every block onto A4 pages under the fixed letterhead: no half-empty pages, page count follows the content */
   function fit(doc) {
-    doc.querySelectorAll('.page').forEach((pg) => {
-      const lo = 5.6, hi = 10.2; let a = lo, b = hi;
-      const ok = (fs) => { pg.style.setProperty('--fs', fs + 'pt'); const items = pg.querySelectorAll(':scope > *:not(.wm):not(.pf)'); let bottom = 0; items.forEach((c) => { bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }); const pf = pg.querySelector('.pf').getBoundingClientRect().top; return pg.scrollHeight <= pg.clientHeight + 1 && bottom <= pf - 5; };
-      if (ok(hi)) return;
-      for (let i = 0; i < 9; i++) { const mid = (a + b) / 2; if (ok(mid)) a = mid; else b = mid; }
-      ok(a);
-    });
+    const pages = Array.from(doc.querySelectorAll('body > .page')); if (!pages.length) return;
+    const skip = (c) => c.classList.contains('wm') || c.classList.contains('lh') || c.classList.contains('lhm') || c.classList.contains('pf');
+    const blocks = []; pages.forEach((pg) => Array.from(pg.children).forEach((c) => { if (!skip(c)) blocks.push(c); }));
+    const t = pages[0], tn = pages[1] || pages[0], wmT = t.querySelector('.wm'), lh1 = t.querySelector('.lh'), lhm = t.querySelector('.lhm'), lhN = tn.querySelector('.lh'), pfT = t.querySelector('.pf');
+    const mk = (first, fs) => { const pg = doc.createElement('section'); pg.className = 'page'; pg.style.setProperty('--fs', fs + 'pt'); [wmT, first ? lh1 : lhN, first ? lhm : null, pfT].forEach((n) => { if (n) pg.appendChild(n.cloneNode(true)); }); doc.body.appendChild(pg); return pg; };
+    const over = (pg) => { const pf = pg.querySelector('.pf'), lim = (pf ? pf.getBoundingClientRect().top : pg.getBoundingClientRect().bottom) - 3; let bottom = 0; Array.from(pg.children).forEach((c) => { if (!c.classList.contains('wm') && !c.classList.contains('pf')) bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }); return bottom > lim || pg.scrollHeight > pg.clientHeight + 1; };
+    const run = (fs) => {
+      doc.querySelectorAll('body > .page').forEach((p) => p.remove());
+      let pg = mk(true, fs), cnt = 0; const out = [pg];
+      blocks.forEach((b) => {
+        pg.appendChild(b);
+        if (over(pg) && cnt > 0) { pg = mk(false, fs); out.push(pg); pg.appendChild(b); cnt = 0; }
+        if (over(pg) && cnt === 0) { let lo = 5.4, hi = fs; for (let i = 0; i < 8; i++) { const mid = (lo + hi) / 2; pg.style.setProperty('--fs', mid + 'pt'); if (over(pg)) hi = mid; else lo = mid; } pg.style.setProperty('--fs', lo + 'pt'); }
+        cnt++;
+      });
+      return out.length;
+    };
+    const tries = [7.6, 7.2, 6.8, 6.4].map((fs) => ({ fs, n: run(fs) })), best = Math.min.apply(null, tries.map((x) => x.n)), pick = tries.find((x) => x.n === best);
+    const N = run(pick.fs);
+    doc.querySelectorAll('body > .page').forEach((pg, i) => pg.querySelectorAll('.pn').forEach((x) => { x.textContent = 'Page ' + (i + 1) + ' of ' + N; }));
   }
 
   /* ---------- NotebookLM source pack ---------- */
