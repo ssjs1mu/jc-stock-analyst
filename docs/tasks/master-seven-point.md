@@ -20,3 +20,5 @@ Next
 - Price chart: full width, events marked (needs `R.closeDates`, added in engine.js).
 - Disclaimer: AI-generated, shared on client request.
 - Next: live check on APOLLO.
+
+- 29 Dec 09:35: Joshi: keep the colourful 7-point presentation; only letterhead and page fit were asked. Reverted the block-flow pagination to per-page fit (type scales to fill each A4 page); seven-point review back on its own pages 5-6.

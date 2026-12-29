@@ -717,28 +717,15 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${SV.html}${p5}</body></html>`;
   }
 
-  /* flow every block onto A4 pages under the fixed letterhead: no half-empty pages, page count follows the content */
+  /* each section page keeps its approved layout; type scales so the page is filled to A4 and nothing is clipped */
   function fit(doc) {
-    const pages = Array.from(doc.querySelectorAll('body > .page')); if (!pages.length) return;
-    const skip = (c) => c.classList.contains('wm') || c.classList.contains('lh') || c.classList.contains('lhm') || c.classList.contains('pf');
-    const blocks = []; pages.forEach((pg) => Array.from(pg.children).forEach((c) => { if (!skip(c)) blocks.push(c); }));
-    const t = pages[0], tn = pages[1] || pages[0], wmT = t.querySelector('.wm'), lh1 = t.querySelector('.lh'), lhm = t.querySelector('.lhm'), lhN = tn.querySelector('.lh'), pfT = t.querySelector('.pf');
-    const mk = (first, fs) => { const pg = doc.createElement('section'); pg.className = 'page'; pg.style.setProperty('--fs', fs + 'pt'); [wmT, first ? lh1 : lhN, first ? lhm : null, pfT].forEach((n) => { if (n) pg.appendChild(n.cloneNode(true)); }); doc.body.appendChild(pg); return pg; };
-    const over = (pg) => { const pf = pg.querySelector('.pf'), lim = (pf ? pf.getBoundingClientRect().top : pg.getBoundingClientRect().bottom) - 3; let bottom = 0; Array.from(pg.children).forEach((c) => { if (!c.classList.contains('wm') && !c.classList.contains('pf')) bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }); return bottom > lim || pg.scrollHeight > pg.clientHeight + 1; };
-    const run = (fs) => {
-      doc.querySelectorAll('body > .page').forEach((p) => p.remove());
-      let pg = mk(true, fs), cnt = 0; const out = [pg];
-      blocks.forEach((b) => {
-        pg.appendChild(b);
-        if (over(pg) && cnt > 0) { pg = mk(false, fs); out.push(pg); pg.appendChild(b); cnt = 0; }
-        if (over(pg) && cnt === 0) { let lo = 5.4, hi = fs; for (let i = 0; i < 8; i++) { const mid = (lo + hi) / 2; pg.style.setProperty('--fs', mid + 'pt'); if (over(pg)) hi = mid; else lo = mid; } pg.style.setProperty('--fs', lo + 'pt'); }
-        cnt++;
-      });
-      return out.length;
-    };
-    const tries = [7.6, 7.2, 6.8, 6.4].map((fs) => ({ fs, n: run(fs) })), best = Math.min.apply(null, tries.map((x) => x.n)), pick = tries.find((x) => x.n === best);
-    const N = run(pick.fs);
-    doc.querySelectorAll('body > .page').forEach((pg, i) => pg.querySelectorAll('.pn').forEach((x) => { x.textContent = 'Page ' + (i + 1) + ' of ' + N; }));
+    const pages = Array.from(doc.querySelectorAll('body > .page'));
+    pages.forEach((pg) => {
+      const lo = 5.6, hi = 10.2; let a = lo, b = hi;
+      const ok = (fs) => { pg.style.setProperty('--fs', fs + 'pt'); let bottom = 0; Array.from(pg.children).forEach((c) => { if (!c.classList.contains('wm') && !c.classList.contains('pf')) bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }); const pf = pg.querySelector('.pf'), lim = (pf ? pf.getBoundingClientRect().top : pg.getBoundingClientRect().bottom) - 4; return pg.scrollHeight <= pg.clientHeight + 1 && bottom <= lim; };
+      if (!ok(hi)) { for (let i = 0; i < 9; i++) { const mid = (a + b) / 2; if (ok(mid)) a = mid; else b = mid; } ok(a); }
+    });
+    pages.forEach((pg, i) => pg.querySelectorAll('.pn').forEach((x) => { x.textContent = 'Page ' + (i + 1) + ' of ' + pages.length; }));
   }
 
   /* ---------- NotebookLM source pack ---------- */

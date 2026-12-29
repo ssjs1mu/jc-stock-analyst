@@ -9,6 +9,6 @@
 
 ## Added 29 Dec 2026 (owner instructions)
 7. **Fixed letterhead on every report page.** The original tree logo (`assets/jc-tree-logo.png`, cut from the morning-report letterhead, not the 3D/animated logo) sits at the left corner; "Joshi's Corner" in Brush Script MT, gold, centred; stock symbol, IST date-time and page number at the right. The address bar (`assets/jc-letterhead-foot.png`) closes every page.
-8. **A4, space used smartly.** Blocks flow onto A4 pages and the page count follows the content; never leave half-empty pages.
+8. **A4, space used smartly.** Each section page keeps its approved layout (the seven-point review stays on its own colourful pages); type scales so every page is filled to A4 with nothing clipped. Never restyle an approved section when only the letterhead or page fit is asked for.
 9. **Charts carry events.** Price charts mark results days (with the day's move), dividends / splits, 52-week high and low, and 50/200-day crossovers.
 10. **Disclaimer always says the report is AI-generated and shared on client request**, plus "for information only, not investment advice, markets carry risk".
