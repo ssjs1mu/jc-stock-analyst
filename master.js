@@ -496,12 +496,12 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
   /* fixed letterhead: original tree logo at the left corner, brand name centred in Brush Script MT */
   function letterhead(R, first) {
     const ml = moodOf(R);
-    return `<div class="lh"><img class="lhl" src="${asset('jc-tree-logo.png')}" alt="Joshi's Corner"><div class="lhc"><div class="lhb">Joshi's Corner</div><div class="lhs">Connecting People Thru Services…S.I.R</div><div class="lht">Private Client Research Report · Equity Research &amp; Quantitative Strategy${first ? `<span class="mood" style="background:${ml.c}">${ml.name}</span>` : ''}</div></div><div class="lhr"><b>${E(R.sym)} · ${R_EX}</b><span>${stampTxt()}</span><span class="pn">Page ${first ? 1 : ''}</span></div></div>`;
+    return `<div class="lh"><img class="lhl" src="${asset('jc-tree-logo.png?v=2')}" alt="Joshi's Corner"><div class="lhc"><div class="lhb">Joshi's Corner</div><div class="lhs">Connecting People Thru Services…S.I.R</div><div class="lht">Private Client Research Report · Equity Research &amp; Quantitative Strategy${first ? `<span class="mood" style="background:${ml.c}">${ml.name}</span>` : ''}</div></div><div class="lhr"><b>${E(R.sym)} · ${R_EX}</b><span>${stampTxt()}</span><span class="pn">Page ${first ? 1 : ''}</span></div></div>`;
   }
   function pageHdr(n, R) { return letterhead(R, false); }
   let SYM_NOW = '';
   const FOOT_TXT = 'AI-generated report, shared on client request · For information only, not investment advice · Markets carry risk';
-  const pfoot = (n) => `<div class="pf"><div class="pft"><span>${E(SYM_NOW)} · ${stampTxt()} · ${FOOT_TXT}</span><span class="pn">Page ${n}</span></div><div class="pfb"><img src="${asset('jc-letterhead-foot.png?v=2')}" alt="Joshi's Corner, Kolkata"></div></div>`;
+  const pfoot = (n) => `<div class="pf"><div class="pft"><span>${E(SYM_NOW)} · ${stampTxt()} · ${FOOT_TXT}</span><span class="pn">Page ${n}</span></div><div class="pfb"><img src="${asset('jc-letterhead-foot.png?v=3')}" alt="Joshi's Corner, Kolkata"></div></div>`;
 
   /* ---------- seven-point review (business, red flags, promoter, earnings quality, peers, valuation, thesis) ----------
      Built only from the data this report already holds (annual statements, quarters, fundamentals, peers) plus
