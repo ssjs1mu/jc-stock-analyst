@@ -501,7 +501,7 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
   function pageHdr(n, R) { return letterhead(R, false); }
   let SYM_NOW = '';
   const FOOT_TXT = 'AI-generated report, shared on client request · For information only, not investment advice · Markets carry risk';
-  const pfoot = (n) => `<div class="pf"><div class="pft"><span>${E(SYM_NOW)} · ${stampTxt()} · ${FOOT_TXT}</span><span class="pn">Page ${n}</span></div><div class="pfb"><img src="${asset('jc-letterhead-foot.png')}" alt="Joshi's Corner, Kolkata"></div></div>`;
+  const pfoot = (n) => `<div class="pf"><div class="pft"><span>${E(SYM_NOW)} · ${stampTxt()} · ${FOOT_TXT}</span><span class="pn">Page ${n}</span></div><div class="pfb"><img src="${asset('jc-letterhead-foot.png?v=2')}" alt="Joshi's Corner, Kolkata"></div></div>`;
 
   /* ---------- seven-point review (business, red flags, promoter, earnings quality, peers, valuation, thesis) ----------
      Built only from the data this report already holds (annual statements, quarters, fundamentals, peers) plus
