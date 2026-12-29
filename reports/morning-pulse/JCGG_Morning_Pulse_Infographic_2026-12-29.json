@@ -1,0 +1,983 @@
+{
+ "book": {
+  "flows": {
+   "date": "24 Dec",
+   "fii": -1855.15,
+   "dii": 2211.2
+  },
+  "pcr": {
+   "pcr": 0.9346652994371781,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "29 Dec 2026",
+  "date_iso": "2026-12-29",
+  "mood": {
+   "key": "neutral",
+   "label": "Flat to marginally mixed start",
+   "sub": "Indicative Nifty opening zone 25,355 - 25,431"
+  },
+  "label": "Flat to marginally mixed start",
+  "zone": "25,355 - 25,431",
+  "headline": "Flat to marginally mixed start - Nifty zone 25,355 - 25,431",
+  "open_text": "Wall Street steady, Asia positive, crude easing. Carry-over: Nifty closed within 0.3% of its resistance pivot (25,466), so that level decides the early direction. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty closed within 0.3% of its resistance pivot (25,466), so that level decides the early direction.",
+  "spark": [
+   25670.0,
+   25648.5,
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625
+  ],
+  "proj": 25393.2,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,390.65",
+    "pct": "+0.44%",
+    "pts": "+110.25"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "82,519.08",
+    "pct": "+0.41%",
+    "pts": "+339.88"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "63,391.75",
+    "pct": "+0.66%",
+    "pts": "+414.65"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "23,737.30",
+    "pct": "+0.31%",
+    "pts": "+73.25"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,088 - 25,239",
+    "r": "25,466 - 25,542",
+    "note": "A sustained move above 25,466 opens up 25,542; a slide below 25,239 would expose 25,088.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,112 - 62,752",
+    "r": "63,718 - 64,044",
+    "note": "A sustained move above 63,718 opens up 64,044; a slide below 62,752 would expose 62,112.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "50,481.92",
+    "pct": "-0.11%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,418.97",
+    "pct": "-0.16%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "25,090.63",
+    "pct": "-0.38%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,938.00",
+    "pct": "+0.28%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "26,454.58",
+    "pct": "+0.57%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "60,526.01",
+    "pct": "+0.97%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,602.54",
+    "pct": "+0.98%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,548.81",
+    "pct": "-0.14%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,206.45",
+    "pct": "+1.31%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "88.77",
+    "pct": "-1.53%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.72",
+    "pct": "+1.04%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,617.70",
+    "pct": "+0.41%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "92.839",
+    "pct": "-0.01%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.38",
+    "pct": "-0.02%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.04",
+    "pct": "+0.16%"
+   }
+  ],
+  "vix": {
+   "level": "12.95",
+   "pct": "+2.29%",
+   "gauge": 0.8525000095367432,
+   "text": "India VIX 12.95 (+2.29%); USD/INR 92.84 (-0.01%); US 10-yr yield 5.04 (+0.16%). India VIX rose 2.3% - hedging demand up."
+  },
+  "events": [
+   "Nifty MONTHLY expiry today (Tue 29 Dec 2026).",
+   "No major quarterly results flagged for today."
+  ],
+  "watch": [
+   [
+    "WIPRO",
+    "In the news",
+    "Wipro Share Price Today, Wipro Stock Price Live NSE/BSE Updates"
+   ],
+   [
+    "ADANIPORTS",
+    "In the news",
+    "Top gainers and losers, Dec 28: Dr Reddy's, Max Health, Adani Ports surge up to 2%, Tata C"
+   ],
+   [
+    "ASHOKLEY",
+    "Setup: SELL (A+)",
+    "Entry 140.1, stop 141.6, target 137.2"
+   ],
+   [
+    "ATUL",
+    "Setup: SELL (A+)",
+    "Entry 4,825.7, stop 4,869.4, target 4,733.7"
+   ],
+   [
+    "BATAINDIA",
+    "Setup: SELL (A+)",
+    "Entry 581.5, stop 586.0, target 570.4"
+   ],
+   [
+    "SHREECEM",
+    "Setup: SELL (A+)",
+    "Entry 21,863.3, stop 22,090.8, target 21,330.0"
+   ],
+   [
+    "ITC",
+    "Volume surge (last session)",
+    "2.3x average volume, +0.24%"
+   ],
+   [
+    "INDUSINDBK",
+    "Volume surge (last session)",
+    "1.6x average volume, +2.20%"
+   ]
+  ],
+  "headlines": [
+   "Stock Market Live: Sensex, Nifty, GIFT Nifty updates today",
+   "Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29",
+   "Stocks under pressure from strikes on Cuba, US chip export ban",
+   "Stock Market Today: Gift Nifty, IIP Data To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 29",
+   "Asian Stocks Edge Higher as Traders Bet Cuba Strike Won't Escalate",
+   "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide",
+   "Kospi, Nikkei rise: Asian markets snap two-day losing streak as tech stocks rally",
+   "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [
+    {
+     "sym": "ASHOKLEY",
+     "side": "SELL",
+     "entry": "140.11",
+     "sl": "141.62",
+     "t1": "137.24",
+     "t2": "134.97",
+     "rr": "1.9",
+     "risk": "1.51",
+     "riskpct": "1.08%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 33: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "ATUL",
+     "side": "SELL",
+     "entry": "4,825.72",
+     "sl": "4,869.40",
+     "t1": "4,733.67",
+     "t2": "4,668.15",
+     "rr": "2.1",
+     "risk": "43.68",
+     "riskpct": "0.91%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 31: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "BATAINDIA",
+     "side": "SELL",
+     "entry": "581.46",
+     "sl": "585.98",
+     "t1": "570.43",
+     "t2": "563.65",
+     "rr": "2.4",
+     "risk": "4.52",
+     "riskpct": "0.78%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 32: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "SHREECEM",
+     "side": "SELL",
+     "entry": "21,863.26",
+     "sl": "22,090.80",
+     "t1": "21,330.00",
+     "t2": "20,995.19",
+     "rr": "2.3",
+     "risk": "227.54",
+     "riskpct": "1.04%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 30: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "NIACL",
+     "side": "SELL",
+     "entry": "135.87",
+     "sl": "137.60",
+     "t1": "132.62",
+     "t2": "130.02",
+     "rr": "1.9",
+     "risk": "1.73",
+     "riskpct": "1.27%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 28: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "AETHER",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 35/100)"
+    },
+    {
+     "sym": "LAURUSLABS",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 35/100)"
+    },
+    {
+     "sym": "INDUSINDBK",
+     "conv": 49,
+     "S": 9,
+     "why": "against today's market mood (BEARISH 35/100)"
+    },
+    {
+     "sym": "ACUTAAS",
+     "conv": 49,
+     "S": 9,
+     "why": "against today's market mood (BEARISH 35/100)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,392.5",
+   "pct": "+0.16%",
+   "premium": "+2 pts",
+   "vs": "+0.01%",
+   "asof": "29 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "+2.20%"
+   ],
+   [
+    "TECHM",
+    "904.20",
+    "+1.52%"
+   ],
+   [
+    "KOTAKBANK",
+    "516.75",
+    "+1.32%"
+   ],
+   [
+    "HCLTECH",
+    "1,410.00",
+    "+1.15%"
+   ],
+   [
+    "HINDUNILVR",
+    "2,149.00",
+    "+1.13%"
+   ]
+  ],
+  "losers": [
+   [
+    "ASIANPAINT",
+    "2,470.00",
+    "-1.79%"
+   ],
+   [
+    "CIPLA",
+    "1,536.60",
+    "-1.78%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,797.30",
+    "-1.46%"
+   ],
+   [
+    "TITAN",
+    "4,776.00",
+    "-1.42%"
+   ],
+   [
+    "TATACONSUM",
+    "1,124.80",
+    "-1.33%"
+   ]
+  ],
+  "shock": [
+   [
+    "ITC",
+    "297.20",
+    "2.3x avg vol",
+    "+0.24%"
+   ],
+   [
+    "INDUSINDBK",
+    "1,015.20",
+    "1.6x avg vol",
+    "+2.20%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "25,088",
+     "25,239",
+     "25,315",
+     "25,466",
+     "25,542"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,112",
+     "62,752",
+     "63,078",
+     "63,718",
+     "64,044"
+    ]
+   }
+  ],
+  "est": 0.01,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "IOC",
+     "name": "Indian Oil Corporation Limited",
+     "headline": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
+     "brief": "Indian Oil Corporation set December 30, 2026, as the record date for its interim dividend of \u20b93 per share. Investors must buy shares by December 29 to qualify.",
+     "source": "Mint",
+     "time": "28 Dec 20:17",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 116.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 1.6,
+      "ctx": 2.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.16,
+      "n": 3498,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 3198,
+      "t_avg": -0.07,
+      "edge": -0.8,
+      "rsi": 57,
+      "rsi_up": true,
+      "vm": 0.8858160765419091,
+      "dp": 58.43163335725012,
+      "pct": 0.19769582111936196,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 1.01,
+      "flow": "IN",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status",
+     "brief": "Vedanta Aluminium Metal share buyback record date is on Deceber 29. Vedanta Aluminium Metal has fixed the share buyback price at \u20b9425 apiece.",
+     "source": "Mint",
+     "time": "28 Dec 20:21",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 114.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.6,
+      "ctx": 1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 8369,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 3198,
+      "t_avg": -0.07,
+      "edge": -0.8,
+      "rsi": 34,
+      "rsi_up": true,
+      "vm": 0.6155985031998862,
+      "dp": 39.93500324587932,
+      "pct": 0.18018018018018275,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.48,
+      "flow": "IN",
+      "sec": "Commodities",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "YESBANK",
+     "name": "Yes Bank Limited",
+     "headline": "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
+     "brief": "Sumitomo Mitsui Financial Group is reportedly considering raising its stake in Yes Bank from about 25% to 60\u201362%, potentially making the Indian lender its subsidiary.",
+     "source": "Mint",
+     "time": "28 Dec 17:00",
+     "tag": "DEAL",
+     "tone": "dn",
+     "score": 112.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.1,
+      "ctx": 0.5,
+      "p_up": 42,
+      "p_dn": 58,
+      "avg": -0.62,
+      "n": 267,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 3198,
+      "t_avg": -0.07,
+      "edge": -0.8,
+      "rsi": 79,
+      "rsi_up": true,
+      "vm": 7.442668279579436,
+      "dp": 20.7546948117139,
+      "pct": 7.668867445403747,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.71,
+      "flow": "IN",
+      "sec": "Bank",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "IRCTC",
+     "name": "Indian Railway Catering And Tourism Corporation Limited",
+     "headline": "IRCTC dividend 2026: Railway PSU declares highest-ever payout of \u20b96 since stock split; record date, payment date fixed",
+     "brief": "IRCTC dividend 2026 announcement: IRCTC has announced highest-ever dividend of \u20b96 per share since stock split. IRCTC has fixed January 1, 2027 as the record date for dividend payment.",
+     "source": "Mint",
+     "time": "28 Dec 18:36",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 105.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.1,
+      "ctx": 1.5,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.12,
+      "n": 8369,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 3198,
+      "t_avg": -0.07,
+      "edge": -0.8,
+      "rsi": 31,
+      "rsi_up": false,
+      "vm": 0.9547372881306538,
+      "dp": 42.91406199127434,
+      "pct": -0.41142588456565177,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "NAUKRI",
+     "name": "Info Edge (India) Limited",
+     "headline": "Info Edge (India): Updates",
+     "brief": "Info Edge (India) Limited has informed the Exchange regarding 'Intimation of Cyber Security Incident'.",
+     "source": "NSE filing",
+     "time": "29 Dec 00:11",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 43.4,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/NAUKRI2_29122026001107_IEILReg30_Cyber_Attack.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.4,
+      "ctx": -1.0,
+      "p_up": 59,
+      "p_dn": 41,
+      "avg": 1.14,
+      "n": 2304,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 13685,
+      "t_avg": -0.01,
+      "edge": 1.3,
+      "rsi": 36,
+      "rsi_up": false,
+      "vm": 1.452296196450691,
+      "dp": 49.73704010494349,
+      "pct": -3.2401952533243557,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.57,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "BANDHANBNK",
+     "name": "Bandhan Bank Limited",
+     "headline": "Bandhan Bank Reports Cyber Incident, Takes Number Of Affected Indian Lenders To Nine; Jeevansathi, Zwayam Flag Data Breach",
+     "brief": "Bandhan Bank says banking services remain unaffected, while Info Edge reports unauthorised access to systems at Jeevansathi and Zwayam",
+     "source": "NDTV Profit",
+     "time": "29 Dec 06:52",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 35.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/business/bandhan-bank-reports-cyber-incident-takes-number-of-affected-indian-lenders-to-nine-info-edges-jeevansathi-zwayam-report-data-breach-12524064#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -1.0,
+      "p_up": 47,
+      "p_dn": 52,
+      "avg": 0.08,
+      "n": 6042,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 11083,
+      "t_avg": -0.08,
+      "edge": -0.6,
+      "rsi": 37,
+      "rsi_up": false,
+      "vm": 1.0651720086407697,
+      "dp": 48.13458717879476,
+      "pct": -1.5117801047120434,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.56,
+      "flow": "IN",
+      "sec": "Private Bank",
+      "asof": "2026-12-28"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 29: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+     "brief": "Check Tuesday's 24K, 22K and 18K gold prices in Bengaluru, Chennai, Visakhapatnam and other cities of Karnataka, Tamil Nadu, Andhra Pradesh and Kerala, with the change from Monday.",
+     "source": "NDTV Profit",
+     "time": "29 Dec 07:30",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.5,
+     "also": [],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-29-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala-12524057#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.2,
+      "ctx": 0.5,
+      "p_up": 47,
+      "p_dn": 52,
+      "avg": 0.08,
+      "n": 6042,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 11083,
+      "t_avg": -0.08,
+      "edge": -0.6,
+      "rsi": 32,
+      "rsi_up": false,
+      "vm": 0.521664453368636,
+      "dp": 41.146034075849656,
+      "pct": -1.9492841124719797,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-28"
+     }
+    }
+   ],
+   "since_txt": "Mon 28 Dec, 15:30",
+   "matched": 7,
+   "model": {
+    "test_from": "2026-07-01",
+    "test_base_up": 45,
+    "test_n": 60326,
+    "asof": "2026-12-28",
+    "from": "2025-12-26",
+    "sessions": 247,
+    "cases": 97273,
+    "base_up": 49,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 26.035502958579883
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (29 Dec 2026)",
+ "headline": "Flat to marginally mixed start - Nifty zone 25,355 - 25,431",
+ "bias_text": "GIFT Nifty 25,392.5 (+2 pts, +0.01% vs Nifty's last close). US: S&P 500 -0.16%, Nasdaq -0.38%, Dow -0.11%. Carry-over: Nifty closed within 0.3% of its resistance pivot (25,466), so that level decides the early direction. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street steady, Asia positive, crude easing. Carry-over: Nifty closed within 0.3% of its resistance pivot (25,466), so that level decides the early direction. Opening call anchored on GIFT Nifty.",
+ "proj": 25393.2,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "neutral",
+  "label": "Flat to marginally mixed start",
+  "sub": "Indicative Nifty opening zone 25,355 - 25,431"
+ },
+ "mood_score": 0.01,
+ "mood_pic": "bull_over_bear",
+ "spark": [
+  25670.0,
+  25648.5,
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25,
+  25728.55078125,
+  25562.55078125,
+  25465.19921875,
+  25526.0,
+  25280.400390625,
+  25390.650390625
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.8525000095367432,
+  "headline": "India VIX 12.95 (+2.29%)",
+  "text": "India VIX 12.95 (+2.29%); USD/INR 92.84 (-0.01%); US 10-yr yield 5.04 (+0.16%). India VIX rose 2.3% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,390.65",
+   "pct": "+0.44%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "88.77",
+   "pct": "-1.53%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,617.70",
+   "pct": "+0.41%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "12.95",
+   "pct": "+2.29%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "92.839",
+   "pct": "-0.01%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.04",
+   "pct": "+0.16%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "50,481.92",
+   "pct": "-0.11%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,418.97",
+   "pct": "-0.16%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "25,090.63",
+   "pct": "-0.38%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,938.00",
+   "pct": "+0.28%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "26,454.58",
+   "pct": "+0.57%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "60,526.01",
+   "pct": "+0.97%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,602.54",
+   "pct": "+0.98%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,548.81",
+   "pct": "-0.14%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,206.45",
+   "pct": "+1.31%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 60,526.01 (+0.97%), Hang Seng 22,602.54 (+0.98%), Shanghai 3,548.81 (-0.14%), Kospi 5,206.45 (+1.31%). Wall Street: Dow 50,481.92 (-0.11%), S&P 500 7,418.97 (-0.16%), Nasdaq 25,090.63 (-0.38%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "25,088 - 25,239",
+   "r": "25,466 - 25,542",
+   "note": "A sustained move above 25,466 opens up 25,542; a slide below 25,239 would expose 25,088.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,112 - 62,752",
+   "r": "63,718 - 64,044",
+   "note": "A sustained move above 63,718 opens up 64,044; a slide below 62,752 would expose 62,112.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Nifty MONTHLY expiry today (Tue 29 Dec 2026). No major quarterly results flagged for today."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "WIPRO (In the news); ADANIPORTS (In the news); ASHOKLEY (Setup: SELL (A+)); ATUL (Setup: SELL (A+)); BATAINDIA (Setup: SELL (A+)); SHREECEM (Setup: SELL (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Stock Market Live: Sensex, Nifty, GIFT Nifty updates today | Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focu"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "INDUSINDBK",
+    "pct": "+2.20%"
+   },
+   {
+    "sym": "TECHM",
+    "pct": "+1.52%"
+   },
+   {
+    "sym": "KOTAKBANK",
+    "pct": "+1.32%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "ASIANPAINT",
+    "pct": "-1.79%"
+   },
+   {
+    "sym": "CIPLA",
+    "pct": "-1.78%"
+   },
+   {
+    "sym": "ADANIPORTS",
+    "pct": "-1.46%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
