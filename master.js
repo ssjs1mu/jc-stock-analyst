@@ -648,17 +648,19 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
     return out;
   }
   function sevenScore(P) { const a = P.reduce((x, p) => x + p.s, 0) / P.length; return { avg: a, call: a >= 6.5 ? 'ACCUMULATE' : a >= 5 ? 'HOLD' : 'AVOID FRESH BUYING' }; }
-  function sevenPages(R, wm) {
+  function sevenPages(R, wm, solo) {
     const P = seven(R), ov = sevenScore(P);
     const card = (p) => `<div class="sc" style="--c:${SPC[p.n - 1]}">${gaugeSvg(p.s, SPC[p.n - 1])}<div><b>${p.n} · ${E(p.t)}</b><em>${E(p.sub)}</em></div></div>`;
     const sec7 = (p) => `<section class="panel sp" style="--c:${SPC[p.n - 1]}"><h2><span class="no">${p.n}</span>${E(p.t)}<small>${p.s}/10 · ${E(p.sub)}</small></h2>${p.body}</section>`;
-    const pa = `<section class="page">${wm}${pageHdr(5, R)}
+    const now = new Date(Date.now() + 19800000).toISOString().slice(0, 16).replace('T', ' ');
+    const head = solo ? `${letterhead(R, true)}<div class="lhm"><div class="meta"><div style="flex-basis:13%"><b>Script / Exchange</b><span>${E(R.sym)} · ${R_EX}</span></div><div style="flex-basis:21%"><b>Company</b><span>${E(R.name)}</span></div><div style="flex-basis:14%"><b>Sector</b><span>${E(R.sector || '—')}</span></div><div><b>CMP</b><span>${rs(R.cmp)}</span></div><div><b>Market cap</b><span>${num(R.mcap) ? cr(R.mcap) : '—'}</span></div><div><b>Generated (IST)</b><span>${now}</span></div></div></div>` : pageHdr(5, R);
+    const pa = `<section class="page">${wm}${head}
 <section class="panel sp" style="--c:#D4AF37"><h2><span class="no">★</span>Seven-Point Advisory Review<small>overall ${ov.avg.toFixed(1)}/10 · ${ov.call}</small></h2><div class="scg">${P.map(card).join('')}</div>${note('Each point is scored 0–10 by fixed rules on filed results, fundamentals, the exchange shareholding file and peers. Where the data feed has no input, the point says so; nothing is estimated.')}</section>
 ${P.slice(0, 3).map(sec7).join('')}
 ${pfoot(5)}</section>`;
     const pb = `<section class="page">${wm}${pageHdr(6, R)}
 ${P.slice(3).map(sec7).join('')}
-${pfoot(6)}</section>`;
+${solo ? `<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Scores are rule-based readings of delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk. © Joshi's Corner · SSJ Finance.</div>` : ''}${pfoot(6)}</section>`;
     return { html: pa + pb, ov, P };
   }
 
@@ -707,14 +709,20 @@ ${panel('Fundamentals &amp; valuation', fundTable(R) || note('Fundamentals unava
 <div class="row"><div class="col" style="flex:1.35">${panel('Peer Valuation Matrix', peerTable(R))}</div><div class="col" style="flex:1">${panel('Long-term signals', signalTable(lTech, 9) || note('n/a'))}</div></div>
 ${pfoot(4)}</section>`;
 
-    const SV = sevenPages(R, wm);
-    const p5 = `<section class="page">${wm}${pageHdr(7, R)}
+    const p5 = `<section class="page">${wm}${pageHdr(5, R)}
 ${panel('6 · Corporate Actions <span>· last 3 years</span>', corpTable(R))}
 ${panel('7 · Risk Matrix', riskTable(R))}
 ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R))}
-<section class="verdict"><h2>9 · Final Wealth Advisory Verdict</h2>${verdict(R)}<div class="sv7"><b>Seven-point review: ${SV.ov.avg.toFixed(1)} / 10 · ${SV.ov.call}</b><span>${SV.P.map((p) => p.n + ' ' + E(p.t) + ' ' + p.s).join(' · ')}</span></div></section>
-<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner · SSJ Finance.</div>${pfoot(7)}</section>`;
-    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${SV.html}${p5}</body></html>`;
+<section class="verdict"><h2>9 · Final Wealth Advisory Verdict</h2>${verdict(R)}</section>
+<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner · SSJ Finance.</div>${pfoot(5)}</section>`;
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${p5}</body></html>`;
+  }
+  /* 29 Dec 2026 (Joshi: "keep report separate from older format this report was from page 5 why not it start from there only"):
+     the Seven-Point Advisory Review is its own 2-page report on the letterhead; the Master report is back to its 5 pages. Opened with ?go=seven. */
+  function build7(R) {
+    R_EX = R.exch === 'BO' ? 'BSE' : 'NSE'; SYM_NOW = R.sym;
+    const wm = `<div class="wm"><img src="${logoUrl()}" alt=""></div>`, SV = sevenPages(R, wm, true);
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_SevenPoint</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${SV.html}</body></html>`;
   }
 
   /* each section page keeps its approved layout; type scales so the page is filled to A4 and nothing is clipped */
@@ -771,12 +779,13 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
   async function show(R) {
     ensure(); lastR = R;
     try { if (!(R.extra && R.extra.seg)) { const j = await (await fetch('data/segments.json', { cache: 'no-cache' })).json(), k = j[R.sym]; if (k) { R.extra = R.extra || {}; R.extra.seg = k; } } } catch (e) {}
-    const o = document.getElementById('jcMaster'), f = document.getElementById('jcmF'); document.getElementById('jcmT').textContent = R.name + ' · Master report';
+    const o = document.getElementById('jcMaster'), f = document.getElementById('jcmF'), s7 = window.JCM_MODE === 'seven' || /[?&]go=seven/.test(location.search);
+    document.getElementById('jcmT').textContent = R.name + (s7 ? ' · Seven-Point Review' : ' · Master report');
     await loadHoldings();
-    const html = build(R); o.classList.add('on'); scaleView();
+    const html = s7 ? build7(R) : build(R); o.classList.add('on'); scaleView();
     f.onload = () => { try { const d = f.contentDocument; (d.fonts && d.fonts.ready ? d.fonts.ready : Promise.resolve()).then(() => { fit(d); scaleView(); autoPdf(); }); } catch (e) {} };
     f.srcdoc = html;
   }
-  window.JCMaster = { build, fit, pack, show, fetchCorp, fetchPeers };
-  if (typeof module !== 'undefined') module.exports = { build, pack };
+  window.JCMaster = { build, build7, fit, pack, show, fetchCorp, fetchPeers };
+  if (typeof module !== 'undefined') module.exports = { build, build7, pack };
 })();

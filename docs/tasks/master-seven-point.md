@@ -22,3 +22,5 @@ Next
 - Next: live check on APOLLO.
 
 - 29 Dec 09:35: Joshi: keep the colourful 7-point presentation; only letterhead and page fit were asked. Reverted the block-flow pagination to per-page fit (type scales to fill each A4 page); seven-point review back on its own pages 5-6.
+
+- 29 Dec 2026 10:05 IST (Joshi: "keep report separate from older format this report was from page 5 why not it start from there only"): the seven-point pages left the Master report (back to 5 pages, no seven-point line in the verdict) and became their own report, `build7(R)`, opened with `?embed=1&sym=X&go=seven` (outlook.js treats go=seven like go=master and sets the mode). Page 1 has the full letterhead and the meta strip; page 2 ends with the disclaimer. The jcgg-dashboard Instant Advisor's 📄 7-Point Report PDF opens it with `&pdf=1`.
