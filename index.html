@@ -219,7 +219,7 @@
 <script src="visitors.js?v=3"></script>
 <script src="treegrow.js?v=1"></script>
 <script src="calls_engine.js?v=3"></script>
-<script src="engine.js?v=32"></script>
+<script src="engine.js?v=33"></script>
 <script>/* your Live rows of the Rules tab (master sheet) -> calls engine; backend first, else the saved copy */(function(){if(!window.JCE)return;var ok=function(j){if(j&&Array.isArray(j.rules)){JCE.setRules(j.rules);return 1}};var be=(typeof getBackend==="function"&&getBackend())||"";var gh=function(){return fetch("data/rules.json",{cache:"no-store"}).then(function(r){return r.json()}).then(ok).catch(function(){})};(be?fetch(be+(be.indexOf("?")<0?"?":"&")+"action=rules",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(!ok(j))return gh()}).catch(gh):gh())})()</script>
 <script src="setup.js?v=2"></script>
 <script src="analyzer.js?v=5"></script>
@@ -239,7 +239,7 @@
 <script>if(!window.JC_LEAN)document.write('<script src="manage.js?v=5"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="brief.js?v=5"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="alertlog.js?v=2"><\/script>')</script>
-<script>if(!window.JC_LEAN)document.write('<script src="clientxl.js?v=2"><\/script><script src="clientrep.js?v=12"><\/script>')</script>
+<script>if(!window.JC_LEAN)document.write('<script src="clientxl.js?v=3"><\/script><script src="clientrep.js?v=13"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="clientdash.js?v=8"><\/script>')</script>
 <script>if(!window.JC_LEAN)document.write('<script src="clientview.js?v=4"><\/script>')</script>
 <script src="outlook.js?v=27"></script>
