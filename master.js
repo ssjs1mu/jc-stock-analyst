@@ -764,13 +764,17 @@ ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R)
     const k = Math.min(1, (w.clientWidth - 16) / 794);
     f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; i.style.width = 794 * k + 'px'; i.style.height = h * k + 'px';
   }
+  /* 29 Dec 2026 (Joshi: "where do i get the report in pdf... include in instant advisor"): the Instant Advisor's 📄 Master Report PDF link opens
+     ?embed=1&sym=X&go=master&pdf=1 - once the pages are laid out, the Save PDF window opens by itself (once per load). */
+  let pdfDone = false;
+  function autoPdf() { if (pdfDone || !/[?&]pdf=1/.test(location.search)) return; pdfDone = true; const b = document.getElementById('jcmPdf'); if (!b) return; b.style.boxShadow = '0 0 0 3px #fde68a'; setTimeout(() => b.click(), 700); }
   async function show(R) {
     ensure(); lastR = R;
     try { if (!(R.extra && R.extra.seg)) { const j = await (await fetch('data/segments.json', { cache: 'no-cache' })).json(), k = j[R.sym]; if (k) { R.extra = R.extra || {}; R.extra.seg = k; } } } catch (e) {}
     const o = document.getElementById('jcMaster'), f = document.getElementById('jcmF'); document.getElementById('jcmT').textContent = R.name + ' · Master report';
     await loadHoldings();
     const html = build(R); o.classList.add('on'); scaleView();
-    f.onload = () => { try { const d = f.contentDocument; (d.fonts && d.fonts.ready ? d.fonts.ready : Promise.resolve()).then(() => { fit(d); scaleView(); }); } catch (e) {} };
+    f.onload = () => { try { const d = f.contentDocument; (d.fonts && d.fonts.ready ? d.fonts.ready : Promise.resolve()).then(() => { fit(d); scaleView(); autoPdf(); }); } catch (e) {} };
     f.srcdoc = html;
   }
   window.JCMaster = { build, fit, pack, show, fetchCorp, fetchPeers };
