@@ -462,7 +462,7 @@ table.grid th{background:linear-gradient(90deg,#0f172a,#1e3a8a)}
 .cap{font-weight:700;color:#475569;font-size:.92em;margin-bottom:.6mm}
 .scg{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4mm}.sc{display:flex;gap:1.4mm;align-items:center;border:1px solid #eef2f7;border-left:2.6px solid var(--c);border-radius:1.8mm;padding:.8mm 1.4mm;background:color-mix(in srgb,var(--c) 6%,#fff)}.sc svg{flex:0 0 40%}.sc b{display:block;font-family:Sora,sans-serif;font-size:1em}.sc em{font-style:normal;font-weight:800;color:var(--c)}
 .hb{display:grid;grid-template-columns:5.2em 1fr 3.6em;gap:1mm;align-items:center;margin:.6mm 0}.hb i{display:block;height:2.6mm;border-radius:1.3mm}.hb b{text-align:right}.hb.me span,.hb.me b{font-weight:800;color:#0f172a}
-.sb{display:grid;grid-template-columns:6.5em 1fr 3.4em;gap:1mm;align-items:center;margin:.8mm 0}.sb>div{display:flex;height:3mm;border-radius:1.5mm;overflow:hidden;background:#f1f5f9}.sb b{text-align:right;color:#7c3aed}
+.sb>span{white-space:nowrap}.sb{display:grid;grid-template-columns:7.6em 1fr 3.4em;gap:1mm;align-items:center;margin:.8mm 0}.sb>div{display:flex;height:3mm;border-radius:1.5mm;overflow:hidden;background:#f1f5f9}.sb b{text-align:right;color:#7c3aed}
 i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:middle;margin:0 .3em 0 .7em}
 .ff .fr{display:grid;grid-template-columns:9.5em 1fr 4.6em;gap:1.2mm;align-items:center;margin:.9mm 0}.ft{position:relative;height:3.4mm;background:#f1f5f9;border-radius:1.7mm}.ft i{position:absolute;left:0;top:0;bottom:0;border-radius:1.7mm}.ft em{position:absolute;top:-.8mm;bottom:-.8mm;width:.6mm;background:#0f172a}.fr b{text-align:right}
 .quad{display:grid;grid-template-columns:1fr 1fr;gap:1.8mm}.quad>div{border-radius:1.8mm;padding:1.4mm 2mm;background:color-mix(in srgb,var(--q) 8%,#fff);border-left:2.6px solid var(--q)}.quad h3{font-family:Sora,sans-serif;font-size:1.05em;color:var(--q);margin-bottom:.6mm}
@@ -518,18 +518,18 @@ i.lg{display:inline-block;width:1em;height:1em;border-radius:50%;vertical-align:
   }
   function colBars(items, col, fmt) { // [{l, v}] simple vertical bars, negatives in red
     if (!items.length) return '';
-    const W = 360, H = 120, t = 14, b = 18, mx = Math.max.apply(null, items.map((x) => x.v).concat([0])), mn = Math.min.apply(null, items.map((x) => x.v).concat([0])), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / items.length;
+    const W = 360, H = 130, t = 14, b = 30, mx = Math.max.apply(null, items.map((x) => x.v).concat([0])), mn = Math.min.apply(null, items.map((x) => x.v).concat([0])), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / items.length;
     return `<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#94a3b8"/>${items.map((x, i) => { const y1 = Math.min(Y(x.v), Y(0)), h = Math.max(1, Math.abs(Y(x.v) - Y(0))), cx = i * bw + bw / 2, c = x.v < 0 ? '#e11d48' : col; return `<rect x="${cx - bw * 0.3}" y="${y1}" width="${bw * 0.6}" height="${h}" rx="2" fill="${c}"/><text x="${cx}" y="${x.v < 0 ? y1 + h + 9 : y1 - 3}" text-anchor="middle" font-size="9" font-weight="700" fill="${c}">${fmt(x.v)}</text><text x="${cx}" y="${H - 4}" text-anchor="middle" font-size="9" fill="#475569">${E(x.l)}</text>`; }).join('')}</svg>`;
   }
   function pairBars(rows) { // [{l, a, b}] profit (amber) vs operating cash (green / red)
     if (!rows.length) return '';
-    const W = 360, H = 130, t = 12, b = 18, all = rows.reduce((o, r) => o.concat([r.a, r.b]), [0]), mx = Math.max.apply(null, all), mn = Math.min.apply(null, all), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / rows.length;
+    const W = 360, H = 140, t = 12, b = 30, all = rows.reduce((o, r) => o.concat([r.a, r.b]), [0]), mx = Math.max.apply(null, all), mn = Math.min.apply(null, all), sp = mx - mn || 1, Y = (v) => t + (mx - v) / sp * (H - t - b), bw = W / rows.length;
     const bar = (x, v, c) => { const y1 = Math.min(Y(v), Y(0)), h = Math.max(1, Math.abs(Y(v) - Y(0))); return `<rect x="${x}" y="${y1}" width="${bw * 0.3}" height="${h}" rx="2" fill="${c}"/><text x="${x + bw * 0.15}" y="${v < 0 ? y1 + h + 9 : y1 - 3}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${c}">${f0(v)}</text>`; };
     return `<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#94a3b8"/>${rows.map((r, i) => { const x0 = i * bw + bw * 0.18; return bar(x0, r.a, '#d97706') + bar(x0 + bw * 0.33, r.b, r.b < 0 ? '#e11d48' : '#059669') + `<text x="${x0 + bw * 0.31}" y="${H - 4}" text-anchor="middle" font-size="9" fill="#475569">${E(r.l)}</text>`; }).join('')}</svg>`;
   }
   function lineSvg(pts, col, suf) { // [{l, v}]
     if (pts.length < 2) return '';
-    const W = 360, H = 110, l = 8, r = 8, t = 14, b = 18, vs = pts.map((p) => p.v), mx = Math.max.apply(null, vs), mn = Math.min.apply(null, vs), sp = mx - mn || 1, X = (i) => l + i * (W - l - r) / (pts.length - 1), Y = (v) => t + (mx - v) / sp * (H - t - b);
+    const W = 360, H = 110, l = 22, r = 22, t = 16, b = 18, vs = pts.map((p) => p.v), mx = Math.max.apply(null, vs), mn = Math.min.apply(null, vs), sp = mx - mn || 1, X = (i) => l + i * (W - l - r) / (pts.length - 1), Y = (v) => t + (mx - v) / sp * (H - t - b);
     return `<svg viewBox="0 0 ${W} ${H}" width="100%"><polyline points="${pts.map((p, i) => X(i).toFixed(1) + ',' + Y(p.v).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="2.2"/>${pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.v)}" r="3" fill="${col}"/><text x="${X(i)}" y="${Y(p.v) - 6}" text-anchor="middle" font-size="8.5" fill="#334155">${p.v.toFixed(1)}${suf}</text><text x="${X(i)}" y="${H - 4}" text-anchor="middle" font-size="8.5" fill="#64748b">${E(p.l)}</text>`).join('')}</svg>`;
   }
   const hbar = (items, col, suf) => { const mx = Math.max.apply(null, items.map((x) => Math.abs(x.v)).concat([1])); return items.map((x) => `<div class="hb${x.me ? ' me' : ''}"><span>${E(x.l)}</span><i style="width:${Math.max(2, Math.abs(x.v) / mx * 100).toFixed(0)}%;background:${x.me ? col : col + '88'}"></i><b>${x.v.toFixed(1)}${suf}</b></div>`).join(''); };
@@ -663,7 +663,7 @@ ${P.slice(0, 3).map(sec7).join('')}
 ${pfoot(5)}</section>`;
     const pb = `<section class="page">${wm}${pageHdr(6, R)}
 ${P.slice(3).map(sec7).join('')}
-${solo ? `<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Scores are rule-based readings of delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk. © Joshi's Corner · SSJ Finance.</div>` : ''}${pfoot(6)}</section>`;
+${solo ? `<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Scores are rule-based readings of delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk. © Joshi's Corner.</div>` : ''}${pfoot(6)}</section>`;
     return { html: pa + pb, ov, P };
   }
 
@@ -717,14 +717,14 @@ ${panel('6 · Corporate Actions <span>· last 3 years</span>', corpTable(R))}
 ${panel('7 · Risk Matrix', riskTable(R))}
 ${panel('8 · Portfolio Sizing <span>· % of equity portfolio</span>', sizing(R))}
 <section class="verdict"><h2>9 · Final Wealth Advisory Verdict</h2>${verdict(R)}</section>
-<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner · SSJ Finance.</div>${pfoot(5)}</section>`;
+<div class="discbox"><b>DISCLAIMER</b> — ${DISC} Calls, levels and scenarios are rule-based reference zones computed from delayed market data and company filings; they are not guaranteed and not personalised advice. Investments in securities are subject to market risk; past performance is not indicative of future returns. Please consult your adviser and size positions to your own risk budget. © Joshi's Corner.</div>${pfoot(5)}</section>`;
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_Master</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${p1}${p2}${p3}${p4}${p5}</body></html>`;
   }
   /* 29 Dec 2026 (Joshi: "keep report separate from older format this report was from page 5 why not it start from there only"):
      the Seven-Point Advisory Review is its own 2-page report on the letterhead; the Master report is back to its 5 pages. Opened with ?go=seven. */
   function build7(R) {
     R_EX = R.exch === 'BO' ? 'BSE' : 'NSE'; SYM_NOW = R.sym;
-    const wm = `<div class="wm"><img src="${logoUrl()}" alt=""></div>`, SV = sevenPages(R, wm, true);
+    const wm = '', SV = sevenPages(R, wm, true); /* 29 Dec 2026: no watermark — it showed through the words */
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${fileStamp(R)}_SevenPoint</title><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet"><style>${CSS}</style></head><body>${SV.html}</body></html>`;
   }
 
