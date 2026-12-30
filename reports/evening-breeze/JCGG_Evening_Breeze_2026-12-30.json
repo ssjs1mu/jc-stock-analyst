@@ -1,0 +1,439 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "30 Dec 2026",
+  "date_iso": "2026-12-30",
+  "mood": {
+   "key": "bear",
+   "label": "Weak close",
+   "sub": "Nifty -0.78% in the session"
+  },
+  "label": "Weak close",
+  "headline": "Nifty slips 0.78%, Banks lead",
+  "summary": "Nifty 50 closed at 25,078.65 (-0.78%) and Sensex at 81,642.69 (-0.66%). Banks: Bank Nifty -0.31%. India VIX 13.39 (+2.19%). Brent crude -4.46%, USD/INR 93.675. 23 of 50 Nifty stocks advanced and 26 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,078.65",
+    "pct": "-0.78%",
+    "pts": "-196.20"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "81,642.69",
+    "pct": "-0.66%",
+    "pts": "-539.29"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "62,653.45",
+    "pct": "-0.31%",
+    "pts": "-196.30"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,443.05",
+    "pct": "-0.90%",
+    "pts": "-213.75"
+   }
+  ],
+  "spark": [
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625,
+   25274.849609375,
+   25078.650390625
+  ],
+  "flows": {
+   "date": "29 Dec",
+   "fii": 4731.02,
+   "dii": -2094.09
+  },
+  "breadth": {
+   "up": 23,
+   "dn": 26
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "24,732 - 24,905",
+    "r": "25,374 - 25,670",
+    "note": "A close above 25,374 opens up 25,670; a slide below 24,905 would expose 24,732."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "61,837 - 62,245",
+    "r": "63,214 - 63,775",
+    "note": "A close above 63,214 opens up 63,775; a slide below 62,245 would expose 61,837."
+   }
+  ],
+  "events": [
+   "Sensex MONTHLY expiry today (Thu 31 Dec 2026)."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "50,455.94",
+    "pct": "-0.05%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,393.40",
+    "pct": "-0.34%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,936.33",
+    "pct": "-0.61%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,970.95",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "26,591.89",
+    "pct": "+0.37%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "61,060.46",
+    "pct": "+0.50%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,723.81",
+    "pct": "+1.01%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,583.57",
+    "pct": "+0.59%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,177.80",
+    "pct": "-1.16%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "85.38",
+    "pct": "-4.46%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "77.30",
+    "pct": "-2.07%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,556.80",
+    "pct": "-0.21%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "93.675",
+    "pct": "+0.19%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "106.90",
+    "pct": "+0.09%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.06",
+    "pct": "+0.56%"
+   }
+  ],
+  "vix": {
+   "level": "13.39",
+   "pct": "+2.19%",
+   "gauge": 0.8306250095367431,
+   "text": "India VIX 13.39."
+  },
+  "headlines": [
+   "Sensex falls 623 points, Nifty slips 0.78% by closing as rupee weakness weighs on investor sentiment",
+   "Asian Markets Split After Tech Pullback Drags Wall Street Lower",
+   "Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains",
+   "Share Markets Crash, Bank Stocks Drag: Sensex Ends 300 Points Down, Nifty Below 25,150",
+   "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks hit 52-wk lows",
+   "44% down in a year! Small-cap IT stock skyrockets 17% amid huge trading volume",
+   "Nifty 50 Slips Below 25,110, Sensex Falls 436 Points; Metal Stocks Lead Sectoral Losses",
+   "Why is the market crashing today? Sensex plunges over 1,350 points from day's high, Nifty sinks nearly 2%."
+  ],
+  "gainers": [
+   [
+    "INDUSINDBK",
+    "1,020.00",
+    "+3.24%"
+   ],
+   [
+    "POWERGRID",
+    "273.70",
+    "+2.62%"
+   ],
+   [
+    "WIPRO",
+    "187.94",
+    "+2.60%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,995.00",
+    "+2.39%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,115.40",
+    "+2.30%"
+   ]
+  ],
+  "losers": [
+   [
+    "BRITANNIA",
+    "4,519.90",
+    "-4.11%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "818.00",
+    "-4.06%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "-3.52%"
+   ],
+   [
+    "HINDALCO",
+    "875.05",
+    "-2.96%"
+   ],
+   [
+    "DRREDDY",
+    "1,324.90",
+    "-2.44%"
+   ]
+  ],
+  "shock": [
+   [
+    "DIVISLAB",
+    "13,290.00",
+    "4.3x avg vol",
+    "+0.28%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "3.1x avg vol",
+    "-3.52%"
+   ],
+   [
+    "GRASIM",
+    "3,176.00",
+    "2.5x avg vol",
+    "+2.14%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,115.40",
+    "2.3x avg vol",
+    "+2.30%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,146 - 25,222",
+   "headline": "Positive start likely: Wall Street weak, Asia mixed, crude easing",
+   "drivers": [
+    "GIFT Nifty 25,185.0 (+106 pts, +0.42% vs Nifty's last close).",
+    "US: S&P 500 -0.34%, Nasdaq -0.61%, Dow -0.05%.",
+    "Asia this morning: Nikkei +0.50%, Hang Seng +1.01%, Kospi -1.16%.",
+    "Currency, crude and volatility: Brent 85.38 (-4.46%); USD/INR 93.675 (+0.19%); India VIX 13.39 (+2.19%)."
+   ],
+   "next": "Thursday, 31 December 2026",
+   "mood": "bull",
+   "gift": {
+    "last": "25,185.0",
+    "pct": "+1.12%",
+    "premium": "+106 pts",
+    "vs": "+0.42%",
+    "asof": "30 Dec 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Thursday, 31 December 2026",
+   "results": [
+    "SRGHFL",
+    "TMCINDIA"
+   ],
+   "results_n": 2,
+   "actions": [
+    {
+     "sym": "RVNL",
+     "what": "Interim Dividend - Re 1 Per Share"
+    },
+    {
+     "sym": "IRCON",
+     "what": "Interim Dividend - Rs 2 Per Share"
+    }
+   ],
+   "due": [
+    {
+     "t": "00:30",
+     "ccy": "USD",
+     "title": "FOMC Meeting Minutes",
+     "hi": true,
+     "fc": ""
+    }
+   ]
+  },
+  "story": [
+   "Nifty 50 opened at 25,322, a gap-up of 0.19% from the previous close of 25,275.",
+   "The index dipped to a low of 25,028 (-0.98%) around 3:00 PM and touched a high of 25,496 (+0.88%) around 9:45 AM.",
+   "It settled at 25,079 (-0.78%), near the bottom of the day's range, so sellers stayed in charge into the close.",
+   "The final hour shed 43 points.",
+   "23 of the 50 Nifty stocks advanced and 26 declined; Bank Nifty outperformed (-0.31%).",
+   "Latest institutional data (29 Dec): FII/FPI net +4731 Cr, DII net -2094 Cr."
+  ],
+  "risks": [
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,393.40 (-0.34%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$85.38 (-4.46%); a sharp fall would help oil marketers and the rupee.",
+   "Currency and yields to track: USD/INR 93.675 (+0.19%), US 10-year yield 5.06% (+0.56%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,185.0 (+0.42% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "BAJAJFINSV",
+    "1,819.70",
+    "7.0%",
+    "+0.32%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "5.7%",
+    "-3.52%"
+   ],
+   [
+    "BRITANNIA",
+    "4,519.90",
+    "5.1%",
+    "-4.11%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "818.00",
+    "5.0%",
+    "-4.06%"
+   ],
+   [
+    "TATASTEEL",
+    "155.07",
+    "5.0%",
+    "-1.82%"
+   ],
+   [
+    "HINDALCO",
+    "875.05",
+    "3.8%",
+    "-2.96%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "GRASIM",
+    "3,176.00",
+    "2.5x vol",
+    "+2.14%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,115.40",
+    "2.3x vol",
+    "+2.30%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,995.00",
+    "1.6x vol",
+    "+2.39%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,206.20",
+    "1.6x vol",
+    "+1.79%"
+   ]
+  ],
+  "pv_dn": [
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "3.1x vol",
+    "-3.52%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,419.90",
+    "2.1x vol",
+    "-1.23%"
+   ],
+   [
+    "HINDALCO",
+    "875.05",
+    "2.0x vol",
+    "-2.96%"
+   ],
+   [
+    "KOTAKBANK",
+    "506.30",
+    "1.8x vol",
+    "-1.88%"
+   ]
+  ],
+  "asof": "04:05 PM IST"
+ },
+ "title": "Evening Breeze (30 Dec 2026)",
+ "headline": "Nifty slips 0.78%, Banks lead",
+ "mood": {
+  "key": "bear",
+  "label": "Weak close",
+  "sub": "Nifty -0.78% in the session"
+ },
+ "mood_score": -1.0867677176924349,
+ "mood_pic": "bear_over_bull",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}

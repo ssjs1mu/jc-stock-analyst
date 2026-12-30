@@ -2,6 +2,171 @@
  "schedule_id": "evening-breeze",
  "runs": [
   {
+   "generated_at": "2026-12-30T16:06:45+05:30",
+   "date": "2026-12-30",
+   "status": "ok",
+   "caption": "Evening Breeze 30 Dec",
+   "note": "",
+   "files": [
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_1.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_1.png",
+     "type": "png",
+     "bytes": 821725
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_2.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_2.png",
+     "type": "png",
+     "bytes": 272784
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_3.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_3.png",
+     "type": "png",
+     "bytes": 340610
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_4.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_4.png",
+     "type": "png",
+     "bytes": 481756
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_5.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_5.png",
+     "type": "png",
+     "bytes": 324871
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_6.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_6.png",
+     "type": "png",
+     "bytes": 295751
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_7.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_7.png",
+     "type": "png",
+     "bytes": 251591
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_2026-12-30_8.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_2026-12-30_8.png",
+     "type": "png",
+     "bytes": 1344780
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_1.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_1.png",
+     "type": "png",
+     "bytes": 827066
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_2.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_2.png",
+     "type": "png",
+     "bytes": 275325
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_3.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_3.png",
+     "type": "png",
+     "bytes": 330571
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_4.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_4.png",
+     "type": "png",
+     "bytes": 473764
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_5.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_5.png",
+     "type": "png",
+     "bytes": 342691
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_6.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_6.png",
+     "type": "png",
+     "bytes": 292660
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_7.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_7.png",
+     "type": "png",
+     "bytes": 258428
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_HI_2026-12-30_8.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_HI_2026-12-30_8.png",
+     "type": "png",
+     "bytes": 1344610
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_1.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_1.png",
+     "type": "png",
+     "bytes": 837945
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_2.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_2.png",
+     "type": "png",
+     "bytes": 297620
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_3.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_3.png",
+     "type": "png",
+     "bytes": 351024
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_4.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_4.png",
+     "type": "png",
+     "bytes": 481844
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_5.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_5.png",
+     "type": "png",
+     "bytes": 383743
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_6.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_6.png",
+     "type": "png",
+     "bytes": 330155
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_7.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_7.png",
+     "type": "png",
+     "bytes": 298765
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Mobile_BN_2026-12-30_8.png",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Mobile_BN_2026-12-30_8.png",
+     "type": "png",
+     "bytes": 1346960
+    },
+    {
+     "name": "JCGG_Evening_Breeze_2026-12-30.json",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_2026-12-30.json",
+     "type": "json",
+     "bytes": 8909
+    },
+    {
+     "name": "JCGG_Evening_Breeze_Clip_2026-12-30.mp4",
+     "path": "reports/evening-breeze/JCGG_Evening_Breeze_Clip_2026-12-30.mp4",
+     "type": "mp4",
+     "bytes": 504007
+    }
+   ]
+  },
+  {
    "generated_at": "2026-12-29T16:06:35+05:30",
    "date": "2026-12-29",
    "status": "ok",
@@ -8630,5 +8795,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-29T16:06:35+05:30"
+ "updated_at": "2026-12-30T16:06:45+05:30"
 }
