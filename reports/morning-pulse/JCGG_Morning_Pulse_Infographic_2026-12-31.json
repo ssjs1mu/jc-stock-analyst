@@ -1,0 +1,1344 @@
+{
+ "book": {
+  "flows": {
+   "date": "29 Dec",
+   "fii": 4731.02,
+   "dii": -2094.09
+  },
+  "pcr": {
+   "pcr": 0.5253586867990727,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "31 Dec 2026",
+  "date_iso": "2026-12-31",
+  "mood": {
+   "key": "bull",
+   "label": "Positive start likely",
+   "sub": "Indicative Nifty opening zone 25,129 - 25,204"
+  },
+  "label": "Positive start likely",
+  "zone": "25,129 - 25,204",
+  "headline": "Positive start likely - Nifty zone 25,129 - 25,204",
+  "open_text": "Wall Street weak, Asia negative. Opening call anchored on GIFT Nifty.",
+  "yday": null,
+  "spark": [
+   25698.900390625,
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625,
+   25274.849609375,
+   25078.650390625
+  ],
+  "proj": 25166.4,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,078.65",
+    "pct": "-0.78%",
+    "pts": "-196.20"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "81,546.42",
+    "pct": "-0.77%",
+    "pts": "-635.55"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "62,653.45",
+    "pct": "-0.31%",
+    "pts": "-196.30"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "23,443.05",
+    "pct": "-0.90%",
+    "pts": "-213.75"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "24,732 - 24,905",
+    "r": "25,374 - 25,670",
+    "note": "A sustained move above 25,374 opens up 25,670; a slide below 24,905 would expose 24,732.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "61,837 - 62,245",
+    "r": "63,214 - 63,775",
+    "note": "A sustained move above 63,214 opens up 63,775; a slide below 62,245 would expose 61,837.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "49,962.51",
+    "pct": "-0.98%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,331.44",
+    "pct": "-0.84%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,729.82",
+    "pct": "-0.83%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,948.60",
+    "pct": "+0.03%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "26,585.06",
+    "pct": "+0.35%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "61,060.46",
+    "pct": "+0.50%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,621.37",
+    "pct": "-0.45%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,580.63",
+    "pct": "-0.08%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,177.80",
+    "pct": "-1.16%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "86.50",
+    "pct": "-0.61%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "78.49",
+    "pct": "+2.79%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,541.70",
+    "pct": "+0.23%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "93.675",
+    "pct": "+0.11%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "107.04",
+    "pct": "+0.04%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.06",
+    "pct": "-0.16%"
+   }
+  ],
+  "vix": {
+   "level": "13.39",
+   "pct": "+2.21%",
+   "gauge": 0.8304999828338623,
+   "text": "India VIX 13.39 (+2.21%); USD/INR 93.68 (+0.11%); US 10-yr yield 5.06 (-0.16%). India VIX rose 2.2% - hedging demand up."
+  },
+  "events": [
+   "Sensex MONTHLY expiry today (Thu 31 Dec 2026).",
+   "Results today (2 companies): SRGHFL, TMCINDIA."
+  ],
+  "watch": [
+   [
+    "DABUR",
+    "Setup: SELL (A+)",
+    "Entry 373.7, stop 377.5, target 364.4"
+   ],
+   [
+    "AETHER",
+    "Setup: BUY (A+)",
+    "Entry 2,109.3, stop 2,079.9, target 2,184.6"
+   ],
+   [
+    "ENDURANCE",
+    "Setup: BUY (A+)",
+    "Entry 3,093.6, stop 3,045.1, target 3,170.5"
+   ],
+   [
+    "MEDANTA",
+    "Setup: BUY (A+)",
+    "Entry 1,616.6, stop 1,595.8, target 1,653.1"
+   ],
+   [
+    "DIVISLAB",
+    "Volume surge (last session)",
+    "4.3x average volume, +0.28%"
+   ],
+   [
+    "TATACONSUM",
+    "Volume surge (last session)",
+    "3.1x average volume, -3.52%"
+   ]
+  ],
+  "headlines": [
+   "No fresh headlines could be fetched."
+  ],
+  "calls": {
+   "buy": [
+    {
+     "sym": "AETHER",
+     "side": "BUY",
+     "entry": "2,109.30",
+     "sl": "2,079.93",
+     "t1": "2,184.63",
+     "t2": "2,228.70",
+     "rr": "2.6",
+     "risk": "29.37",
+     "riskpct": "1.39%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 34: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "ENDURANCE",
+     "side": "BUY",
+     "entry": "3,093.65",
+     "sl": "3,045.09",
+     "t1": "3,170.47",
+     "t2": "3,250.43",
+     "rr": "1.6",
+     "risk": "48.56",
+     "riskpct": "1.57%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 37: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "MEDANTA",
+     "side": "BUY",
+     "entry": "1,616.56",
+     "sl": "1,595.75",
+     "t1": "1,653.13",
+     "t2": "1,684.35",
+     "rr": "1.8",
+     "risk": "20.81",
+     "riskpct": "1.29%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 32: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "PHOENIXLTD",
+     "side": "BUY",
+     "entry": "2,365.20",
+     "sl": "2,334.58",
+     "t1": "2,564.70",
+     "t2": "2,610.63",
+     "rr": "6.5",
+     "risk": "30.62",
+     "riskpct": "1.29%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 35: strong trend, +DI leads"
+     ]
+    },
+    {
+     "sym": "GROWW",
+     "side": "BUY",
+     "entry": "247.22",
+     "sl": "244.02",
+     "t1": "254.94",
+     "t2": "259.28",
+     "rr": "2.4",
+     "risk": "3.20",
+     "riskpct": "1.29%",
+     "conv": 94,
+     "convl": "Very high",
+     "grade": "A",
+     "S": 8.5,
+     "why": [
+      "Trend: price > 20 > 50 > 200 DMA",
+      "ADX 40: strong trend, +DI leads"
+     ]
+    }
+   ],
+   "sell": [
+    {
+     "sym": "DABUR",
+     "side": "SELL",
+     "entry": "373.71",
+     "sl": "377.53",
+     "t1": "364.40",
+     "t2": "358.68",
+     "rr": "2.4",
+     "risk": "3.82",
+     "riskpct": "1.02%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 11,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 25: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "INTELLECT",
+     "side": "SELL",
+     "entry": "462.78",
+     "sl": "472.42",
+     "t1": "441.53",
+     "t2": "427.07",
+     "rr": "2.2",
+     "risk": "9.64",
+     "riskpct": "2.08%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 30: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "NTPCGREEN",
+     "side": "SELL",
+     "entry": "78.11",
+     "sl": "78.65",
+     "t1": "77.09",
+     "t2": "76.27",
+     "rr": "1.9",
+     "risk": "0.54",
+     "riskpct": "0.69%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 26: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "NIACL",
+     "side": "SELL",
+     "entry": "132.99",
+     "sl": "134.62",
+     "t1": "130.11",
+     "t2": "127.66",
+     "rr": "1.8",
+     "risk": "1.63",
+     "riskpct": "1.23%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 29: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "AMBUJACEM",
+     "side": "SELL",
+     "entry": "324.74",
+     "sl": "328.92",
+     "t1": "315.50",
+     "t2": "309.23",
+     "rr": "2.2",
+     "risk": "4.18",
+     "riskpct": "1.29%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 9.5,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 32: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "DIVISLAB",
+     "conv": 49,
+     "S": 8.5,
+     "why": "first target too close for the risk (R:R 1.46 < 1.5)"
+    },
+    {
+     "sym": "ZYDUSLIFE",
+     "conv": 49,
+     "S": 8.5,
+     "why": "first target too close for the risk (R:R 1.50 < 1.5)"
+    },
+    {
+     "sym": "360ONE",
+     "conv": 49,
+     "S": 8.5,
+     "why": "first target too close for the risk (R:R 1.45 < 1.5)"
+    },
+    {
+     "sym": "FORCEMOT",
+     "conv": 49,
+     "S": 8.5,
+     "why": "RSI stretched"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,167.5",
+   "pct": "+0.36%",
+   "premium": "+89 pts",
+   "vs": "+0.35%",
+   "asof": "31 Dec 08:00"
+  },
+  "gainers": [
+   [
+    "INDUSINDBK",
+    "1,020.00",
+    "+3.24%"
+   ],
+   [
+    "POWERGRID",
+    "273.70",
+    "+2.62%"
+   ],
+   [
+    "WIPRO",
+    "187.94",
+    "+2.60%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,115.40",
+    "+2.30%"
+   ],
+   [
+    "GRASIM",
+    "3,176.00",
+    "+2.14%"
+   ]
+  ],
+  "losers": [
+   [
+    "SHRIRAMFIN",
+    "818.00",
+    "-4.06%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "-3.52%"
+   ],
+   [
+    "HINDALCO",
+    "875.05",
+    "-2.96%"
+   ],
+   [
+    "JSWSTEEL",
+    "1,286.80",
+    "-2.43%"
+   ],
+   [
+    "HDFCBANK",
+    "831.80",
+    "-2.23%"
+   ]
+  ],
+  "shock": [
+   [
+    "DIVISLAB",
+    "13,290.00",
+    "4.3x avg vol",
+    "+0.28%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "3.1x avg vol",
+    "-3.52%"
+   ],
+   [
+    "GRASIM",
+    "3,176.00",
+    "2.6x avg vol",
+    "+2.14%"
+   ],
+   [
+    "BAJFINANCE",
+    "1,115.40",
+    "2.3x avg vol",
+    "+2.30%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "24,732",
+     "24,905",
+     "25,201",
+     "25,374",
+     "25,670"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "61,837",
+     "62,245",
+     "62,806",
+     "63,214",
+     "63,775"
+    ]
+   }
+  ],
+  "est": 0.35,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "YESBANK",
+     "name": "Yes Bank Limited",
+     "headline": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to \u20b953,180 cr - Stock up 2.4%",
+     "brief": "Yes Bank\u2019s board approved a proposed amalgamation with Japan\u2019s SMBC.",
+     "source": "Mint",
+     "time": "30 Dec 15:59",
+     "tag": "DEAL",
+     "tone": "dn",
+     "score": 129.1,
+     "also": [
+      "BusinessLine",
+      "Economic Times"
+     ],
+     "n": 5,
+     "link": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -0.5,
+      "p_up": 42,
+      "p_dn": 58,
+      "avg": -0.63,
+      "n": 274,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 82,
+      "rsi_up": true,
+      "vm": 2.0250763769079185,
+      "dp": 40.462632584558925,
+      "pct": 3.8189533239038127,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.55,
+      "flow": "OUT",
+      "sec": "Bank",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "ASHOKLEY",
+     "name": "Ashok Leyland Limited",
+     "headline": "Ashok Leyland announces completion of Hinduja Leyland Finance\u2019s merger with NDL Ventures",
+     "brief": "HLFL has ceased to be a material subsidiary of Ashok Leyland Ltd",
+     "source": "BusinessLine",
+     "time": "30 Dec 16:20",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 115.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/ashok-leyland-announces-completion-of-hinduja-leyland-finances-merger-with-ndl-ventures/article71872392.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": -1.0,
+      "p_up": 57,
+      "p_dn": 43,
+      "avg": 0.58,
+      "n": 240,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 13688,
+      "t_avg": -0.02,
+      "edge": 1.3,
+      "rsi": 23,
+      "rsi_up": false,
+      "vm": 1.8020772105458256,
+      "dp": 61.47230622870812,
+      "pct": -2.4953445065176867,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.7,
+      "flow": "OUT",
+      "sec": "Auto",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "RBLBANK",
+     "name": "RBL Bank Limited",
+     "headline": "RBL Bank shares to be in focus after Delhi tax authorities drop \u20b9164 crore GST demand; stock up 30% in 2026",
+     "brief": "RBL Bank received relief from a \u20b9164.13 crore GST demand for FY23 after Delhi\u2019s Assistant Commissioner of State Tax dropped the full amount, including interest and penalties.",
+     "source": "Mint",
+     "time": "30 Dec 18:28",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 111.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.8,
+      "ctx": -1.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.04,
+      "n": 2177,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 11325,
+      "t_avg": -0.11,
+      "edge": -0.6,
+      "rsi": 52,
+      "rsi_up": false,
+      "vm": 0.8249092315821815,
+      "dp": 54.8265278250327,
+      "pct": -1.090909090909091,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.63,
+      "flow": "OUT",
+      "sec": "Private Bank",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "PATANJALI",
+     "name": "Patanjali Foods Limited",
+     "headline": "Patanjali Foods shares: \u20b97,459 crore market cap wiped out as stock crashes 23% in one day | Buyback board meeting date",
+     "brief": "Patanjali Foods share price fall reason: One day's crash of 23% erased Patanjali Foods' market cap by \u20b97,459 crore. market experts said that fall in Patanjali Foods shares points to a broader loss of confidence after the...",
+     "source": "Mint",
+     "time": "31 Dec 08:07",
+     "tag": "CORP ACTION",
+     "tone": "dn",
+     "score": 104.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.6,
+      "ctx": -1.0,
+      "p_up": 62,
+      "p_dn": 38,
+      "avg": 1.5,
+      "n": 346,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 6689,
+      "t_avg": 0.19,
+      "edge": 3.2,
+      "rsi": 14,
+      "rsi_up": false,
+      "vm": 6.64468125474992,
+      "dp": 16.253911780051748,
+      "pct": -23.080808080808087,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.73,
+      "flow": "OUT",
+      "sec": "FMCG",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "MOTILALOFS",
+     "name": "Motilal Oswal Financial Services Limited",
+     "headline": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+     "brief": "After a difficult and range-bound 2026, Indian stocks could find opportunities in financial services, healthcare, industrial capex, and power infrastructure in 2027, says Sandipan Roy.",
+     "source": "Mint",
+     "time": "30 Dec 21:40",
+     "tag": "BROKERAGE",
+     "tone": "",
+     "score": 67.6,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.1,
+      "ctx": -0.5,
+      "p_up": 42,
+      "p_dn": 57,
+      "avg": -0.7,
+      "n": 157,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 65,
+      "rsi_up": false,
+      "vm": 1.9502758526891173,
+      "dp": 51.837991947251126,
+      "pct": 0.0,
+      "above20": true,
+      "bu": "Short build-up",
+      "pcr": 0.69,
+      "flow": null,
+      "sec": null,
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "TEJASNET",
+     "name": "Tejas Networks Limited",
+     "headline": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
+     "brief": "Tejas Networks signed an approximately $77 million agreement to supply 4G base station equipment, software and services to an international customer over three financial years starting FY28.",
+     "source": "Mint",
+     "time": "30 Dec 19:49",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 58.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 1.2,
+      "ctx": 0.5,
+      "p_up": 58,
+      "p_dn": 42,
+      "avg": 1.12,
+      "n": 2323,
+      "fine": true,
+      "t_up": 47,
+      "t_dn": 53,
+      "t_n": 13688,
+      "t_avg": -0.02,
+      "edge": 1.3,
+      "rsi": 41,
+      "rsi_up": false,
+      "vm": 0.2401352179242145,
+      "dp": 35.21829577099714,
+      "pct": -3.280741297270229,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "WEAK",
+      "sec": "Digital",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "UNIMECH",
+     "name": "Unimech Aerospace and Manufacturing Limited",
+     "headline": "Unimech Aerospace commissions \u20b920-crore special process cell in existing Bengaluru facility",
+     "brief": "The initiative represents an investment of approximately \u20b920 crore, with dedicated infrastructure spanning approximately 30,000 sq. ft. within the Company\u2019s existing manufacturing premises",
+     "source": "BusinessLine",
+     "time": "30 Dec 19:42",
+     "tag": "EXPANSION",
+     "tone": "",
+     "score": 56.4,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/companies/unimech-aerospace-commissions-20-crore-special-process-cell-in-existing-bengaluru-facility/article71873196.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.12,
+      "n": 2095,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 54,
+      "rsi_up": true,
+      "vm": 1.0257395893395587,
+      "dp": 30.299091047580358,
+      "pct": 2.1384502771096985,
+      "above20": true,
+      "bu": null,
+      "pcr": null,
+      "flow": "OUT",
+      "sec": "Defence",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "HDFCBANK",
+     "name": "HDFC Bank Limited",
+     "headline": "HDFC Bank shares dip around 2%",
+     "brief": "The stock opened at \u20b9855.05, touched \u20b9855.40 and slid to \u20b9835",
+     "source": "BusinessLine",
+     "time": "30 Dec 15:32",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 45.4,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.8,
+      "ctx": -0.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.06,
+      "n": 6163,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 11325,
+      "t_avg": -0.11,
+      "edge": -0.6,
+      "rsi": 42,
+      "rsi_up": false,
+      "vm": 1.0229395227823892,
+      "dp": 66.53307800064007,
+      "pct": -2.2274463708492562,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.73,
+      "flow": "OUT",
+      "sec": "Bank",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "INFY",
+     "name": "Infosys Limited",
+     "headline": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+     "brief": "Hugging Face co-founder Julien Chaumond once interned at Infosys in Bengaluru. Now his AI startup is set for a $12.9 billion Nvidia acquisition.",
+     "source": "Mint",
+     "time": "30 Dec 23:23",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 42.8,
+     "also": [],
+     "n": 4,
+     "link": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.5,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.16,
+      "n": 8593,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 40,
+      "rsi_up": false,
+      "vm": 0.4778191129908256,
+      "dp": 54.18510825971904,
+      "pct": -0.045934772622875514,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.68,
+      "flow": "WEAK",
+      "sec": "Digital",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "FEDERALBNK",
+     "name": "The Federal Bank  Limited",
+     "headline": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+     "brief": "The US Fed's December 2026 meeting minutes signal further rate hikes in 2027 as inflation remains elevated.",
+     "source": "Mint",
+     "time": "31 Dec 07:19",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.4,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.0,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.58,
+      "n": 167,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 48,
+      "rsi_up": true,
+      "vm": 1.743281907822288,
+      "dp": 81.49397676579918,
+      "pct": 2.8929317029525765,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.86,
+      "flow": "OUT",
+      "sec": "Bank",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "TATAPOWER",
+     "name": "Tata Power Company Limited",
+     "headline": "Where Will Tata Power stock be in the next five years?",
+     "brief": "Tata Power\u2019s renewable expansion and new projects offer growth potential, but slowing profit growth, margin pressure, rising debt and unresolved legal risks could weigh on returns.",
+     "source": "Mint",
+     "time": "31 Dec 07:00",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 37.9,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/stock-market-news/tata-power-share-price-tata-power-stock-analysis-11798634203499.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.0,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.25,
+      "n": 1083,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 49,
+      "rsi_up": true,
+      "vm": 1.1438113517318618,
+      "dp": 52.142429162317825,
+      "pct": 3.1156096789498733,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 1.0,
+      "flow": "OUT",
+      "sec": "Commodities",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "BOSCHLTD",
+     "name": "Bosch Limited",
+     "headline": "GIFT City\u2019s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
+     "brief": "In the last one month, ten corporate entities have proposed setting up treasury operations in the latest batch of applications before the GIFT Multiservice SEZ Approval Committee",
+     "source": "BusinessLine",
+     "time": "30 Dec 18:01",
+     "tag": "NEWS",
+     "tone": "up",
+     "score": 37.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
+     "trend": null
+    },
+    {
+     "sym": "SAIL",
+     "name": "Steel Authority of India Limited",
+     "headline": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
+     "brief": "The recommendation was made following interviews with six candidates for the senior management position on December 29, 2026, in New Delhi.",
+     "source": "Mint",
+     "time": "30 Dec 21:30",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 36.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html",
+     "trend": {
+      "dir": "up",
+      "strength": "Mild",
+      "bars": 1,
+      "view": 2.1,
+      "ctx": 0.5,
+      "p_up": 62,
+      "p_dn": 38,
+      "avg": 1.5,
+      "n": 346,
+      "fine": true,
+      "t_up": 48,
+      "t_dn": 51,
+      "t_n": 6689,
+      "t_avg": 0.19,
+      "edge": 3.2,
+      "rsi": 23,
+      "rsi_up": false,
+      "vm": 2.2706450018099864,
+      "dp": 60.92884961988406,
+      "pct": -6.706507304116863,
+      "above20": false,
+      "bu": null,
+      "pcr": 1.39,
+      "flow": "OUT",
+      "sec": "PSE (PSU stocks)",
+      "asof": "2026-12-30"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, December 31: Check Gold Prices In Hyderabad, Bengaluru, Chennai, Vizag; City-Wise Rates In Telangana, Karnataka, Tamil Nadu, Andhra & Kerala",
+     "brief": "Check Thursday's 22K, 24K and 18K gold prices in Hyderabad, Bengaluru, Chennai, Visakhapatnam and other cities of Telangana, Karnataka, Tamil Nadu, Andhra Pradesh and Kerala, with the change from Wednesday.",
+     "source": "NDTV Profit",
+     "time": "31 Dec 07:34",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.4,
+     "also": [],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-31-check-gold-prices-in-hyderabad-bengaluru-chennai-vizag-city-wise-rates-in-telangana-karnataka-tamil-nadu-andhra-kerala-12532812#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.0,
+      "p_up": 41,
+      "p_dn": 59,
+      "avg": -0.42,
+      "n": 391,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3266,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 38,
+      "rsi_up": true,
+      "vm": 2.6260876285861947,
+      "dp": 14.020381272683771,
+      "pct": 2.871876944963097,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-30"
+     }
+    }
+   ],
+   "since_txt": "Wed 30 Dec, 15:30",
+   "matched": 14,
+   "model": {
+    "test_from": "2026-07-02",
+    "test_base_up": 45,
+    "test_n": 60836,
+    "asof": "2026-12-30",
+    "from": "2025-12-26",
+    "sessions": 249,
+    "cases": 98286,
+    "base_up": 48,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 25.2465483234714
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (31 Dec 2026)",
+ "headline": "Positive start likely - Nifty zone 25,129 - 25,204",
+ "bias_text": "GIFT Nifty 25,167.5 (+89 pts, +0.35% vs Nifty's last close). US: S&P 500 -0.84%, Nasdaq -0.83%, Dow -0.98%. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia negative. Opening call anchored on GIFT Nifty.",
+ "proj": 25166.4,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bull",
+  "label": "Positive start likely",
+  "sub": "Indicative Nifty opening zone 25,129 - 25,204"
+ },
+ "mood_score": 0.35,
+ "mood_pic": "bull_calm",
+ "spark": [
+  25698.900390625,
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25,
+  25728.55078125,
+  25562.55078125,
+  25465.19921875,
+  25526.0,
+  25280.400390625,
+  25390.650390625,
+  25274.849609375,
+  25078.650390625
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.8304999828338623,
+  "headline": "India VIX 13.39 (+2.21%)",
+  "text": "India VIX 13.39 (+2.21%); USD/INR 93.68 (+0.11%); US 10-yr yield 5.06 (-0.16%). India VIX rose 2.2% - hedging demand up."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,078.65",
+   "pct": "-0.78%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "86.50",
+   "pct": "-0.61%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,541.70",
+   "pct": "+0.23%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "13.39",
+   "pct": "+2.21%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "93.675",
+   "pct": "+0.11%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.06",
+   "pct": "-0.16%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "49,962.51",
+   "pct": "-0.98%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,331.44",
+   "pct": "-0.84%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,729.82",
+   "pct": "-0.83%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,948.60",
+   "pct": "+0.03%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "26,585.06",
+   "pct": "+0.35%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "61,060.46",
+   "pct": "+0.50%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,621.37",
+   "pct": "-0.45%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,580.63",
+   "pct": "-0.08%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,177.80",
+   "pct": "-1.16%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 61,060.46 (+0.50%), Hang Seng 22,621.37 (-0.45%), Shanghai 3,580.63 (-0.08%), Kospi 5,177.80 (-1.16%). Wall Street: Dow 49,962.51 (-0.98%), S&P 500 7,331.44 (-0.84%), Nasdaq 24,729.82 (-0.83%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "24,732 - 24,905",
+   "r": "25,374 - 25,670",
+   "note": "A sustained move above 25,374 opens up 25,670; a slide below 24,905 would expose 24,732.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "61,837 - 62,245",
+   "r": "63,214 - 63,775",
+   "note": "A sustained move above 63,214 opens up 63,775; a slide below 62,245 would expose 61,837.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Sensex MONTHLY expiry today (Thu 31 Dec 2026). Results today (2 companies): SRGHFL, TMCINDIA."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "DABUR (Setup: SELL (A+)); AETHER (Setup: BUY (A+)); ENDURANCE (Setup: BUY (A+)); MEDANTA (Setup: BUY (A+)); DIVISLAB (Volume surge (last session)); TATACONSUM (Volume surge (last session))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "No fresh headlines could be fetched."
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "INDUSINDBK",
+    "pct": "+3.24%"
+   },
+   {
+    "sym": "POWERGRID",
+    "pct": "+2.62%"
+   },
+   {
+    "sym": "WIPRO",
+    "pct": "+2.60%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "SHRIRAMFIN",
+    "pct": "-4.06%"
+   },
+   {
+    "sym": "TATACONSUM",
+    "pct": "-3.52%"
+   },
+   {
+    "sym": "HINDALCO",
+    "pct": "-2.96%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
