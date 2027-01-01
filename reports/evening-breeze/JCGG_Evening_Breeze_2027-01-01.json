@@ -1,0 +1,358 @@
+{
+ "book": {
+  "edition": "evening",
+  "date_txt": "01 Jan 2027",
+  "date_iso": "2027-01-01",
+  "mood": {
+   "key": "neutral",
+   "label": "Range-bound close",
+   "sub": "Nifty -0.14% in the session"
+  },
+  "label": "Range-bound close",
+  "headline": "Nifty ends little changed",
+  "summary": "Nifty 50 closed at 25,275.50 (-0.14%) and Sensex at 82,228.83 (-0.02%). Banks: Bank Nifty -0.19%. India VIX 13.36 (-0.04%). Brent crude +3.79%, USD/INR 93.555. 19 of 50 Nifty stocks advanced and 30 declined.",
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "close",
+    "level": "25,275.50",
+    "pct": "-0.14%",
+    "pts": "-34.40"
+   },
+   {
+    "name": "Sensex",
+    "sub": "close",
+    "level": "82,228.83",
+    "pct": "-0.02%",
+    "pts": "-20.36"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "close",
+    "level": "62,838.00",
+    "pct": "-0.19%",
+    "pts": "-121.55"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "close",
+    "level": "23,613.10",
+    "pct": "-0.13%",
+    "pts": "-29.75"
+   }
+  ],
+  "spark": [
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625,
+   25274.849609375,
+   25078.650390625,
+   25309.900390625,
+   25275.5
+  ],
+  "flows": {
+   "date": "31 Dec",
+   "fii": 1492.62,
+   "dii": 1282.5
+  },
+  "breadth": {
+   "up": 19,
+   "dn": 30
+  },
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "25,050 - 25,163",
+    "r": "25,364 - 25,453",
+    "note": "A close above 25,364 opens up 25,453; a slide below 25,163 would expose 25,050."
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,148 - 62,493",
+    "r": "63,094 - 63,350",
+    "note": "A close above 63,094 opens up 63,350; a slide below 62,493 would expose 62,148."
+   }
+  ],
+  "events": [
+   "Next Nifty weekly expiry: Tue 05 Jan 2027; next Sensex weekly expiry: Thu 07 Jan 2027."
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "",
+    "level": "49,520.78",
+    "pct": "-0.88%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "",
+    "level": "7,265.61",
+    "pct": "-0.90%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "",
+    "level": "24,493.17",
+    "pct": "-0.96%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "",
+    "level": "10,960.30",
+    "pct": "+0.11%"
+   },
+   {
+    "name": "DAX",
+    "code": "",
+    "level": "26,585.06",
+    "pct": "+0.35%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "",
+    "level": "61,060.46",
+    "pct": "+0.50%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "",
+    "level": "22,773.48",
+    "pct": "+0.22%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "",
+    "level": "3,610.97",
+    "pct": "+0.76%"
+   },
+   {
+    "name": "Kospi",
+    "code": "",
+    "level": "5,177.80",
+    "pct": "-1.16%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.33",
+    "pct": "+3.79%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.87",
+    "pct": "+5.91%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,596.70",
+    "pct": "+1.79%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "93.555",
+    "pct": "-0.13%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "107.44",
+    "pct": "+0.41%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.20",
+    "pct": "+2.85%"
+   }
+  ],
+  "vix": {
+   "level": "13.36",
+   "pct": "-0.04%",
+   "gauge": 0.8317500114440918,
+   "text": "India VIX 13.36."
+  },
+  "headlines": [
+   "Sensex, Nifty erase opening losses, end flat on first trading of 2027 amid geopolitical concerns, elevated crude",
+   "Sensex, Nifty End Lower On First Trading Day Of 2027; Smallcaps Outperform",
+   "Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback",
+   "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
+   "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+   "Half Yearly Results, Half yearly Earnings for Fusion CX",
+   "Asian Markets Trade Mixed as Wall Street Ends 2026 Lower",
+   "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains"
+  ],
+  "gainers": [
+   [
+    "EICHERMOT",
+    "8,846.00",
+    "+4.25%"
+   ],
+   [
+    "NESTLEIND",
+    "1,310.00",
+    "+2.04%"
+   ],
+   [
+    "AXISBANK",
+    "1,423.20",
+    "+1.53%"
+   ],
+   [
+    "TRENT",
+    "3,423.00",
+    "+1.33%"
+   ],
+   [
+    "MARUTI",
+    "13,000.00",
+    "+0.95%"
+   ]
+  ],
+  "losers": [
+   [
+    "SBILIFE",
+    "1,677.70",
+    "-2.74%"
+   ],
+   [
+    "ADANIPORTS",
+    "1,817.90",
+    "-2.16%"
+   ],
+   [
+    "BPCL",
+    "288.80",
+    "-2.10%"
+   ],
+   [
+    "CIPLA",
+    "1,482.10",
+    "-1.74%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,260.00",
+    "-1.31%"
+   ]
+  ],
+  "shock": [
+   [
+    "EICHERMOT",
+    "8,846.00",
+    "3.6x avg vol",
+    "+4.25%"
+   ]
+  ],
+  "opening": {
+   "label": "Positive start likely",
+   "zone": "25,298 - 25,374",
+   "headline": "Positive start likely: Wall Street weak, Asia mixed, crude rising",
+   "drivers": [
+    "GIFT Nifty 25,336.0 (+60 pts, +0.24% vs Nifty's last close).",
+    "US: S&P 500 -0.90%, Nasdaq -0.96%, Dow -0.88%.",
+    "Asia this morning: Nikkei +0.50%, Hang Seng +0.22%, Kospi -1.16%.",
+    "Currency, crude and volatility: Brent 90.33 (+3.79%); USD/INR 93.555 (-0.13%); India VIX 13.36 (-0.04%)."
+   ],
+   "next": "Monday, 04 January 2027",
+   "mood": "bull",
+   "gift": {
+    "last": "25,336.0",
+    "pct": "+0.51%",
+    "premium": "+60 pts",
+    "vs": "+0.24%",
+    "asof": "01 Jan 16:00"
+   },
+   "anchored": true
+  },
+  "nextday": {
+   "date": "Monday, 04 January 2027",
+   "results": [],
+   "results_n": 0,
+   "actions": [],
+   "due": []
+  },
+  "story": [
+   "Nifty 50 opened at 25,206, a gap-down of 0.41% from the previous close of 25,310.",
+   "The index dipped to a low of 25,139 (-0.67%) around 9:15 AM and touched a high of 25,340 (+0.12%) around 1:20 PM.",
+   "It settled at 25,276 (-0.14%), in the middle of the day's range, a session of two-way trade.",
+   "19 of the 50 Nifty stocks advanced and 30 declined; Bank Nifty moved in line (-0.19%).",
+   "Latest institutional data (31 Dec): FII/FPI net +1493 Cr, DII net +1282 Cr."
+  ],
+  "risks": [
+   "Markets stay shut until Monday (3 days): weekend news, geopolitics and any Wall Street or Asian moves will all be priced in at the open.",
+   "Wall Street trades through tonight (from about 7:00 PM IST); the S&P 500 last closed at 7,265.61 (-0.90%), so US data and Fed commentary can swing the opening.",
+   "Brent crude is at US$90.33 (+3.79%); a further spike would pressure oil marketers, paints, aviation and the rupee.",
+   "Currency and yields to track: USD/INR 93.555 (-0.13%), US 10-year yield 5.20% (+2.85%). A firmer dollar or higher US yields usually weigh on foreign flows.",
+   "GIFT Nifty keeps trading into the late evening, now 25,336.0 (+0.24% vs Nifty's close): the best live read on the next opening."
+  ],
+  "vol_movers": [
+   [
+    "EICHERMOT",
+    "8,846.00",
+    "5.2%",
+    "+4.25%"
+   ],
+   [
+    "TRENT",
+    "3,423.00",
+    "4.0%",
+    "+1.33%"
+   ],
+   [
+    "SBILIFE",
+    "1,677.70",
+    "3.3%",
+    "-2.74%"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "10,845.00",
+    "3.2%",
+    "+0.05%"
+   ],
+   [
+    "HDFCLIFE",
+    "575.00",
+    "3.0%",
+    "-1.18%"
+   ],
+   [
+    "HEROMOTOCO",
+    "5,260.00",
+    "3.0%",
+    "-1.31%"
+   ]
+  ],
+  "pv_up": [
+   [
+    "EICHERMOT",
+    "8,846.00",
+    "3.6x vol",
+    "+4.25%"
+   ]
+  ],
+  "pv_dn": [],
+  "asof": "04:05 PM IST"
+ },
+ "title": "Evening Breeze (01 Jan 2027)",
+ "headline": "Nifty ends little changed",
+ "mood": {
+  "key": "neutral",
+  "label": "Range-bound close",
+  "sub": "Nifty -0.14% in the session"
+ },
+ "mood_score": -0.19028343111472323,
+ "mood_pic": "bear_over_bull",
+ "edition": "evening",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
