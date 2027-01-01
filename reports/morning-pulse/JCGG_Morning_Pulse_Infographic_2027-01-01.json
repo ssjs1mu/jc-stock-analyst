@@ -1,0 +1,1331 @@
+{
+ "book": {
+  "flows": {
+   "date": "30 Dec",
+   "fii": -369.08,
+   "dii": 2479.38
+  },
+  "pcr": {
+   "pcr": 0.7632897511598481,
+   "expiry": "nearest",
+   "ts": "",
+   "src": "Upstox"
+  },
+  "date_txt": "01 Jan 2027",
+  "date_iso": "2027-01-01",
+  "mood": {
+   "key": "bear",
+   "label": "Weak start likely",
+   "sub": "Indicative Nifty opening zone 25,173 - 25,249"
+  },
+  "label": "Weak start likely",
+  "zone": "25,173 - 25,249",
+  "headline": "Weak start likely - Nifty zone 25,173 - 25,249",
+  "open_text": "Wall Street weak, Asia mixed, crude rising. Carry-over: Nifty's +0.92% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+  "yday": "Nifty's +0.92% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour.",
+  "spark": [
+   25921.19921875,
+   25935.349609375,
+   25963.349609375,
+   25719.44921875,
+   25921.80078125,
+   25931.5,
+   25900.599609375,
+   25666.69921875,
+   25660.25,
+   25728.55078125,
+   25562.55078125,
+   25465.19921875,
+   25526.0,
+   25280.400390625,
+   25390.650390625,
+   25274.849609375,
+   25078.650390625,
+   25309.900390625
+  ],
+  "proj": 25211.2,
+  "snapshot": [
+   {
+    "name": "Nifty 50",
+    "sub": "prev close",
+    "level": "25,309.90",
+    "pct": "+0.92%",
+    "pts": "+231.25"
+   },
+   {
+    "name": "Sensex",
+    "sub": "prev close",
+    "level": "82,249.19",
+    "pct": "+0.86%",
+    "pts": "+702.77"
+   },
+   {
+    "name": "Bank Nifty",
+    "sub": "prev close",
+    "level": "62,959.55",
+    "pct": "+0.49%",
+    "pts": "+306.10"
+   },
+   {
+    "name": "Nifty 500",
+    "sub": "prev close",
+    "level": "23,642.85",
+    "pct": "+0.85%",
+    "pts": "+199.80"
+   }
+  ],
+  "levels": [
+   {
+    "name": "Nifty 50",
+    "s": "24,957 - 25,133",
+    "r": "25,398 - 25,486",
+    "note": "A sustained move above 25,398 opens up 25,486; a slide below 25,133 would expose 24,957.",
+    "flag": ""
+   },
+   {
+    "name": "Bank Nifty",
+    "s": "62,027 - 62,493",
+    "r": "63,193 - 63,426",
+    "note": "A sustained move above 63,193 opens up 63,426; a slide below 62,493 would expose 62,027.",
+    "flag": ""
+   }
+  ],
+  "bench": [
+   {
+    "name": "Dow Jones",
+    "code": "US",
+    "level": "49,520.78",
+    "pct": "-0.88%"
+   },
+   {
+    "name": "S&P 500",
+    "code": "US",
+    "level": "7,265.61",
+    "pct": "-0.90%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "code": "US",
+    "level": "24,493.17",
+    "pct": "-0.96%"
+   },
+   {
+    "name": "FTSE 100",
+    "code": "UK",
+    "level": "10,960.30",
+    "pct": "+0.11%"
+   },
+   {
+    "name": "DAX",
+    "code": "DE",
+    "level": "26,585.06",
+    "pct": "+0.35%"
+   },
+   {
+    "name": "Nikkei 225",
+    "code": "JP",
+    "level": "61,060.46",
+    "pct": "+0.50%"
+   },
+   {
+    "name": "Hang Seng",
+    "code": "HK",
+    "level": "22,773.48",
+    "pct": "+0.22%"
+   },
+   {
+    "name": "Shanghai Composite",
+    "code": "CN",
+    "level": "3,610.97",
+    "pct": "+0.76%"
+   },
+   {
+    "name": "Kospi",
+    "code": "KR",
+    "level": "5,177.80",
+    "pct": "-1.16%"
+   }
+  ],
+  "cmd": [
+   {
+    "name": "Brent crude US$/bbl",
+    "level": "90.26",
+    "pct": "+3.71%"
+   },
+   {
+    "name": "WTI crude US$/bbl",
+    "level": "80.64",
+    "pct": "+5.61%"
+   },
+   {
+    "name": "Gold US$/oz",
+    "level": "3,588.90",
+    "pct": "+1.56%"
+   },
+   {
+    "name": "USD / INR",
+    "level": "93.681",
+    "pct": "+0.12%"
+   },
+   {
+    "name": "Dollar index",
+    "level": "107.45",
+    "pct": "+0.42%"
+   },
+   {
+    "name": "US 10-yr yield %",
+    "level": "5.20",
+    "pct": "+2.85%"
+   }
+  ],
+  "vix": {
+   "level": "13.37",
+   "pct": "-0.15%",
+   "gauge": 0.8315000057220459,
+   "text": "India VIX 13.37 (-0.15%); USD/INR 93.68 (+0.12%); US 10-yr yield 5.20 (+2.85%). India VIX eased 0.1% - volatility expectations cooling."
+  },
+  "events": [
+   "Next Nifty weekly expiry: Tue 05 Jan 2027; next Sensex weekly expiry: Thu 07 Jan 2027.",
+   "Results today (1 companies): HEGAM."
+  ],
+  "watch": [
+   [
+    "KOTAKBANK",
+    "In the news",
+    "Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates"
+   ],
+   [
+    "LT",
+    "In the news",
+    "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L&T, HDFC Life, Axis Bank"
+   ],
+   [
+    "AXISBANK",
+    "In the news",
+    "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+   ],
+   [
+    "ASHOKLEY",
+    "Setup: SELL (A+)",
+    "Entry 130.6, stop 132.3, target 127.5"
+   ],
+   [
+    "ATUL",
+    "Setup: SELL (A+)",
+    "Entry 4,718.3, stop 4,760.7, target 4,603.8"
+   ],
+   [
+    "JINDALSAW",
+    "Setup: SELL (A+)",
+    "Entry 215.1, stop 220.5, target 206.7"
+   ],
+   [
+    "SOBHA",
+    "Setup: SELL (A+)",
+    "Entry 1,164.7, stop 1,181.9, target 1,117.3"
+   ],
+   [
+    "TATACONSUM",
+    "Volume surge (last session)",
+    "3.1x average volume, -3.52%"
+   ]
+  ],
+  "headlines": [
+   "Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates",
+   "Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+   "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L&T, HDFC Life, Axis Bank",
+   "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas",
+   "Conceptia Technologies IPO Allotment Status: Check Online on Integrated, NSE SME for Live Updates",
+   "Markets in 2027: How to position portfolio in January? Experts guide",
+   "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1",
+   "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?"
+  ],
+  "calls": {
+   "buy": [],
+   "sell": [
+    {
+     "sym": "ASHOKLEY",
+     "side": "SELL",
+     "entry": "130.60",
+     "sl": "132.27",
+     "t1": "127.50",
+     "t2": "125.09",
+     "rr": "1.9",
+     "risk": "1.67",
+     "riskpct": "1.28%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 39: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "ATUL",
+     "side": "SELL",
+     "entry": "4,718.32",
+     "sl": "4,760.72",
+     "t1": "4,603.83",
+     "t2": "4,540.23",
+     "rr": "2.7",
+     "risk": "42.40",
+     "riskpct": "0.90%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 34: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "JINDALSAW",
+     "side": "SELL",
+     "entry": "215.09",
+     "sl": "220.51",
+     "t1": "206.73",
+     "t2": "198.14",
+     "rr": "1.5",
+     "risk": "5.42",
+     "riskpct": "2.52%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 27: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "SOBHA",
+     "side": "SELL",
+     "entry": "1,164.72",
+     "sl": "1,181.89",
+     "t1": "1,117.33",
+     "t2": "1,091.78",
+     "rr": "2.8",
+     "risk": "17.17",
+     "riskpct": "1.47%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 26: strong trend, \u2212DI leads"
+     ]
+    },
+    {
+     "sym": "TIINDIA",
+     "side": "SELL",
+     "entry": "1,959.26",
+     "sl": "1,982.42",
+     "t1": "1,921.78",
+     "t2": "1,887.05",
+     "rr": "1.6",
+     "risk": "23.16",
+     "riskpct": "1.18%",
+     "conv": 100,
+     "convl": "Very high",
+     "grade": "A+",
+     "S": 10,
+     "why": [
+      "Trend: price < 20 < 50 < 200 DMA",
+      "ADX 29: strong trend, \u2212DI leads"
+     ]
+    }
+   ],
+   "watch_buy": [
+    {
+     "sym": "GROWW",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 25/100)"
+    },
+    {
+     "sym": "SONACOMS",
+     "conv": 49,
+     "S": 11,
+     "why": "against today's market mood (BEARISH 25/100)"
+    },
+    {
+     "sym": "SUNPHARMA",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 25/100)"
+    },
+    {
+     "sym": "INDUSINDBK",
+     "conv": 49,
+     "S": 10,
+     "why": "against today's market mood (BEARISH 25/100)"
+    }
+   ]
+  },
+  "gift": {
+   "last": "25,211.0",
+   "pct": "+0.01%",
+   "premium": "-99 pts",
+   "vs": "-0.39%",
+   "asof": "01 Jan 08:00"
+  },
+  "gainers": [
+   [
+    "BAJAJ-AUTO",
+    "10,840.00",
+    "+4.23%"
+   ],
+   [
+    "HINDALCO",
+    "908.95",
+    "+3.87%"
+   ],
+   [
+    "TCS",
+    "2,518.90",
+    "+3.56%"
+   ],
+   [
+    "KOTAKBANK",
+    "521.70",
+    "+3.04%"
+   ],
+   [
+    "SHRIRAMFIN",
+    "841.80",
+    "+2.91%"
+   ]
+  ],
+  "losers": [
+   [
+    "BRITANNIA",
+    "4,519.90",
+    "-4.11%"
+   ],
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "-3.52%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,590.00",
+    "-3.38%"
+   ],
+   [
+    "SUNPHARMA",
+    "2,136.00",
+    "-3.18%"
+   ],
+   [
+    "DIVISLAB",
+    "13,080.00",
+    "-1.58%"
+   ]
+  ],
+  "shock": [
+   [
+    "TATACONSUM",
+    "1,057.20",
+    "3.1x avg vol",
+    "-3.52%"
+   ],
+   [
+    "GRASIM",
+    "3,176.00",
+    "2.6x avg vol",
+    "+2.14%"
+   ],
+   [
+    "ASIANPAINT",
+    "2,419.90",
+    "2.1x avg vol",
+    "-1.23%"
+   ],
+   [
+    "ULTRACEMCO",
+    "11,590.00",
+    "1.7x avg vol",
+    "-3.38%"
+   ]
+  ],
+  "pivots": [
+   {
+    "name": "Nifty 50",
+    "vals": [
+     "24,957",
+     "25,133",
+     "25,222",
+     "25,398",
+     "25,486"
+    ]
+   },
+   {
+    "name": "Bank Nifty",
+    "vals": [
+     "62,027",
+     "62,493",
+     "62,726",
+     "63,193",
+     "63,426"
+    ]
+   }
+  ],
+  "est": -0.39,
+  "stock_news": {
+   "items": [
+    {
+     "sym": "KOTAKBANK",
+     "name": "Kotak Mahindra Bank Limited",
+     "headline": "Kotak Mahindra Bank: General Updates",
+     "brief": "Updated list of Key Managerial Personnel for the purpose of determining materiality of events or information and for making disclosures to stock exchanges under Regulation 30(5) of the SEBI (LODR) Regulations, 2015.",
+     "source": "NSE filing",
+     "time": "01 Jan 00:17",
+     "tag": "REGULATOR",
+     "tone": "dn",
+     "score": 138.2,
+     "also": [],
+     "n": 4,
+     "link": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027001618_KMBLReg30_5_.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.0,
+      "p_up": 43,
+      "p_dn": 57,
+      "avg": -0.26,
+      "n": 1086,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 58,
+      "rsi_up": true,
+      "vm": 1.1230230859843722,
+      "dp": 63.49083283690668,
+      "pct": 3.0416748963065445,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.79,
+      "flow": "IN",
+      "sec": "Financial Services",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "SBIN",
+     "name": "State Bank of India",
+     "headline": "IPO market 2026: 141 companies raise record \u20b91.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
+     "brief": "IPO Market 2026: A total of 141 companies launched their IPOs in 2026, raising a record \u20b91.98 lakh crore. Jio Platforms, the National Stock Exchange and SBI Funds Management topped the list.",
+     "source": "Mint",
+     "time": "31 Dec 15:57",
+     "tag": "FUNDS",
+     "tone": "",
+     "score": 133.5,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 55,
+      "avg": -0.32,
+      "n": 1716,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 47,
+      "rsi_up": true,
+      "vm": 0.5957170629951638,
+      "dp": 52.98663997837296,
+      "pct": 1.0543995521134604,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.83,
+      "flow": "IN",
+      "sec": "PSU Bank",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "AXISBANK",
+     "name": "Axis Bank Limited",
+     "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+     "brief": "Axis Bank has extended the deadline for listing Axis Max Life Insurance to April 5, 2028, giving Max Financial Services another year to complete the proposed amalgamation and regulatory filings.",
+     "source": "Economic Times",
+     "time": "31 Dec 17:29",
+     "tag": "FUNDS",
+     "tone": "dn",
+     "score": 132.7,
+     "also": [],
+     "n": 2,
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.6,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.05,
+      "n": 3893,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 51,
+      "rsi_up": true,
+      "vm": 0.5041399308709412,
+      "dp": 59.86110588982343,
+      "pct": 0.444285202436406,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.7,
+      "flow": "IN",
+      "sec": "Financial Services",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "TCS",
+     "name": "Tata Consultancy Services Limited",
+     "headline": "TCS shares gain 3% ahead of January 12 results",
+     "brief": "The move came a day after India\u2019s IT services company told stock exchanges it would announce results for the October-December quarter of FY27 on January 12, after market hours.",
+     "source": "BusinessLine",
+     "time": "31 Dec 19:41",
+     "tag": "RESULTS",
+     "tone": "up",
+     "score": 129.1,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.0,
+      "p_up": 39,
+      "p_dn": 61,
+      "avg": -0.44,
+      "n": 548,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 50,
+      "rsi_up": true,
+      "vm": 0.6136264017428988,
+      "dp": 38.13361592445778,
+      "pct": 3.556158526558132,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.86,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "TITAN",
+     "name": "Titan Company Limited",
+     "headline": "Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating",
+     "brief": "Jewellery Stocks In Focus: UBS remains positive on the structural prospects for India's jewellery industry, which it estimates is growing at around 10% annually.",
+     "source": "NDTV Profit",
+     "time": "01 Jan 07:04",
+     "tag": "RESULTS",
+     "tone": "",
+     "score": 126.3,
+     "also": [],
+     "n": 1,
+     "link": "https://www.ndtvprofit.com/markets/titan-kalyan-jewellers-ubs-sees-15-17-percent-store-growth-says-q4-may-trigger-a-jewellery-stocks-re-rating-earnings-bse-nse-sensex-january-1-2027-tre-12536806#publisher=newsstand",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.8,
+      "ctx": -1.5,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.04,
+      "n": 2200,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 10499,
+      "t_avg": -0.09,
+      "edge": -0.7,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 0.5313299148962832,
+      "dp": 37.8801079251279,
+      "pct": -1.547380714047377,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.72,
+      "flow": "WEAK",
+      "sec": "Consumer Durables",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "MARUTI",
+     "name": "Maruti Suzuki India Limited",
+     "headline": "Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV",
+     "brief": "With over two million units sold in the first 11 months of 2026, the country\u2019s largest carmaker expects small cars and SUVs to contribute roughly equally to market-share gains",
+     "source": "BusinessLine",
+     "time": "31 Dec 20:17",
+     "tag": "RESULTS",
+     "tone": "up",
+     "score": 125.1,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/companies/maruti-suzuki-targets-10-q4-growth-bets-on-small-cars-and-suv/article71876372.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.0,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.17,
+      "n": 8736,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 38,
+      "rsi_up": true,
+      "vm": 0.5478727980475052,
+      "dp": 34.47240389436507,
+      "pct": 0.593657241056085,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.63,
+      "flow": "IN",
+      "sec": "Auto",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "AMBUJACEM",
+     "name": "Ambuja Cements Limited",
+     "headline": "Ambuja Cements: Amalgamation/Merger",
+     "brief": "Ambuja Cements Limited has informed the Exchange about Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+     "source": "NSE filing",
+     "time": "01 Jan 02:03",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 117.5,
+     "also": [],
+     "n": 5,
+     "link": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020206_ACL_Effectiveness.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -1.3,
+      "ctx": -1.0,
+      "p_up": 49,
+      "p_dn": 51,
+      "avg": 0.11,
+      "n": 1296,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 10499,
+      "t_avg": -0.09,
+      "edge": -0.7,
+      "rsi": 27,
+      "rsi_up": false,
+      "vm": 0.726656073864151,
+      "dp": 47.28399188549134,
+      "pct": -0.21827252884315207,
+      "above20": false,
+      "bu": "Short build-up",
+      "pcr": 0.61,
+      "flow": "IN",
+      "sec": "Commodities",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "VEDL",
+     "name": "Vedanta Limited",
+     "headline": "Vedanta Aluminium \u20b93,400 crore share buyback opens January 1, closes January 7",
+     "brief": "Company to repurchase 8 crore shares at \u20b9425 each via tender offer; India\u2019s largest aluminium producer plans capacity doubling to 60 lakh TPA",
+     "source": "BusinessLine",
+     "time": "31 Dec 22:07",
+     "tag": "CORP ACTION",
+     "tone": "up",
+     "score": 113.8,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.9,
+      "ctx": 1.5,
+      "p_up": 38,
+      "p_dn": 62,
+      "avg": -0.05,
+      "n": 175,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 47,
+      "rsi_up": true,
+      "vm": 3.137392432827442,
+      "dp": 27.49173789873099,
+      "pct": 5.340632043792269,
+      "above20": false,
+      "bu": "Short covering",
+      "pcr": 0.71,
+      "flow": "IN",
+      "sec": "Commodities",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "LTTS",
+     "name": "L&T Technology Services Limited",
+     "headline": "L&T Technology Services: Bagging/Receiving of orders/contracts",
+     "brief": "L&T Technology Services Limited (\"LTTS\") has secured a USD 68.62 million five-year agreement with a global enterprise software leader. Intimation in this regard is attached.",
+     "source": "NSE filing",
+     "time": "01 Jan 08:09",
+     "tag": "ORDER",
+     "tone": "up",
+     "score": 111.6,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/LTTS_01012027080833_LTTSReg3001012027sd.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.7,
+      "ctx": 1.0,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.04,
+      "n": 2200,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 10499,
+      "t_avg": -0.09,
+      "edge": -0.7,
+      "rsi": 48,
+      "rsi_up": false,
+      "vm": 0.7966752386987969,
+      "dp": 50.749457629347184,
+      "pct": -1.3392957461630157,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "AFFLE",
+     "name": "Affle 3i Limited",
+     "headline": "Affle 3i: General Updates",
+     "brief": "Affle 3i Limited has informed the Exchange about update on acquisition of Perion Network Ltd",
+     "source": "NSE filing",
+     "time": "01 Jan 08:07",
+     "tag": "DEAL",
+     "tone": "",
+     "score": 109.6,
+     "also": [],
+     "n": 1,
+     "link": "https://nsearchives.nseindia.in/corporate/AFFLE_01012027080558_Stockexchangeintimation_Perion_Shareholder_approval_Jan_2027.pdf",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.6,
+      "ctx": 0.0,
+      "p_up": 44,
+      "p_dn": 55,
+      "avg": -0.32,
+      "n": 1716,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 49,
+      "rsi_up": true,
+      "vm": 0.5781288344189613,
+      "dp": 54.054212527851774,
+      "pct": 1.1252220833059097,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Digital",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "ADANIPOWER",
+     "name": "Adani Power Limited",
+     "headline": "Adani Power\u2019s \u20b92 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+     "brief": "Adani Power's \u20b92 trillion expansion is bringing big orders for equipment makers, with Bhel and L&T alone securing contracts worth around \u20b950,000 crore.",
+     "source": "Mint",
+     "time": "01 Jan 05:35",
+     "tag": "EXPANSION",
+     "tone": "up",
+     "score": 74.7,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.2,
+      "ctx": 0.5,
+      "p_up": 46,
+      "p_dn": 53,
+      "avg": -0.33,
+      "n": 760,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 10499,
+      "t_avg": -0.09,
+      "edge": -0.7,
+      "rsi": 42,
+      "rsi_up": true,
+      "vm": 0.30888553950832615,
+      "dp": 54.46016785310346,
+      "pct": 3.0646051905024914,
+      "above20": false,
+      "bu": null,
+      "pcr": 0.79,
+      "flow": "IN",
+      "sec": "Energy",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "COALINDIA",
+     "name": "Coal India Limited",
+     "headline": "Who is Anand? Meet Mahanadi Coalfields\u2019 new Director (Technical), former Coal India executive",
+     "brief": "Anand who has joined Mahanadi Coalfields as new Director, is mining professional with over 33 years of experience in the coal mining industry.",
+     "source": "Mint",
+     "time": "31 Dec 23:54",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 39.2,
+     "also": [],
+     "n": 1,
+     "link": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.1,
+      "ctx": 0.5,
+      "p_up": 44,
+      "p_dn": 56,
+      "avg": -0.19,
+      "n": 3612,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 48,
+      "rsi_up": true,
+      "vm": 0.6922816881955123,
+      "dp": 56.28746349623896,
+      "pct": 0.5194805194805194,
+      "above20": true,
+      "bu": "Short covering",
+      "pcr": 0.72,
+      "flow": "IN",
+      "sec": "Energy",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "LODHA",
+     "name": "Lodha Developers Limited",
+     "headline": "Lodha Developers raises \u20b9200 cr through debentures",
+     "brief": "The realty major has allotted 20,000 NCDs on a private placement basis, with the securities set to mature on December 31, 2029",
+     "source": "BusinessLine",
+     "time": "31 Dec 19:44",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 38.0,
+     "also": [],
+     "n": 1,
+     "link": "https://www.thehindubusinessline.com/news/real-estate/lodha-developers-raises-200-cr-through-debentures/article71876151.ece",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": 0.4,
+      "ctx": 1.0,
+      "p_up": 41,
+      "p_dn": 59,
+      "avg": -0.34,
+      "n": 704,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 60,
+      "rsi_up": true,
+      "vm": 1.2204217155280779,
+      "dp": 35.24180674744748,
+      "pct": 4.9094336529792715,
+      "above20": true,
+      "bu": "Long build-up",
+      "pcr": 0.72,
+      "flow": "IN",
+      "sec": "Realty",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "PETRONET",
+     "name": "Petronet LNG Limited",
+     "headline": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
+     "brief": "Earlier, PLL had also issued force majeure notice to QE on March 2, 2026 in respect of its LNG tankers",
+     "source": "BusinessLine",
+     "time": "31 Dec 19:39",
+     "tag": "NEWS",
+     "tone": "dn",
+     "score": 36.1,
+     "also": [],
+     "n": 2,
+     "link": "https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece",
+     "trend": {
+      "dir": "dn",
+      "strength": "Mild",
+      "bars": 1,
+      "view": -1.6,
+      "ctx": -1.0,
+      "p_up": 45,
+      "p_dn": 55,
+      "avg": -0.05,
+      "n": 3893,
+      "fine": true,
+      "t_up": 44,
+      "t_dn": 56,
+      "t_n": 3301,
+      "t_avg": -0.12,
+      "edge": -1.2,
+      "rsi": 52,
+      "rsi_up": true,
+      "vm": 1.0493391288673009,
+      "dp": 59.557871614357126,
+      "pct": 0.5520740077588677,
+      "above20": false,
+      "bu": "Long unwinding",
+      "pcr": 0.95,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-31"
+     }
+    },
+    {
+     "sym": "CHENNPETRO",
+     "name": "Chennai Petroleum Corporation Limited",
+     "headline": "Gold Rate Today, January 1: Check 22K, 24K, 18K Gold Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi And Other Indian Cities",
+     "brief": "Check Friday's 22K, 24K and 18K gold prices in Hyderabad, Bengaluru, Chennai, Mumbai, Kochi and other Indian cities.",
+     "source": "NDTV Profit",
+     "time": "01 Jan 06:59",
+     "tag": "NEWS",
+     "tone": "",
+     "score": 32.4,
+     "also": [],
+     "n": 2,
+     "link": "https://www.ndtvprofit.com/markets/gold-rate-today-january-1-check-22k-24k-18k-gold-prices-in-hyderabad-bengaluru-chennai-mumbai-kochi-and-other-indian-cities-12536804#publisher=newsstand",
+     "trend": {
+      "dir": "flat",
+      "strength": "Weak",
+      "bars": 0,
+      "view": -0.3,
+      "ctx": 0.0,
+      "p_up": 47,
+      "p_dn": 53,
+      "avg": 0.05,
+      "n": 6215,
+      "fine": true,
+      "t_up": 45,
+      "t_dn": 55,
+      "t_n": 10499,
+      "t_avg": -0.09,
+      "edge": -0.7,
+      "rsi": 36,
+      "rsi_up": false,
+      "vm": 0.40440845501360473,
+      "dp": 36.95007196228964,
+      "pct": -1.3742437337943034,
+      "above20": false,
+      "bu": null,
+      "pcr": null,
+      "flow": "IN",
+      "sec": "Oil & Gas",
+      "asof": "2026-12-31"
+     }
+    }
+   ],
+   "since_txt": "Thu 31 Dec, 15:30",
+   "matched": 15,
+   "model": {
+    "test_from": "2026-07-03",
+    "test_base_up": 45,
+    "test_n": 60840,
+    "asof": "2026-12-31",
+    "from": "2025-12-26",
+    "sessions": 250,
+    "cases": 98792,
+    "base_up": 48,
+    "horizon": 3,
+    "ctx": true,
+    "breadth": 28.65612648221344
+   }
+  }
+ },
+ "title": "Morning Market Brief: Global Trends, Key Levels & Daily Alerts (01 Jan 2027)",
+ "headline": "Weak start likely - Nifty zone 25,173 - 25,249",
+ "bias_text": "GIFT Nifty 25,211.0 (-99 pts, -0.39% vs Nifty's last close). US: S&P 500 -0.90%, Nasdaq -0.96%, Dow -0.88%. Carry-over: Nifty's +0.92% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "open_text": "Wall Street weak, Asia mixed, crude rising. Carry-over: Nifty's +0.92% move in the last session is large enough to shape today's opening; expect follow-through or profit-taking near the first hour. Opening call anchored on GIFT Nifty.",
+ "proj": 25211.2,
+ "proj_label": "Today (est.)",
+ "mood": {
+  "key": "bear",
+  "label": "Weak start likely",
+  "sub": "Indicative Nifty opening zone 25,173 - 25,249"
+ },
+ "mood_score": -0.39,
+ "mood_pic": "bear_over_bull",
+ "spark": [
+  25921.19921875,
+  25935.349609375,
+  25963.349609375,
+  25719.44921875,
+  25921.80078125,
+  25931.5,
+  25900.599609375,
+  25666.69921875,
+  25660.25,
+  25728.55078125,
+  25562.55078125,
+  25465.19921875,
+  25526.0,
+  25280.400390625,
+  25390.650390625,
+  25274.849609375,
+  25078.650390625,
+  25309.900390625
+ ],
+ "spark_label": "Nifty 50 daily closes, last 18 sessions",
+ "vix": {
+  "gauge": 0.8315000057220459,
+  "headline": "India VIX 13.37 (-0.15%)",
+  "text": "India VIX 13.37 (-0.15%); USD/INR 93.68 (+0.12%); US 10-yr yield 5.20 (+2.85%). India VIX eased 0.1% - volatility expectations cooling."
+ },
+ "tiles": [
+  {
+   "name": "Nifty 50",
+   "sub": "prev close",
+   "value": "25,309.90",
+   "pct": "+0.92%"
+  },
+  {
+   "name": "Brent Crude",
+   "sub": "US$/bbl",
+   "value": "90.26",
+   "pct": "+3.71%"
+  },
+  {
+   "name": "Gold Spot",
+   "sub": "US$/oz",
+   "value": "3,588.90",
+   "pct": "+1.56%"
+  },
+  {
+   "name": "India VIX",
+   "sub": "close",
+   "value": "13.37",
+   "pct": "-0.15%"
+  },
+  {
+   "name": "USD/INR",
+   "sub": "latest",
+   "value": "93.681",
+   "pct": "+0.12%"
+  },
+  {
+   "name": "US 10-yr",
+   "sub": "yield %",
+   "value": "5.20",
+   "pct": "+2.85%"
+  }
+ ],
+ "bench": [
+  {
+   "name": "Dow Jones",
+   "code": "US",
+   "level": "49,520.78",
+   "pct": "-0.88%"
+  },
+  {
+   "name": "S&P 500",
+   "code": "US",
+   "level": "7,265.61",
+   "pct": "-0.90%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "code": "US",
+   "level": "24,493.17",
+   "pct": "-0.96%"
+  },
+  {
+   "name": "FTSE 100",
+   "code": "UK",
+   "level": "10,960.30",
+   "pct": "+0.11%"
+  },
+  {
+   "name": "DAX",
+   "code": "DE",
+   "level": "26,585.06",
+   "pct": "+0.35%"
+  },
+  {
+   "name": "Nikkei 225",
+   "code": "JP",
+   "level": "61,060.46",
+   "pct": "+0.50%"
+  },
+  {
+   "name": "Hang Seng",
+   "code": "HK",
+   "level": "22,773.48",
+   "pct": "+0.22%"
+  },
+  {
+   "name": "Shanghai Composite",
+   "code": "CN",
+   "level": "3,610.97",
+   "pct": "+0.76%"
+  },
+  {
+   "name": "Kospi",
+   "code": "KR",
+   "level": "5,177.80",
+   "pct": "-1.16%"
+  }
+ ],
+ "asia": {
+  "head": "Asia & Global Cues",
+  "text": "Latest closes: Nikkei 61,060.46 (+0.50%), Hang Seng 22,773.48 (+0.22%), Shanghai 3,610.97 (+0.76%), Kospi 5,177.80 (-1.16%). Wall Street: Dow 49,520.78 (-0.88%), S&P 500 7,265.61 (-0.90%), Nasdaq 24,493.17 (-0.96%)."
+ },
+ "levels": [
+  {
+   "name": "Nifty 50",
+   "s": "24,957 - 25,133",
+   "r": "25,398 - 25,486",
+   "note": "A sustained move above 25,398 opens up 25,486; a slide below 25,133 would expose 24,957.",
+   "flag": ""
+  },
+  {
+   "name": "Bank Nifty",
+   "s": "62,027 - 62,493",
+   "r": "63,193 - 63,426",
+   "note": "A sustained move above 63,193 opens up 63,426; a slide below 62,493 would expose 62,027.",
+   "flag": ""
+  }
+ ],
+ "bottom": [
+  {
+   "title": "Events Today",
+   "icon": "cal",
+   "text": "Next Nifty weekly expiry: Tue 05 Jan 2027; next Sensex weekly expiry: Thu 07 Jan 2027. Results today (1 companies): HEGAM."
+  },
+  {
+   "title": "Stocks to Watch",
+   "icon": "chart",
+   "text": "KOTAKBANK (In the news); LT (In the news); AXISBANK (In the news); ASHOKLEY (Setup: SELL (A+)); ATUL (Setup: SELL (A+)); JINDALSAW (Setup: SELL (A+))"
+  },
+  {
+   "title": "Headlines to Track",
+   "icon": "list",
+   "text": "Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Li | Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars"
+  }
+ ],
+ "movers": {
+  "up": [
+   {
+    "sym": "BAJAJ-AUTO",
+    "pct": "+4.23%"
+   },
+   {
+    "sym": "HINDALCO",
+    "pct": "+3.87%"
+   },
+   {
+    "sym": "TCS",
+    "pct": "+3.56%"
+   }
+  ],
+  "dn": [
+   {
+    "sym": "BRITANNIA",
+    "pct": "-4.11%"
+   },
+   {
+    "sym": "TATACONSUM",
+    "pct": "-3.52%"
+   },
+   {
+    "sym": "ULTRACEMCO",
+    "pct": "-3.38%"
+   }
+  ]
+ },
+ "footnote": "",
+ "disclaimer": "For information only. Not investment advice. Markets carry risk."
+}
